@@ -100,3 +100,55 @@ Nous restons aussi à votre entière disposition pour une visio si vous
 souhaitez que nous échangions ensemble à ce sujet.
 
 Bien à vous,
+
+## La convention d'honoraires reçue (datée du 27/11/2026)
+
+TG Avocats (Maître Margaux Groine), Aix-les-Bains. Le PDF reste dans les
+téléchargements de Roland, et pas dans le dépôt, à cause de sa clause de
+confidentialité.
+
+### Ce qu'elle propose
+
+| Poste | Montant |
+| --- | --- |
+| Recherche d'antériorités, prestataire Corsearch, **pour une classe** | 202 € HT |
+| Revue du rapport et conseils oraux en entretien (forfait) | 550 € HT |
+| Dépôt INPI : libellé, formalités, suivi, réponse aux irrégularités de forme | 500 € HT |
+| Taxe INPI | 190 € la première classe, 40 € par classe en plus |
+| Si Roland arrête la mission en cours | 200 € HT de l'heure pour le travail fait |
+
+Ne sont pas compris : l'opposition d'un tiers ou une objection de fond de
+l'INPI (budget à part), la veille de la marque, les frais (courriers,
+déplacements). La TVA s'ajoute aux honoraires.
+
+### Ce que ça fait pour Timops (nom seul, classes 35, 42, 9 et 41)
+
+- Recherche : 752 € HT, soit **environ 900 € TTC**, si une seule
+  recherche couvre nos quatre classes. Sinon, plus : prix à demander.
+- Dépôt du nom : 600 € TTC d'honoraires plus 310 € de taxes, soit
+  **910 €**.
+- **Total : environ 1 810 €**, partagé entre Roland et Romain.
+- Le logo en plus, s'il est déposé au même tarif : environ 910 € de plus,
+  soit **environ 2 720 € en tout**.
+
+### Les points à faire corriger avant de signer
+
+1. **Le client est Roland en personne.** Les frais ne seraient alors ni
+   déductibles ni facturables à Timops, et Romain n'apparaît nulle part.
+   **Solution** : signer au nom d'Option & Solution, la société de Roland,
+   qui refacture à Timops une fois Timops immatriculée. La question du
+   déposant (le mail du 27/11) n'a pas de réponse écrite : la poser en
+   entretien.
+2. **Le logo n'est pas dans la proposition** : elle ne couvre que le nom.
+   Le logo est arrêté depuis le 28/11. **Solution** : demander le tarif du
+   dépôt du logo en marque semi-figurative, ou son avis pour le déposer plus
+   tard, une fois les fichiers définitifs refaits par le graphiste.
+3. **La recherche est chiffrée pour une seule classe**, et nous en visons
+   quatre. **Solution** : demander le prix pour 35, 42, 9 et 41.
+4. **La clause de confidentialité** interdit de transmettre les documents
+   et les échanges à un tiers. Or Romain est l'associé, et il paie la
+   moitié. **Solution** : faire ajouter Romain comme destinataire autorisé,
+   ou comme client à part entière.
+5. **Nos questions du 27/11** (classes, TeamOps, déposant) recevront une
+   réponse orale, lors de l'entretien qui suit la recherche. Demander un
+   court compte rendu écrit de cet entretien.
