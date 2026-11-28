@@ -408,7 +408,9 @@ toutes ses sociétés.
 
 **Pour les deux**
 7. Quel capital de départ, et qui avance les premiers frais ? En capital
-   ou en compte courant ?
+   ou en compte courant ? Proposition de Roland (28/11) : 1 000 € de
+   capital (700 / 300), les besoins de lancement en compte courant (voir
+   `sujets-romain.md`).
 8. Romain apporte-t-il le développement contre ses parts, ou est-il payé
    pour ? Ça change le pacte et la propriété du code.
 
