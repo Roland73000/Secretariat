@@ -16,7 +16,9 @@ Pour y entrer, j'imagine passer par une holding personnelle, JOM FHM, qui détie
 
 Je t'ai résumé en deux pages, en pièce jointe, le montage que j'imagine et trois façons d'y arriver, pour que tu aies une vue d'ensemble avant qu'on en parle.
 
-Ce que je cherche : valider avec toi le point d'arrivée, puis trouver le chemin le plus rapide, qui reste raisonnable en trésorerie avec tout ce qui est en cours sur la SCI.
+Ce que je cherche d'abord, c'est ton avis sur la pertinence d'une holding pour moi.
+
+Si c'est pertinent, on valide ensemble le point d'arrivée et on trouve le chemin le plus rapide, qui reste raisonnable en trésorerie avec tout ce qui est en cours sur la SCI. Si ça ne l'est pas, on verra ensemble comment faire autrement.
 
 J'aimerais qu'on se voie dès que possible pour en parler, à ton cabinet ou en visio. Je te poserai mes questions sur place.
 
