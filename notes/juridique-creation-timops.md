@@ -1,4 +1,4 @@
-# La création de Timops : parts, holdings, SAS ou SARL
+# La création de TimOps : parts, holdings, SAS ou SARL
 
 Note de travail du 26/11/2026, après la visio Roland et Romain. Elle explique
 le raisonnement, pas seulement les réponses. **Ce n'est pas l'avis d'un
@@ -19,7 +19,7 @@ Le schéma discuté :
 
 Il y a bien un seuil de 25 %, et il est réel. Mais il ne touche **ni la
 détention, ni les dividendes** : il touche **la plus-value, le jour où la
-holding de Romain revend ses parts de Timops**.
+holding de Romain revend ses parts de TimOps**.
 
 Deux textes se combinent :
 
@@ -36,14 +36,14 @@ Deux textes se combinent :
 
 Donc :
 
-| Part de la holding de Romain | Si elle revend un jour ses parts de Timops |
+| Part de la holding de Romain | Si elle revend un jour ses parts de TimOps |
 | --- | --- |
 | 25 % ou moins | La France ne taxe pas. La Bulgarie taxe la plus-value à l'impôt sur les sociétés bulgare (10 %). |
 | Plus de 25 % | La France peut taxer la plus-value en France. Une société de l'Union européenne peut obtenir une restitution pour être traitée comme une société française (qui ne paierait l'IS que sur 12 % de la plus-value, soit environ 3 %). Mais il faut d'abord payer, puis réclamer. |
 
 **Pourquoi ça compte peu au départ** : ce seuil ne coûte rien tant que
 personne ne revend. Il ne gêne ni la création, ni les dividendes, ni la
-vie de la société. Il pèse le jour d'une revente, si Timops vaut cher.
+vie de la société. Il pèse le jour d'une revente, si TimOps vaut cher.
 
 **Attention à un piège** : le seuil porte sur les **droits dans les
 bénéfices**, pas seulement sur le capital. Des actions de préférence qui
@@ -57,10 +57,10 @@ feraient passer au-dessus.
 | **5 %** | Régime mère-fille pour une holding française ; possibilité de restitution de retenue pour une société européenne. |
 | **10 %** pendant deux ans | **Dividendes versés à la holding bulgare sans retenue à la source française** (article 119 ter du CGI, directive mère-filiale). En dessous, retenue de 25 %. Donc Romain a intérêt à détenir **au moins 10 %**. |
 | **Plus de 25 %** | Romain devient « bénéficiaire effectif » déclaré au registre (RBE), et la banque (Revolut) lui demandera ses justificatifs. Simple formalité. |
-| **25 %** | Définition européenne des PME : au-delà, la holding de Romain n'est plus « indépendante » de Timops pour certaines aides (Bpifrance, subventions). Effet négligeable si sa holding est petite. |
+| **25 %** | Définition européenne des PME : au-delà, la holding de Romain n'est plus « indépendante » de TimOps pour certaines aides (Bpifrance, subventions). Effet négligeable si sa holding est petite. |
 | **Plus d'un tiers** | En SARL, minorité de blocage sur les modifications des statuts. À 30 %, Romain ne l'a pas. En SAS, c'est ce que disent les statuts. |
 
-### Les dividendes de Timops vers la Bulgarie
+### Les dividendes de TimOps vers la Bulgarie
 
 - **France** : 0 % de retenue si la holding de Romain détient au moins
   10 % depuis deux ans (ou s'engage à les garder deux ans), est soumise à
@@ -92,8 +92,8 @@ régime bulgare et sa holding est bulgare. Conséquences :
 
 | Étape | Impôt |
 | --- | --- |
-| Timops fait un bénéfice | IS français : 15 % jusqu'à 42 500 €, 25 % au-delà |
-| Timops verse un dividende à la holding de Romain | 0 % de retenue française (au moins 10 %, deux ans) |
+| TimOps fait un bénéfice | IS français : 15 % jusqu'à 42 500 €, 25 % au-delà |
+| TimOps verse un dividende à la holding de Romain | 0 % de retenue française (au moins 10 %, deux ans) |
 | La holding le reçoit | 0 % en Bulgarie (dividende d'une société de l'Union européenne) |
 | La holding le verse à Romain | 5 % d'impôt bulgare, libératoire |
 
@@ -105,7 +105,7 @@ dividendes s'il les touche en direct.
 1. **Les papiers d'identité ne font pas la résidence fiscale.** Ce qui
    compte : où Romain a son foyer, où il passe le plus de temps, où il a
    son activité et ses intérêts économiques. Il lui faut un **certificat de
-   résidence fiscale bulgare** chaque année : c'est la pièce que Timops
+   résidence fiscale bulgare** chaque année : c'est la pièce que TimOps
    et la banque demanderont pour verser les dividendes sans retenue.
 2. **Bali** : de mi-février à juillet, c'est près de six mois. Au-delà de
    183 jours sur douze mois, l'Indonésie peut considérer Romain comme son
@@ -153,9 +153,9 @@ dividendes s'il les touche en direct.
   quand Option & Solution cesse d'être contrôlée par Roland (article 12).
 - Il a l'intention de **vendre ou de transmettre un jour toutes les
   sociétés qu'il détient** : Option & Solution (avec sa part dans Com'2)
-  et Timops.
-- Pour Timops, il ne sait pas encore s'il voudra réinvestir l'argent ou en
-  vivre, et il n'a pas besoin d'un salaire de Timops pour vivre.
+  et TimOps.
+- Pour TimOps, il ne sait pas encore s'il voudra réinvestir l'argent ou en
+  vivre, et il n'a pas besoin d'un salaire de TimOps pour vivre.
 
 ### Ma recommandation : oui, une holding
 
@@ -174,7 +174,7 @@ Avec une holding, Option & Solution verse ses dividendes à la holding :
 - les cotisations sociales des dividendes de gérant visent les dividendes
   touchés par le gérant lui-même et sa famille, pas ceux d'une holding
   (point à faire confirmer par Dougs) ;
-- la holding peut alors **financer Timops** (son capital, une avance en
+- la holding peut alors **financer TimOps** (son capital, une avance en
   compte courant), acheter de l'immobilier ou entrer dans d'autres
   sociétés, sans que l'argent passe par l'impôt personnel.
 
@@ -193,7 +193,7 @@ organiser une transmission qui se fera dans dix ou vingt ans :
   une holding qui pilote vraiment ses filiales (décisions, services
   rendus), pas une simple boîte à titres ;
 - donner des titres de la holding, c'est transmettre d'un coup Option &
-  Solution (avec sa part dans Com'2) et Timops ;
+  Solution (avec sa part dans Com'2) et TimOps ;
 - une donation avant une vente efface la plus-value accumulée jusque-là.
 
 ### Comment la monter
@@ -213,18 +213,18 @@ organiser une transmission qui se fera dans dix ou vingt ans :
    (règle revue par la loi de finances 2026, à faire chiffrer au moment
    voulu). Il faut une **évaluation des titres** et, en général, un
    **commissaire aux apports**.
-3. **La holding souscrit les 70 % de Timops** dès la création. Si la
-   holding n'est pas prête à temps, Roland souscrit Timops à son nom et
-   apporte ses parts plus tard : tant que Timops vaut son capital, ça ne
+3. **La holding souscrit les 70 % de TimOps** dès la création. Si la
+   holding n'est pas prête à temps, Roland souscrit TimOps à son nom et
+   apporte ses parts plus tard : tant que TimOps vaut son capital, ça ne
    coûte presque rien.
-4. **La holding devient présidente de Timops** (et peut le devenir
+4. **La holding devient présidente de TimOps** (et peut le devenir
    d'autres sociétés), ce qui renforce son caractère « animateur ».
 
 **Option & Solution est à l'IS** (confirmé par Roland) : le régime
 mère-fille s'applique, le montage tient.
 
 **Le calendrier.** Puisque la trésorerie est faible, rien n'oblige à
-créer la holding avant Timops. Deux délais comptent en revanche :
+créer la holding avant TimOps. Deux délais comptent en revanche :
 - **au moins trois ans avant une vente** : si la holding revend dans les
   trois ans des titres qu'on lui a apportés, elle doit réinvestir une
   large part du prix, sinon l'impôt reporté tombe ;
@@ -232,14 +232,14 @@ créer la holding avant Timops. Deux délais comptent en revanche :
   des engagements de conservation, et le caractère « animateur » de la
   holding se prouve sur la durée.
 
-Le bon ordre : Timops se crée sans attendre. La holding la détient dès le
+Le bon ordre : TimOps se crée sans attendre. La holding la détient dès le
 départ si elle est prête, sinon Roland souscrit à son nom et apporte ses
-parts plus tard, quand Timops vaut encore à peu près son capital.
+parts plus tard, quand TimOps vaut encore à peu près son capital.
 
-**Une option écartée : faire détenir Timops par Option & Solution.**
+**Une option écartée : faire détenir TimOps par Option & Solution.**
 Option & Solution est déjà à l'IS et pourrait jouer ce rôle. Mais une
 société d'exploitation qui détient une autre activité se vend mal :
-l'acheteur d'Option & Solution ne veut pas forcément de Timops, et
+l'acheteur d'Option & Solution ne veut pas forcément de TimOps, et
 inversement. La holding garde chaque société vendable seule.
 
 **L'immobilier d'Option & Solution.** L'apport des titres d'Option &
@@ -261,43 +261,43 @@ Face à la vente ou à la transmission de trois sociétés, c'est faible.
 
 ### La rémunération de Roland : à garder chez Option & Solution
 
-Roland peut cumuler deux rémunérations (Option & Solution et Timops), mais
+Roland peut cumuler deux rémunérations (Option & Solution et TimOps), mais
 **ce n'est pas intéressant** :
 - chez Option & Solution, gérant majoritaire, il est **travailleur non
   salarié** : environ 45 % de cotisations sur sa rémunération ;
-- chez Timops (SAS), président, il serait **assimilé salarié** : de
+- chez TimOps (SAS), président, il serait **assimilé salarié** : de
   l'ordre de 75 à 80 % de charges sur le net. Chaque euro de rémunération
-  coûte bien plus cher chez Timops ;
+  coûte bien plus cher chez TimOps ;
 - baisser sa rémunération chez Option & Solution pour en prendre chez
-  Timops ferait donc **payer plus de charges pour le même revenu**.
+  TimOps ferait donc **payer plus de charges pour le même revenu**.
 
 La bonne répartition :
 - **la rémunération dont Roland a besoin pour vivre** : chez Option &
   Solution, comme aujourd'hui ;
-- **les bénéfices de Timops** : en dividendes vers la holding (1,25 %),
+- **les bénéfices de TimOps** : en dividendes vers la holding (1,25 %),
   pour réinvestir. Si un jour Roland veut en vivre, la holding lui verse un
   dividende (31,4 %) au moment où il en a besoin, sans cotisations
   sociales. La décision « réinvestir ou en vivre » n'a donc **pas besoin
   d'être prise maintenant** : la holding garde les deux portes ouvertes ;
-- **Roland ne se paie pas chez Timops**, et en SAS un président non payé
+- **Roland ne se paie pas chez TimOps**, et en SAS un président non payé
   ne coûte rien.
 
-### Le taux réduit d'IS de Timops reste acquis avec les deux holdings
+### Le taux réduit d'IS de TimOps reste acquis avec les deux holdings
 
-Timops paiera 15 % sur ses 42 500 premiers euros de bénéfice si son capital
+TimOps paiera 15 % sur ses 42 500 premiers euros de bénéfice si son capital
 est détenu à 75 % au moins par des personnes physiques, **ou par des
 sociétés elles-mêmes détenues directement à 75 % par des personnes
 physiques** et réalisant moins de 10 M€ de chiffre d'affaires. Le BOFiP
 admet ces sociétés **« quels que soient leur forme, leur régime fiscal ou
 leur nationalité »** : la holding bulgare de Romain compte donc aussi. Une
-seule limite : un seul niveau de société entre Timops et les personnes.
+seule limite : un seul niveau de société entre TimOps et les personnes.
 La holding de Roland (détenue à 100 % par lui) et celle de Romain sont
 dans les clous.
 
-### Un point à corriger : les frais de la holding de Roland payés par Timops
+### Un point à corriger : les frais de la holding de Roland payés par TimOps
 
-Romain a suggéré que Timops paie la création de la holding de Roland.
-**Ce n'est pas possible** : Timops paierait une dépense qui ne la concerne
+Romain a suggéré que TimOps paie la création de la holding de Roland.
+**Ce n'est pas possible** : TimOps paierait une dépense qui ne la concerne
 pas, au profit d'un associé. C'est un **abus de biens sociaux**, un délit
 pour le dirigeant. La holding paie ses propres frais, avec un apport ou un
 prêt de Roland.
@@ -316,7 +316,7 @@ prêt de Roland.
 
 **Pourquoi la SAS ici :**
 
-1. **Roland ne se paie pas chez Timops** : il est rémunéré par Option &
+1. **Roland ne se paie pas chez TimOps** : il est rémunéré par Option &
    Solution, où son statut social est le moins cher (voir partie 2). En SAS,
    un président non payé ne coûte rien. En SARL, il paierait des
    cotisations minimales de TNS pour rien. Et la présidence peut être
@@ -331,7 +331,7 @@ prêt de Roland.
    sociales.
 
 **Le seul cas où la SARL gagnerait** : si Roland devait se verser un vrai
-salaire chez Timops. Ce n'est pas le projet.
+salaire chez TimOps. Ce n'est pas le projet.
 
 ### Le réglage qui compte : les majorités dans les statuts
 
@@ -362,7 +362,7 @@ pour ce qui doit rester confidentiel :
 - la répartition et le rôle de chacun (Romain sur la technique, Roland sur
   l'image et le commercial) ;
 - la propriété du code et de la technologie : **tout ce que Romain
-  développe pour Timops appartient à Timops** (cession de droits d'auteur
+  développe pour TimOps appartient à TimOps** (cession de droits d'auteur
   écrite, indispensable pour un logiciel) ;
 - la non-concurrence et l'exclusivité sur le BTP ;
 - la sortie : départ, décès, changement de contrôle de la holding de
@@ -383,7 +383,7 @@ marque peut le rédiger.
 rémunération de gérant et pas de dividendes, la trésorerie reste dans la
 société ; 20 % chez Lilian (détenus par Option & Solution, vérifié le
 28/11) ; vente ou transmission envisagée ; 50 ans ; pas
-besoin d'un salaire chez Timops ; grandes décisions aux deux tiers, pour
+besoin d'un salaire chez TimOps ; grandes décisions aux deux tiers, pour
 ne jamais être bloqué.
 
 **Réponses de Roland (26/11, suite)** : Option & Solution est à l'IS ; sa
@@ -392,7 +392,7 @@ familiale en nue-propriété) ; la vente ou la transmission visera un jour
 toutes ses sociétés.
 
 **Reste pour Roland**
-1. Quand créer la holding : avant l'immatriculation de Timops, ou plus
+1. Quand créer la holding : avant l'immatriculation de TimOps, ou plus
    tard ? À trancher après le chiffrage de Dougs.
 2. Qui a monté le démembrement des bureaux (notaire, avocat) ? Il faudra
    lui faire valider l'apport.

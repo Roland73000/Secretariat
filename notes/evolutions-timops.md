@@ -1,4 +1,4 @@
-# Les évolutions de Timops proposées à partir des visios
+# Les évolutions de TimOps proposées à partir des visios
 
 Le registre des propositions nées des visios des membres de BTP Performance
 (voir `besoins-visios.md`). Chaque ligne attend la réponse de Roland :

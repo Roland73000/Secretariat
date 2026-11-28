@@ -91,13 +91,13 @@ qu'une fois tous les dix ans.
 À valider avec Romain : la technique (page installable, notifications), et
 les coûts réels des SMS et de WhatsApp Business au moment de choisir.
 
-## Capital de Timops (proposition de Roland, 28/11/2026)
+## Capital de TimOps (proposition de Roland, 28/11/2026)
 
 - **Capital de départ : 1 000 €**, réparti comme les parts : 700 € pour
   JOM FHM (la holding de Roland), 300 € pour la holding de Romain.
 - Les besoins de lancement (logiciels, premiers salaires, marketing)
   passent en **apports en compte courant**, versés au fur et à mesure et
-  remboursables sans impôt quand Timops gagne de l'argent.
+  remboursables sans impôt quand TimOps gagne de l'argent.
 - Pourquoi : peu de trésorerie bloquée au départ, cohérent avec les
   « moins de 500 € » évoqués par Romain le 26/11 pour sa part, et un petit
   capital suffit à JOM FHM pour payer ses 700 €.

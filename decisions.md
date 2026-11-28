@@ -209,8 +209,8 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   statut que Flavien Buffet (elle travaille pour la société sans en avoir
   de parts). Remplace la décision du 22/11 sur l'organisation de l'équipe
   pour ce qui concerne les associés.
-- **24/11/2026** : **la société s'appelle Timops.** Choisi par Roland,
-  validé par Romain, parmi les trois finalistes (Timops, Timperf, Timtac).
+- **24/11/2026** : **la société s'appelle TimOps.** Choisi par Roland,
+  validé par Romain, parmi les trois finalistes (TimOps, Timperf, Timtac).
   Raison : on l'entend « team ops », l'équipe opérationnelle ; le mot
   n'existe pas, aucune marque déposée en France ni en Europe, et le .fr est
   libre. Le .com est pris (réservé depuis 2021, sans site) : on pourra
@@ -227,23 +227,23 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
 - **24/11/2026** : **nuance à la décision du 21/11 sur le logiciel de devis
   et factures.** On commence toujours par se brancher sur les logiciels des
   artisans. Mais si aucun éditeur (Costructor, Interfast ou un autre)
-  n'accepte que l'IA de Timops écrive chez lui, Timops ira au bout de
+  n'accepte que l'IA de TimOps écrive chez lui, TimOps ira au bout de
   l'idée révolutionnaire et pourra créer son propre CRM. Raison : l'idée
-  (le cerveau chez Timops) ne doit pas dépendre du bon vouloir d'un éditeur.
-- **24/11/2026** : **être disruptif sur le prix.** Timops ne vend pas un
+  (le cerveau chez TimOps) ne doit pas dépendre du bon vouloir d'un éditeur.
+- **24/11/2026** : **être disruptif sur le prix.** TimOps ne vend pas un
   service pas cher : elle veut un prix qui paraît dérisoire par rapport à
   la valeur perçue (l'argent rentré et le temps gagné). Raison : le prix se
   fixe à partir de ce que le service rapporte à l'artisan, pas à partir des
   concurrents. OK Roland, en attente de l'avis de Romain.
 - **24/11/2026** : **le logo sera épuré ; Romain fait des propositions.**
   Validé par Roland et Romain, d'un commun accord.
-- **26/11/2026** (visio Roland et Romain) : **Timops développe son propre
+- **26/11/2026** (visio Roland et Romain) : **TimOps développe son propre
   CRM, un écosystème complet et indépendant.** Dans l'offre tout-en-un
-  pilotée par Timops, c'est le CRM de Timops qui gère tout : la signature
+  pilotée par TimOps, c'est le CRM de TimOps qui gère tout : la signature
   des devis, le versement de l'acompte, le paiement en ligne, la facture,
   la mise en forme du devis, la connexion à la banque et la connexion à
   l'expert-comptable. Si l'artisan tient à son logiciel (Costructor,
-  Citadelle ou un autre), Timops s'y relie par API. Remplace la décision
+  Citadelle ou un autre), TimOps s'y relie par API. Remplace la décision
   du 21/11 (« on ne fabrique pas de logiciel de devis et de factures ») et
   sa nuance du 24/11 (le CRM en plan B), ainsi que le partage des doublons
   du 24/11 (Costructor pour la signature, le paiement, la facture et la
@@ -251,15 +251,15 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   maître de toute la technologie, ne dépendre de l'évolution d'aucun
   éditeur, et rendre le même service à tous les clients, quel que soit leur
   logiciel. Validé par Roland et Romain.
-- **26/11/2026** (visio) : **Timops est immatriculée en France.** Raison :
+- **26/11/2026** (visio) : **TimOps est immatriculée en France.** Raison :
   pour salarier Gaëlle et les personnes qui suivront, toutes en France,
   sans risque juridique. Validé par Roland et Romain.
-- **26/11/2026** (visio) : **Dougs est l'expert-comptable de Timops**, en
+- **26/11/2026** (visio) : **Dougs est l'expert-comptable de TimOps**, en
   testant son offre de création d'entreprise ; **les statuts se font aussi
   avec Dougs**. Roland gère Dougs. Raison : un service digitalisé, autour
   d'une centaine d'euros par mois au départ, à comparer ensuite avec un
   cabinet classique. Validé par Roland et Romain.
-- **26/11/2026** (visio) : **la banque de Timops est Revolut Business.**
+- **26/11/2026** (visio) : **la banque de TimOps est Revolut Business.**
   Romain la gère. Raison : Romain l'utilise déjà pour ses autres sociétés,
   c'est rapide et entièrement en ligne. Validé par Roland et Romain.
 - **26/11/2026** (visio) : **timops.fr est acheté.**
@@ -282,7 +282,7 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   « les liens du sang » en italique. Fichier :
   `logos/jom-fhm-classique.png`. La légende « Honneur · Dignité · Courage »
   sert d'aide-mémoire et ne fait pas partie du logo. Décision de Roland.
-- **28/11/2026** : **logo de Timops retenu : le tourbillon à trois pales.**
+- **28/11/2026** : **logo de TimOps retenu : le tourbillon à trois pales.**
   Le mot s'écrit avec un T majuscule ; le O fait la hauteur du T et c'est
   un disque bleu (#2563EB sur fond clair, #3B82F6 sur fond foncé) découpé
   en trois pales courbes, avec un point central noir sur fond clair et

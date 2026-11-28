@@ -1,11 +1,11 @@
-# Montage de Timops : les deux schémas et les questions à l'expert-comptable
+# Montage de TimOps : les deux schémas et les questions à l'expert-comptable
 
 Préparé le 26/11/2026 pour le rendez-vous de Roland avec **Emmanuel
 Ningre**, l'expert-comptable d'Option & Solution, avant de choisir entre
-lui et Dougs pour Timops. Le détail des raisons est dans
+lui et Dougs pour TimOps. Le détail des raisons est dans
 `juridique-creation-timops.md`.
 
-## Schéma 1 : Roland détient Timops à son nom
+## Schéma 1 : Roland détient TimOps à son nom
 
 ```
      Roland                                   Romain
@@ -37,41 +37,41 @@ lui et Dougs pour Timops. Le détail des raisons est dans
 
 | | Schéma 1 : en direct | Schéma 2 : holding |
 | --- | --- | --- |
-| Dividende de Timops vers Roland ou sa holding | 31,4 % d'impôt | environ 1,25 % (régime mère-fille) |
-| Vente un jour de Timops ou d'Option & Solution | 31,4 % sur la plus-value | environ 3 % si c'est la holding qui vend |
+| Dividende de TimOps vers Roland ou sa holding | 31,4 % d'impôt | environ 1,25 % (régime mère-fille) |
+| Vente un jour de TimOps ou d'Option & Solution | 31,4 % sur la plus-value | environ 3 % si c'est la holding qui vend |
 | Transmission (pacte Dutreil) | société par société | les trois d'un coup, via la holding animatrice |
-| Coût de mise en place | création de Timops seule | environ 4 000 à 12 000 € en plus, une fois |
+| Coût de mise en place | création de TimOps seule | environ 4 000 à 12 000 € en plus, une fois |
 | Coût chaque année | rien de plus | comptabilité de la holding, 1 000 à 2 000 € |
-| Délai pour Timops | aucun | 2 à 3 mois si tout est fait d'un coup ; 1 à 2 semaines si la holding est créée avec de l'argent et les apports faits ensuite |
+| Délai pour TimOps | aucun | 2 à 3 mois si tout est fait d'un coup ; 1 à 2 semaines si la holding est créée avec de l'argent et les apports faits ensuite |
 
 Passer du schéma 1 au schéma 2 plus tard coûte peu **si c'est fait tôt**,
-quand Timops vaut encore son capital. La plus-value prise par Timops avant
+quand TimOps vaut encore son capital. La plus-value prise par TimOps avant
 l'apport reste ensuite imposée au taux personnel de Roland (31,4 %), pas à
 celui de la holding.
 
 Les trois chemins possibles :
-- **A.** Créer la holding par apport, puis Timops : Timops attend 2 à 3 mois.
-- **B.** Créer la holding avec de l'argent, elle souscrit Timops, puis
+- **A.** Créer la holding par apport, puis TimOps : TimOps attend 2 à 3 mois.
+- **B.** Créer la holding avec de l'argent, elle souscrit TimOps, puis
   apporter Option & Solution : 1 à 2 semaines de délai.
-- **C.** Créer Timops au nom de Roland, monter la holding en parallèle,
-  apporter les actions de Timops avec Option & Solution dans les mois qui
+- **C.** Créer TimOps au nom de Roland, monter la holding en parallèle,
+  apporter les actions de TimOps avec Option & Solution dans les mois qui
   suivent : aucun délai.
 
 ---
 
 ## Les trois chemins en détail
 
-Ordres de grandeur, à faire chiffrer. Le coût de création de Timops
+Ordres de grandeur, à faire chiffrer. Le coût de création de TimOps
 elle-même est le même dans les trois cas : il n'est pas compté ici.
 
-### Chemin A : la holding naît par apport, puis crée Timops
+### Chemin A : la holding naît par apport, puis crée TimOps
 
 ```
 Semaines   0 ──────── 4 ──────── 8 ──────── 10 ─────── 12
            │ évaluation, commissaire     │ holding     │ TIMOPS
            │ aux apports                 │ immatriculée│ immatriculée
            └─────────────────────────────┴─────────────┘
-Roland ── apporte O&S (+ un peu d'argent) ──► JOM FHM ── 70 % ──► Timops
+Roland ── apporte O&S (+ un peu d'argent) ──► JOM FHM ── 70 % ──► TimOps
 ```
 
 | Poste | Coût |
@@ -84,10 +84,10 @@ Roland ── apporte O&S (+ un peu d'argent) ──► JOM FHM ── 70 % ─�
 | Droits d'enregistrement (apport à la création) | 0 € |
 | **Total** | **environ 3 900 à 10 550 €** |
 
-**Ce que Roland perd :** 2 à 3 mois avant que Timops existe (compte
+**Ce que Roland perd :** 2 à 3 mois avant que TimOps existe (compte
 bancaire, contrats, embauche de Gaëlle). Rien sur le plan fiscal.
 **Point pratique :** une holding qui ne reçoit que des titres n'a pas
-d'argent pour souscrire Timops. Il faut ajouter un apport en argent à la
+d'argent pour souscrire TimOps. Il faut ajouter un apport en argent à la
 création, ou que Roland lui prête.
 
 ### Chemin B : la holding naît avec de l'argent, les titres arrivent après
@@ -96,7 +96,7 @@ création, ou que Roland lui prête.
 Semaines   0 ── 1 ── 2 ── 3 ── 4            quelques mois plus tard
            │ holding  │ TIMOPS  │           │ augmentation de capital :
            │ (argent) │         │           │ apport d'O&S
-Roland ── argent ──► JOM FHM ── 70 % ──► Timops
+Roland ── argent ──► JOM FHM ── 70 % ──► TimOps
 Roland ── apporte O&S ──────────────────► JOM FHM (plus tard)
 ```
 
@@ -110,29 +110,29 @@ Roland ── apporte O&S ──────────────────
 | **Total** | **environ 4 750 à 12 050 €**, soit environ 900 à 1 500 € de plus que A |
 
 **Ce que Roland perd :** 1 à 2 semaines de délai et quelques centaines
-d'euros. La holding est associée et présidente de Timops dès le premier
-jour : aucune plus-value gelée, aucun apport de Timops à faire.
+d'euros. La holding est associée et présidente de TimOps dès le premier
+jour : aucune plus-value gelée, aucun apport de TimOps à faire.
 
-### Chemin C : Timops tout de suite à son nom, apport ensuite
+### Chemin C : TimOps tout de suite à son nom, apport ensuite
 
 ```
 Semaines   0 ── 1 ── 2               quelques mois plus tard
            │ TIMOPS  │               │ holding créée par apport de :
-           │ (Roland │               │ O&S + les 70 % de Timops
+           │ (Roland │               │ O&S + les 70 % de TimOps
            │  70 %)  │               │
-Roland ── 70 % ──► Timops
-Roland ── apporte O&S + Timops ──► JOM FHM (plus tard)
+Roland ── 70 % ──► TimOps
+Roland ── apporte O&S + TimOps ──► JOM FHM (plus tard)
 ```
 
 | Poste | Coût |
 | --- | --- |
 | Holding créée par apport (comme A) | environ 3 900 à 10 550 € |
-| Évaluation des actions de Timops en plus | 0 à 500 € tant qu'elle vaut son capital |
-| Formalités chez Timops (nouvel associé, nouveau président) | 200 à 300 € |
+| Évaluation des actions de TimOps en plus | 0 à 500 € tant qu'elle vaut son capital |
+| Formalités chez TimOps (nouvel associé, nouveau président) | 200 à 300 € |
 | **Total** | **environ 4 100 à 11 350 €** |
 
 **Ce que Roland perd :** aucun délai. Le risque est d'attendre : la
-plus-value prise par Timops avant l'apport reste imposée à 31,4 % au lieu
+plus-value prise par TimOps avant l'apport reste imposée à 31,4 % au lieu
 d'environ 3 %, et un dividende touché avant l'apport paie 31,4 % au lieu
 d'environ 1,25 %. Il faut une date limite (avant le premier dividende,
 avant tout investisseur, idéalement dans les 12 mois).
@@ -141,8 +141,8 @@ avant tout investisseur, idéalement dans les 12 mois).
 
 | | A | B | C |
 | --- | --- | --- | --- |
-| Retard pour Timops | 2 à 3 mois | 1 à 2 semaines | aucun |
-| Coût tout de suite (création de Timops comprise) | 4 100 à 12 050 € | 700 à 2 500 € | 200 à 1 500 € |
+| Retard pour TimOps | 2 à 3 mois | 1 à 2 semaines | aucun |
+| Coût tout de suite (création de TimOps comprise) | 4 100 à 12 050 € | 700 à 2 500 € | 200 à 1 500 € |
 | Coût plus tard | 0 € | 4 275 à 11 050 € | 4 100 à 11 350 € |
 | Coût total | 4 100 à 12 050 € | 4 975 à 13 550 € | 4 300 à 12 850 € |
 | Risque | le retard | presque aucun | oublier de faire l'apport à temps |
@@ -156,12 +156,12 @@ Solution, valeur des titres, démembrement, règle des trois ans, pacte
 Dutreil) sont plus bas.
 
 **Pour le chemin A**
-- A1. Délai réaliste entre le début et l'immatriculation de Timops ?
+- A1. Délai réaliste entre le début et l'immatriculation de TimOps ?
 - A2. Les comptes d'Option & Solution à quelle date pour l'évaluation ?
 - A3. Peut-on ajouter un apport en argent à la création de la holding pour
-  financer le capital de Timops ?
+  financer le capital de TimOps ?
 - A4. Combien de temps faut-il pour évaluer Option & Solution ?
-- A5. En attendant, peut-on signer des contrats « au nom de Timops en
+- A5. En attendant, peut-on signer des contrats « au nom de TimOps en
   formation » ?
 
 **Pour le chemin B**
@@ -174,9 +174,9 @@ Dutreil) sont plus bas.
   plus ?
 
 **Pour le chemin C**
-- C1. Faut-il écrire dans les statuts de Timops que chaque associé peut
+- C1. Faut-il écrire dans les statuts de TimOps que chaque associé peut
   transférer ses actions à une société qu'il contrôle, sans agrément ?
-- C2. Comment évaluer les actions de Timops au moment de l'apport, et
+- C2. Comment évaluer les actions de TimOps au moment de l'apport, et
   faut-il un commissaire aux apports pour elles ?
 - C3. Passer la présidence de Roland à la holding : quelles formalités ?
 - C4. Jusqu'à quand l'apport reste-t-il quasi gratuit ?
@@ -201,7 +201,7 @@ Dutreil) sont plus bas.
    charges contre 75 à 80 %.)
 6. Les dividendes versés par Option & Solution à la holding : régime
    mère-fille, et pas de cotisations sociales de gérant ?
-7. Roland reste payé chez Option & Solution et pas chez Timops : d'accord ?
+7. Roland reste payé chez Option & Solution et pas chez TimOps : d'accord ?
 
 ### JOM FHM, la holding
 
@@ -226,9 +226,9 @@ Dutreil) sont plus bas.
     11 permet aussi à Lilian de racheter ces 20 % à tout moment : comment
     en tenir compte dans l'évaluation ?
 15. Des frais de gestion facturés par la holding à Option & Solution et à
-    Timops : possible, à quel prix, avec quels justificatifs ?
+    TimOps : possible, à quel prix, avec quels justificatifs ?
 
-### Timops
+### TimOps
 
 16. SAS plutôt que SARL : d'accord ? (Droits de cession à 0,1 % contre 3 %,
     président non payé sans charge, BSPCE, clauses sur mesure.)
@@ -240,7 +240,7 @@ Dutreil) sont plus bas.
 20. Le premier exercice : du 1er janvier au 31 décembre, ou décalé ?
 21. Le capital de départ, et les avances en compte courant.
 22. Le code développé par Romain : apporté contre ses parts, cédé à
-    Timops, ou facturé par sa holding ?
+    TimOps, ou facturé par sa holding ?
 23. Le taux réduit d'IS à 15 % reste-t-il acquis avec deux holdings comme
     associées ?
 
@@ -249,7 +249,7 @@ Dutreil) sont plus bas.
 24. Quels documents pour faire entrer la holding bulgare (extrait du
     registre traduit, apostille, bénéficiaires effectifs) ?
 25. L'exonération de retenue à la source sur les dividendes (article 119
-    ter) : quelles formalités ? Timops doit-elle demander un certificat de
+    ter) : quelles formalités ? TimOps doit-elle demander un certificat de
     résidence à chaque versement, puisque c'est elle qui doit la retenue si
     les conditions tombent ?
 26. Le dispositif du 1er janvier 2026 (article 119 bis A II, retenue
@@ -260,16 +260,16 @@ Dutreil) sont plus bas.
 
 ### Pour choisir le cabinet
 
-28. Peut-il faire la création de Timops, de la holding, les apports et le
+28. Peut-il faire la création de TimOps, de la holding, les apports et le
     pacte ? Avec quels délais ?
-29. Ses tarifs pour Timops et la holding, face à l'offre de création de
+29. Ses tarifs pour TimOps et la holding, face à l'offre de création de
     Dougs.
 30. A-t-il déjà accompagné un associé étranger, une holding européenne ?
 
 **À peser :** chez Emmanuel Ningre, Option & Solution, la holding et
-Timops seraient suivies par le même cabinet, ce qui simplifie les flux
+TimOps seraient suivies par le même cabinet, ce qui simplifie les flux
 entre sociétés et la preuve de l'animation pour le pacte Dutreil. Chez
-Dougs, Timops serait suivie à part, dans un cabinet en ligne choisi le
+Dougs, TimOps serait suivie à part, dans un cabinet en ligne choisi le
 26/11 avec Romain. Les tarifs restent à comparer.
 
 ### La SCI Les Trois Sakura (mis à jour le 28/11/2026)

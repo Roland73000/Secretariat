@@ -132,24 +132,24 @@
   pour accompagner les créateurs d'entreprise ; et pour les artisans
   mécontents de leur banque, un partenaire fort. À trouver : la bonne
   banque (pas gagné). Option « banque » dans l'offre, en piste.
-- **Statut de Gaëlle et de Flavien chez Timops** : ils sont déjà salariés
+- **Statut de Gaëlle et de Flavien chez TimOps** : ils sont déjà salariés
   d'Option & Solution. Mise à disposition avec une convention, à prix
-  coûtant, ou temps partiel chez Timops ? Teddy, lui, est indépendant et
-  facture Timops directement.
+  coûtant, ou temps partiel chez TimOps ? Teddy, lui, est indépendant et
+  facture TimOps directement.
 - **L'assureur partenaire : Generali ?** Roland a rendez-vous avec Generali
   la semaine du 30/11/2026 pour un partenariat avec BTP Performance ;
-  l'occasion de sonder aussi un partenariat pour Timops (décennale et RC pro
+  l'occasion de sonder aussi un partenariat pour TimOps (décennale et RC pro
   en option, sans commission). À voir avec Romain.
 - **Plan B de l'idée révolutionnaire (Roland, 24/11)** : si aucun éditeur
-  (Costructor, Interfast ou un autre) n'accepte que l'IA de Timops écrive
-  chez lui, Timops pourra aller jusqu'à créer son propre CRM. À préciser :
+  (Costructor, Interfast ou un autre) n'accepte que l'IA de TimOps écrive
+  chez lui, TimOps pourra aller jusqu'à créer son propre CRM. À préciser :
   un CRM seul, ou aussi les devis et factures (voir
   `notes/creer-notre-logiciel.md`, et la décision du 21/11 « on ne fabrique
   pas de logiciel de devis et factures ») ?
 
 ## À traiter à la prochaine visio avec Romain (noté le 24/11/2026)
 
-Tous les sujets ouverts du dossier Timops, regroupés en quatre pôles
+Tous les sujets ouverts du dossier TimOps, regroupés en quatre pôles
 (détail au chapitre 10 du dossier) :
 
 1. **La société** : statut, répartition des parts, apports et
@@ -159,19 +159,19 @@ Tous les sujets ouverts du dossier Timops, regroupés en quatre pôles
    acheté, dépôt de la marque avant de commercialiser. Le 27/11, mail
    envoyé à Maître Groine (avis sur les classes, le nom et le déposant,
    et devis) : en attente de sa réponse, voir `notes/depot-marque.md`.
-2. **Le juridique** : statut de Gaëlle et Flavien pour Timops, statut des
+2. **Le juridique** : statut de Gaëlle et Flavien pour TimOps, statut des
    conjointes prestataires, relances et recouvrement amiable, frontière
    avec la comptabilité, sponsoring, CNIL.
 3. **L'offre et les prix** : prix, formule « bras droit », offre globale
    avec BTP Performance, appels d'offres, positionnement.
 4. **Les partenaires et le logiciel** : rendez-vous (Costructor en
    premier), assureur (Generali ?). Le plan B du logiciel est tranché le
-   26/11 : Timops développe son propre CRM.
+   26/11 : TimOps développe son propre CRM.
 
 ## Ouvert après la visio du 26/11/2026
 
 - **Le pacte d'associés** : Dougs sait-il le rédiger ?
 - **Le premier exercice** : du 1er janvier au 31 décembre, ou décalé (13 à
   15 mois) ? À réfléchir.
-- **La création de Timops** (parts, holdings, SAS ou SARL) : analyse et
+- **La création de TimOps** (parts, holdings, SAS ou SARL) : analyse et
   11 questions dans `notes/juridique-creation-timops.md` (26/11/2026).

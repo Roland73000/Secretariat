@@ -3,7 +3,7 @@
 Lecture du 28/11/2026, à la demande de Roland : tous les comptes rendus de
 visios du Drive (coaching individuel avec Roland, Teddy et Theo, et coaching
 collectif), pour repérer ce qui ressemble à une demande, formelle ou non,
-d'un service que Timops pourrait rendre. Le scan du premier message du jour
+d'un service que TimOps pourrait rendre. Le scan du premier message du jour
 ajoute les nouvelles visios en bas de ce fichier (voir
 `veille-visios/procedure-scan.md`).
 
@@ -11,9 +11,9 @@ ajoute les nouvelles visios en bas de ce fichier (voir
   individuels, 44 collectifs). 10 étaient illisibles (vides ou sans notes).
 - **Avec au moins un besoin** : environ 395 visios, soit 4 sur 5.
 - **Le détail visio par visio** (titre, date, nom complet, entreprise, lien,
-  besoin, service Timops, force du signal) est dans le Drive, pas ici, parce
+  besoin, service TimOps, force du signal) est dans le Drive, pas ici, parce
   qu'il contient les données des membres :
-  [Besoins captés dans les visios (Timops)](https://docs.google.com/document/d/13t3159LDgsMYFg15b6rInlYXP2d_UaPv0EA65j5XNkk/edit),
+  [Besoins captés dans les visios (TimOps)](https://docs.google.com/document/d/13t3159LDgsMYFg15b6rInlYXP2d_UaPv0EA65j5XNkk/edit),
   dossier « 2 Coaching individuel BTP Performance ». Ce fichier-ci ne garde
   que les prénoms et l'initiale du nom.
 - **Les propositions à valider** : `evolutions-timops.md`.
@@ -22,12 +22,12 @@ ajoute les nouvelles visios en bas de ce fichier (voir
   Détails qu'à travers des mots-clés.
 
 > **RGPD** : ces personnes sont des membres de BTP Performance. Les citer ici
-> sert la réflexion interne. Leur proposer Timops est une autre affaire, à
+> sert la réflexion interne. Leur proposer TimOps est une autre affaire, à
 > vérifier avant (base légale, information des personnes).
 
 ## 1. Ce qui confirme l'offre actuelle
 
-Le cœur de Timops est validé, et souvent mot pour mot.
+Le cœur de TimOps est validé, et souvent mot pour mot.
 
 - **La demande existe déjà, formulée par les membres eux-mêmes.** Au
   collectif du 02/03/2026, Arnaud V. propose de
@@ -47,7 +47,7 @@ Le cœur de Timops est validé, et souvent mot pour mot.
   Cédric et Lydia B., Mathieu et Émilie C.… Le collectif du
   26/01/2026 sur le travail en couple valide la formule et la communauté des
   conjointes.
-- **Les douleurs que Timops soulage reviennent partout** : administratif la
+- **Les douleurs que TimOps soulage reviennent partout** : administratif la
   nuit (Flavian C. « jusqu'à 2 h ou 3 h du matin », Maxime G. à
   4 h), devis jamais faits (Nico F., « le million de devis non faits »),
   devis envoyés trop tard et chantiers perdus (Sébastien P.), appels non
@@ -59,10 +59,10 @@ Le cœur de Timops est validé, et souvent mot pour mot.
 ### Ce que ça dit du positionnement
 
 Les reproches faits aux secrétaires indépendantes dessinent la promesse de
-Timops : **« pas d'expertise BTP ou trop chères »** (Flavian C.),
+TimOps : **« pas d'expertise BTP ou trop chères »** (Flavian C.),
 **« ne relance plus mes devis »** (Flavien L.), **une TVA oubliée sur
 une facture** (François D.), **un prestataire à 1 000 € par mois sans
-transfert de compétences** (lot 7). Timops gagne s'il est **spécialiste du
+transfert de compétences** (lot 7). TimOps gagne s'il est **spécialiste du
 BTP, fiable sur les relances et qu'il laisse l'artisan plus autonome**.
 
 Prix repères entendus : 350 € par mois la journée hebdomadaire, environ
@@ -108,7 +108,7 @@ interne (Ibrahim K., 22/09), soutien en redressement judiciaire
 
 ## 3. L'avis de Claude
 
-**Trois services ressortent nettement et collent au métier de Timops.**
+**Trois services ressortent nettement et collent au métier de TimOps.**
 
 1. **La saisie de gestion (n° 1) et les factures fournisseurs (n° 6).** C'est
    le prolongement direct de la facturation : on a déjà les pièces en main.
@@ -117,7 +117,7 @@ interne (Ibrahim K., 22/09), soutien en redressement judiciaire
 2. **La facturation électronique (n° 9).** La réforme rend la réception
    obligatoire pour toutes les entreprises au 1er septembre 2026 et l'émission
    obligatoire pour les TPE et PME au 1er septembre 2027 : c'est **une
-   porte d'entrée datée** pour vendre Timops en 2027 (« on vous met en
+   porte d'entrée datée** pour vendre TimOps en 2027 (« on vous met en
    conformité, puis on garde la facturation »).
 3. **Les contrats d'entretien (n° 17).** Peu de visios, mais un gros enjeu
    pour les chauffagistes : 350 à 400 entretiens par an chez Flavian

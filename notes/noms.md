@@ -404,22 +404,22 @@ Domaines (.fr par le DNS, .com par Verisign) :
   - libres en .fr et .com : **Timsquad**, Timskwad, **Timunit**,
     Timcommando, Timrecon, Timlegion, Timbrigade, Timmission, Timranger,
     Timcohorte, Timgarda, Timcharlie ;
-  - libres en .fr seulement : **Timops**, Timforce, Timdelta, Timtac,
+  - libres en .fr seulement : **TimOps**, Timforce, Timdelta, Timtac,
     Timtak, Timstrat, Timbase, Timalpha, Timbravo, Timcorps, Timsection,
     Timecho ;
   - mots seuls à consonance féminine : Brigada et Tacta libres en .fr ;
     Garda, Briga, Legia, Kohorta, Unita, Skwad, Opsa, Taktika, Komanda,
     Falanga pris.
 
-### Les deux préférés de Roland : Timperf et Timops (24/11/2026)
+### Les deux préférés de Roland : Timperf et TimOps (24/11/2026)
 
-Roland valide « team » au début. Il aime Timops (facile à dire, « ops » :
+Roland valide « team » au début. Il aime TimOps (facile à dire, « ops » :
 opérationnel, forces spéciales, subtil) et Timperf (clin d'œil à BTP
 Performance). N'aime pas Timsquad ni Timcommando (« on n'est pas des
 commandos »).
 
 - **Timperf** : INPI aucune marque ; .fr libre (DNS), .com libre.
-- **Timops** : INPI aucune marque ; .fr libre (DNS) ; .com pris depuis
+- **TimOps** : INPI aucune marque ; .fr libre (DNS) ; .com pris depuis
   le 01/05/2021, aucun site derrière (rachat possible). À l'oreille c'est
   « TeamOps », nom d'une méthode de management lancée par GitLab en 2022 :
   **aucune marque « TEAMOPS » en France, en Europe ni à l'international**
@@ -435,11 +435,11 @@ Autres propositions dans le même esprit (domaines .fr par DNS, .com) :
   Timmax, Timtop ;
 - pris en .fr : Timpact, Timwin, Timjet, Timop.
 
-### Les trois finalistes : Timperf, Timops, Timtac (24/11/2026)
+### Les trois finalistes : Timperf, TimOps, Timtac (24/11/2026)
 
-Roland valide de proposer **Timperf, Timops et Timtac**. Timtac : « team
+Roland valide de proposer **Timperf, TimOps et Timtac**. Timtac : « team
 tac », comme tactique, et ça fait « tic tac » ; facile à retenir, moins
-explicite que Timops.
+explicite que TimOps.
 
 - **Timtac** : INPI aucune marque « TIMTAC » (FR, UE, international). .fr
   libre (DNS ; registre AFNIC bloqué, à confirmer). .com pris depuis 2006 :

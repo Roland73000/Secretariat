@@ -4,9 +4,9 @@
 
 Roland dirige BTP Performance, un programme de coaching pour artisans du BTP
 (visios individuelles avec Roland, Teddy ou Theo, et coaching collectif
-hebdomadaire). Il monte une nouvelle société, **Timops** : un secrétariat et
+hebdomadaire). Il monte une nouvelle société, **TimOps** : un secrétariat et
 un service administratif à distance pour les artisans du bâtiment. L'offre
-actuelle de Timops, en résumé :
+actuelle de TimOps, en résumé :
 
 - accueil téléphonique, prise de rendez-vous, qualification des demandes ;
 - brouillons de devis préparés à distance à partir de la dictée de l'artisan
@@ -15,7 +15,7 @@ actuelle de Timops, en résumé :
 - tâches administratives courantes (courrier, mails, dossiers, fournisseurs) ;
 - deux formules : « bras droit » (la conjointe ou une collaboratrice fait
   l'administratif avec l'outil, une formation et un suivi) et « tout compris »
-  (Timops fait tout) ;
+  (TimOps fait tout) ;
 - un logiciel de devis et factures partenaire, une bibliothèque d'ouvrages
   personnalisée, une communauté des conjointes ;
 - partenaires : Com'2 (site internet, réseaux sociaux, publicité).
@@ -23,7 +23,7 @@ actuelle de Timops, en résumé :
 ## Ce qu'on cherche
 
 Dans chaque compte rendu, tout ce qui ressemble à une **demande formelle ou
-informelle d'un service que Timops pourrait rendre ou ajouter à son offre** :
+informelle d'un service que TimOps pourrait rendre ou ajouter à son offre** :
 un artisan débordé par l'administratif, qui n'arrive pas à rappeler ses
 clients, qui fait ses devis le soir, qui cherche une secrétaire ou une
 assistante, qui voudrait déléguer la facturation, les relances, le planning,
@@ -64,7 +64,7 @@ besoin**, dans l'ordre chronologique :
 - Lien : https://docs.google.com/document/d/<id>/edit
 - Besoin capté : ce que la personne dit ou vit, en une à trois phrases, avec une courte citation entre guillemets si elle est parlante
 - Formel ou informel : formel (demande explicite) / informel (déduit)
-- Service Timops : existe déjà dans l'offre (lequel) / nouveau service possible (lequel)
+- Service TimOps : existe déjà dans l'offre (lequel) / nouveau service possible (lequel)
 - Force du signal : fort / moyen / faible
 ```
 

@@ -2,7 +2,7 @@
 
 Demande de Roland du 28/11/2026 : chaque jour, regarder les nouvelles visios
 arrivées dans le Drive et proposer ce qui pourrait faire évoluer l'offre de
-Timops. Roland valide ou non chaque proposition dans la conversation épinglée.
+TimOps. Roland valide ou non chaque proposition dans la conversation épinglée.
 Le scan se lance au premier message du jour : le script
 `.claude/hooks/rappel-scan.ps1` compare la date du jour à `dernier-scan.txt`.
 
@@ -16,7 +16,7 @@ Le scan se lance au premier message du jour : le script
 On lit les comptes rendus Gemini (« Notes par Gemini », « Transcript »,
 « Compte rendu »), pas les fiches « Suivi - », « Préparation » ni « Analyse
 de bilan », ni notre propre document « Besoins captés dans les visios
-(Timops) ». Les vidéos ne se lisent pas : leur compte rendu suffit.
+(TimOps) ». Les vidéos ne se lisent pas : leur compte rendu suffit.
 
 ## Où vont les résultats (RGPD)
 
@@ -25,7 +25,7 @@ dépôt GitHub**. Ils vont dans le Google Doc du Drive.
 
 | Où | Quoi |
 | --- | --- |
-| Google Doc [Besoins captés dans les visios (Timops)](https://docs.google.com/document/d/13t3159LDgsMYFg15b6rInlYXP2d_UaPv0EA65j5XNkk/edit), id `13t3159LDgsMYFg15b6rInlYXP2d_UaPv0EA65j5XNkk`, dossier Coaching individuel | le détail nominatif, visio par visio (format de `consigne-lecture.md`) |
+| Google Doc [Besoins captés dans les visios (TimOps)](https://docs.google.com/document/d/13t3159LDgsMYFg15b6rInlYXP2d_UaPv0EA65j5XNkk/edit), id `13t3159LDgsMYFg15b6rInlYXP2d_UaPv0EA65j5XNkk`, dossier Coaching individuel | le détail nominatif, visio par visio (format de `consigne-lecture.md`) |
 | `../besoins-visios.md` | la synthèse, avec le prénom et l'initiale du nom seulement, sans entreprise |
 | `../evolutions-timops.md` | le registre des propositions et la réponse de Roland, mêmes règles |
 | `visios-lues.tsv` | les visios déjà analysées : date, source, id Drive, sans titre |
@@ -50,5 +50,5 @@ dépôt GitHub**. Ils vont dans le Google Doc du Drive.
 7. Committer (sans pousser : pousser se fait avec l'accord de Roland).
 8. Écrire dans la conversation, pour chaque proposition : qui (nom complet,
    c'est une conversation privée), quelle visio, quel jour, quel besoin,
-   quel service Timops, et la question « on travaille ce sujet ou pas ? ».
+   quel service TimOps, et la question « on travaille ce sujet ou pas ? ».
    S'il n'y a rien de neuf, le dire en une ligne.

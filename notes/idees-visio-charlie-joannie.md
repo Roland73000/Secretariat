@@ -1,4 +1,4 @@
-# Idées pour Timops tirées de la visio Charlie et Joannie (24/11/2026)
+# Idées pour TimOps tirées de la visio Charlie et Joannie (24/11/2026)
 
 Source : visio de coaching BTP Performance du 24/11/2026 (Charlie Perdereau,
 artisan en climatisation et pompes à chaleur, et Joannie, sa conjointe, qui
@@ -8,19 +8,19 @@ Gemini et transcription dans le Drive de Roland.
 Charlie est client de BTP Performance : son cas sert à réfléchir en interne,
 on ne le cite pas à l'extérieur sans son accord.
 
-**Statut** : idées, pas des décisions. Non intégrées au dossier Timops, à la
+**Statut** : idées, pas des décisions. Non intégrées au dossier TimOps, à la
 demande de Roland.
 
 ## Le constat
 
-Charlie et Joannie sont exactement le cas que vise Timops : l'artisan qui
+Charlie et Joannie sont exactement le cas que vise TimOps : l'artisan qui
 fait entrer sa conjointe comme bras droit. Le dossier décrit bien ce
 qu'elle fera, mais pas **comment on installe ce duo**.
 
 ## Les idées
 
 1. **Un « kit d'installation » du conjoint salarié.** Tout ce que Roland a
-   conseillé à Charlie, chaque couple devra le traiter. Timops pourrait le
+   conseillé à Charlie, chaque couple devra le traiter. TimOps pourrait le
    livrer clé en main, avec BTP Performance et des partenaires :
    - le bon statut : salariée, associée ou conjointe collaboratrice ;
    - une fiche de poste de dirigeant, exigeante et qui évolue ;
@@ -41,7 +41,7 @@ qu'elle fera, mais pas **comment on installe ce duo**.
    - devenir peu à peu injoignable pendant qu'elle reste joignable.
 
    La réussite dépend du **changement de comportement du dirigeant**, pas
-   de la technique. Timops pourrait accompagner cette étape :
+   de la technique. TimOps pourrait accompagner cette étape :
    - le transfert du numéro ;
    - le message d'annonce aux clients et aux fournisseurs, mail ou SMS déjà
      prêt ;
@@ -51,7 +51,7 @@ qu'elle fera, mais pas **comment on installe ce duo**.
 3. **Les rendez-vous par secteur géographique.** Regrouper les visites et
    les devis par zone, pour que le dirigeant ne traverse plus le secteur
    en tous sens. « Pour l'instant, ça n'existe pas » (Roland). Une fonction
-   du système Timops, entre les briques « Appels » et « Visite et devis ».
+   du système TimOps, entre les briques « Appels » et « Visite et devis ».
 
 4. **Une liste de petits dépannages pour remplir les trous.** Quand une
    équipe finit plus tôt, elle appelle le patron pour savoir quoi faire.
@@ -60,13 +60,13 @@ qu'elle fera, mais pas **comment on installe ce duo**.
    d'affaires.
 
 5. **Prouver que l'embauche se rembourse.** Le salaire du bras droit fait
-   monter le taux horaire. Timops livre à chaque client un calcul simple :
+   monter le taux horaire. TimOps livre à chaque client un calcul simple :
    le coût du bras droit face aux heures rendues au dirigeant et aux devis
    relancés. C'est la preuve du prix « dérisoire face à la valeur ». Les
    tableaux de BTP Performance font déjà une partie de ce calcul.
 
 6. **Remplacer les prestataires éparpillés.** Une assistante extérieure
-   numérise les factures pour le comptable : Timops remplace les petits
+   numérise les factures pour le comptable : TimOps remplace les petits
    prestataires éparpillés par un seul bras droit, relié à
    l'expert-comptable.
 
@@ -74,9 +74,9 @@ qu'elle fera, mais pas **comment on installe ce duo**.
    - **Recruter dans la reconversion.** Joannie quitte quinze ans d'aide à
      domicile. Les métiers du soin et de l'aide à domicile sont peut-être
      un vivier de bras droits.
-   - **Faire la jonction et prendre le relais.** Timops prend les appels
+   - **Faire la jonction et prendre le relais.** TimOps prend les appels
      avant l'arrivée de la conjointe, ou en renfort pendant les pics de
-     saison (clim et pompes à chaleur). Si le duo ne marche pas, Timops
+     saison (clim et pompes à chaleur). Si le duo ne marche pas, TimOps
      est la solution de repli.
 
 ## À côté

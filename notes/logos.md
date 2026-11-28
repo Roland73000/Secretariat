@@ -1,9 +1,9 @@
 # Les logos : synthèse au 28/11/2026
 
-Deux logos sont arrêtés : celui de **Timops** et celui de la holding de
+Deux logos sont arrêtés : celui de **TimOps** et celui de la holding de
 Roland, **JOM FHM**. Tous les fichiers sont dans `logos/`.
 
-## 1. Timops : le tourbillon à trois pales (retenu le 28/11/2026)
+## 1. TimOps : le tourbillon à trois pales (retenu le 28/11/2026)
 
 ### Le logo
 
@@ -72,7 +72,7 @@ Roland, **JOM FHM**. Tous les fichiers sont dans `logos/`.
 
   **Solution proposée** : confier ce travail à un graphiste, sur la base de
   la planche retenue. C'est un petit travail, de l'ordre de quelques
-  centaines d'euros, avec une **cession écrite des droits** à Timops.
+  centaines d'euros, avec une **cession écrite des droits** à TimOps.
 - **Droits et IA** : le dessin a été construit avec l'aide de l'IA, à
   partir de l'idée de Romain. À demander à Maître Groine : comment
   sécuriser les droits avant le dépôt ? La cession par le graphiste qui
@@ -99,6 +99,6 @@ Roland, **JOM FHM**. Tous les fichiers sont dans `logos/`.
   - les versions haute définition pour l'impression :
     `logos/jom-fhm-classique-hd.png`, `logos/jom-fhm-impression.png`.
 - **Le sens du nom** est expliqué dans `notes/nom-holding.md`.
-- **Reste à faire** : les mêmes fichiers vectoriels que pour Timops, si la
+- **Reste à faire** : les mêmes fichiers vectoriels que pour TimOps, si la
   holding en a l'usage (papier à en-tête, site). C'est moins urgent, car la
   holding ne vend rien au public.

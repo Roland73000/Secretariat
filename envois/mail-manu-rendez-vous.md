@@ -1,16 +1,16 @@
 # Mail à Manu (Emmanuel Ningre) : demande de rendez-vous
 
-Préparé le 28/11/2026. Pièce jointe : `Timops-JOM-FHM-montage.pdf`.
+Préparé le 28/11/2026. Pièce jointe : `TimOps-JOM-FHM-montage.pdf`.
 
 ---
 
-**Objet :** Timops et ma holding : on peut se voir ?
+**Objet :** TimOps et ma holding : on peut se voir ?
 
 Salut Manu,
 
 J'espère que tu vas bien.
 
-Je me lance avec Romain Gache dans une nouvelle société, Timops : un secrétariat à distance pour les artisans du bâtiment.
+Je me lance avec Romain Gache dans une nouvelle société, TimOps : un secrétariat à distance pour les artisans du bâtiment.
 
 Pour y entrer, j'imagine passer par une holding personnelle, JOM FHM, qui détiendrait aussi Option & Solution.
 

@@ -1,4 +1,4 @@
-# Dépôt de la marque Timops (nom et logo)
+# Dépôt de la marque TimOps (nom et logo)
 
 Décision du 26/11/2026 : la marque est déposée au plus tard avant de
 commercialiser l'offre ; Roland demande un devis à son avocate, Maître
@@ -6,13 +6,13 @@ Margaux Groine. Note du 27/11/2026.
 
 ## Les classes à déposer (classification de Nice)
 
-Une marque ne protège que dans les classes choisies. Ce que fait Timops
+Une marque ne protège que dans les classes choisies. Ce que fait TimOps
 aujourd'hui et ce qu'elle fera :
 
-| Classe | Ce qu'elle couvre pour Timops | Avis |
+| Classe | Ce qu'elle couvre pour TimOps | Avis |
 | --- | --- | --- |
 | **35** | secrétariat à distance, travaux de bureau, permanence téléphonique, gestion administrative et commerciale des artisans, relances, recueil des avis, mise en relation des particuliers avec les artisans (étape 2) | indispensable : c'est le cœur du métier |
-| **42** | le logiciel en ligne de Timops (SaaS) : le CRM, la bibliothèque qui apprend, le poste de pilotage du bras droit | indispensable : décision du 26/11 (notre propre CRM) |
+| **42** | le logiciel en ligne de TimOps (SaaS) : le CRM, la bibliothèque qui apprend, le poste de pilotage du bras droit | indispensable : décision du 26/11 (notre propre CRM) |
 | **9** | le logiciel téléchargeable, l'application mobile (dictée vocale de l'artisan) | indispensable : l'appli sera téléchargée |
 | **41** | la formation des bras droits et des conjointes, les ateliers, les événements de la communauté | fortement conseillée |
 | 38 | les forums et messageries en ligne de la communauté des conjointes | à discuter avec l'avocate |
@@ -37,10 +37,10 @@ Soit environ 620 € de taxes pour les deux, plus les honoraires.
 
 ## Les points à soulever
 
-- **Le déposant** : Timops n'est pas encore immatriculée. Déposer tout de
+- **Le déposant** : TimOps n'est pas encore immatriculée. Déposer tout de
   suite au nom de Roland et Romain (ou d'une de leurs sociétés) puis céder
-  la marque à Timops, ou attendre l'immatriculation ?
-- **TeamOps** : Timops se prononce « team ops ». GitLab utilise « TeamOps »
+  la marque à TimOps, ou attendre l'immatriculation ?
+- **TeamOps** : TimOps se prononce « team ops ». GitLab utilise « TeamOps »
   pour sa méthode de travail. Est-ce une marque déposée, et un risque de
   confusion à l'oreille ? À faire vérifier dans la recherche d'antériorités.
   Recherche du 27/11/2026 (sites qui recopient les registres, pas les
@@ -48,10 +48,10 @@ Soit environ 620 € de taxes pour les deux, plus les honoraires.
   GitLab depuis le 23/01/2024, en **classe 41** (formation). Sa demande en
   classe 35 a été abandonnée. Rien trouvé à l'INPI ni à l'EUIPO, comme lors
   de la vérification du 24/11. Une marque américaine ne protège pas en
-  France : le risque est faible chez nous. Il compte si Timops va aux
+  France : le risque est faible chez nous. Il compte si TimOps va aux
   États-Unis, ou si GitLab étend sa marque en Europe.
 - **timops.com** est réservé depuis 2021 par un tiers, sans site.
-- **Le logo** : il faut que Timops en détienne les droits (cession écrite
+- **Le logo** : il faut que TimOps en détienne les droits (cession écrite
   si un graphiste le dessine ; question à poser si l'IA y a contribué).
 - **L'Europe** : après le dépôt français, on a six mois pour étendre à
   l'Union européenne en gardant la date du dépôt français.
@@ -88,7 +88,7 @@ Votre avis, sur trois points :
   déposée par GitLab aux États-Unis seulement, en classe 41 ; je n'ai rien
   trouvé en France ni en Europe.
 - Le déposant : la société n'étant pas encore immatriculée, faut-il déposer
-  à notre nom, puis céder la marque à Timops, ou attendre l'immatriculation ?
+  à notre nom, puis céder la marque à TimOps, ou attendre l'immatriculation ?
 
 Je souhaite donc un devis pour :
 
@@ -121,7 +121,7 @@ Ne sont pas compris : l'opposition d'un tiers ou une objection de fond de
 l'INPI (budget à part), la veille de la marque, les frais (courriers,
 déplacements). La TVA s'ajoute aux honoraires.
 
-### Ce que ça fait pour Timops (nom seul, classes 35, 42, 9 et 41)
+### Ce que ça fait pour TimOps (nom seul, classes 35, 42, 9 et 41)
 
 - Recherche : 752 € HT, soit **environ 900 € TTC**, si une seule
   recherche couvre nos quatre classes. Sinon, plus : prix à demander.
@@ -134,9 +134,9 @@ déplacements). La TVA s'ajoute aux honoraires.
 ### Les points à faire corriger avant de signer
 
 1. **Le client est Roland en personne.** Les frais ne seraient alors ni
-   déductibles ni facturables à Timops, et Romain n'apparaît nulle part.
+   déductibles ni facturables à TimOps, et Romain n'apparaît nulle part.
    **Solution** : signer au nom d'Option & Solution, la société de Roland,
-   qui refacture à Timops une fois Timops immatriculée. La question du
+   qui refacture à TimOps une fois TimOps immatriculée. La question du
    déposant (le mail du 27/11) n'a pas de réponse écrite : la poser en
    entretien.
 2. **Le logo n'est pas dans la proposition** : elle ne couvre que le nom.
