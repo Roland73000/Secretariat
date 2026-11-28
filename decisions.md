@@ -292,3 +292,6 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   rouge ne sont pas retenues. Raison : choisi par Roland sur les trois planches du 28/11 (quatre pales,
   trois pales, bleu blanc rouge), une fois les pales redessinées au propre.
   Validé par Roland.
+- **28/11/2026** : **on écrit toujours « TimOps »**, avec un T et un O
+  majuscules, dans tous les textes. Raison : c'est l'écriture du logo, et
+  elle fait lire « team ops ». Décision de Roland.

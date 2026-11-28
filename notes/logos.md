@@ -61,9 +61,8 @@ Roland, **JOM FHM**. Tous les fichiers sont dans `logos/`.
 
 - **Romain** : qu'il valide le logo à son tour, si ce n'est pas déjà fait.
   La marque est une décision commune (26/11).
-- **Écriture du nom dans les textes** : TimOps ou Timops ? Le logo écrit
-  « TimOps » avec un O dessiné, ce qui ne tranche pas pour les textes.
-  À décider avec Romain.
+- **Écriture du nom** : réglée le 28/11, on écrit toujours « TimOps », T et O
+  majuscules.
 - **Fichiers vectoriels définitifs** : les fichiers actuels sont des
   maquettes. Ils sont propres à l'écran et à l'impression de bureau, mais
   pas faits pour un imprimeur ni pour le dépôt de la marque. Il faut :

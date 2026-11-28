@@ -11,7 +11,8 @@ analyses. Pas de Convex ni de Vercel tant que le projet n'en a pas besoin.
 
 On s'adresse à Roland exclusivement en français : réponses, explications,
 notes, messages de commit. Jamais de tiret cadratin. Écrire « Theo » sans
-accent et « Gaëlle » avec « lle ».
+accent, « Gaëlle » avec « lle », et toujours « TimOps », avec un T et un O
+majuscules (jamais « Timops »).
 
 ## Comment on travaille
 
