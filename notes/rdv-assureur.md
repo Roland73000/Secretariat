@@ -1,7 +1,7 @@
 # Repas avec l'assureur : les thèmes de TimOps
 
 Préparé le 29/11/2026 pour le repas de Roland avec son assureur, Clément
-Franquino, le mercredi 2 décembre 2026. Ce document ne traite que de
+Franchino, le mercredi 2 décembre 2026. Ce document ne traite que de
 TimOps.
 
 Sources : `decisions.md` (29/11 : reprise des contrats, « TimOps signale,
