@@ -135,9 +135,13 @@ interne (Ibrahim K., 22/09), soutien en redressement judiciaire
   secrétariat (objectifs commerciaux, script). Option payante à part, ou
   avec un partenaire.
 
-**À laisser aux partenaires** : les avis clients (n° 14) vont avec le site et
-les réseaux, donc Com'2 ; les contrats d'assurance (n° 3) avec un courtier
-partenaire (piste déjà ouverte : « un assureur »).
+**À laisser aux partenaires** : les contrats d'assurance (n° 3) avec
+l'assureur partenaire (piste déjà ouverte). Les avis clients (n° 14), eux,
+restent au bras droit, comme décidé le 22/11.
+
+> **Tri du 29/11/2026** : la plupart de ces services étaient déjà prévus
+> dans nos notes. Les idées vraiment neuves sont listées en tête de
+> `evolutions-timops.md`.
 
 **Les plus chauds en ce moment** (besoin fort, visio récente) : Flavian
 C. (novembre), Alexandre P. et Aurélie (25/11), Charlie P.
@@ -149,3 +153,6 @@ premiers clients possibles, sous réserve du point RGPD.
 ## Les scans du jour
 
 *(Les nouvelles visios viendront ici, la plus récente en haut.)*
+
+- **29/11/2026** : aucune nouvelle visio. Depuis le 28/11, seulement des
+  fiches « Suivi » et « Préparation » (non lues par principe).
