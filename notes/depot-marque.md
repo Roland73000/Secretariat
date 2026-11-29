@@ -2,7 +2,7 @@
 
 Décision du 26/11/2026 : la marque est déposée au plus tard avant de
 commercialiser l'offre ; Roland demande un devis à son avocate, Maître
-Margaux Groine. Note du 27/11/2026.
+Margaux G. Note du 27/11/2026.
 
 ## Les classes à déposer (classification de Nice)
 
@@ -60,7 +60,7 @@ Soit environ 620 € de taxes pour les deux, plus les honoraires.
 
 ## Le mail envoyé (27/11/2026)
 
-Envoyé par Roland à Maître Margaux Groine. En attente : son avis et son
+Envoyé par Roland à Maître Margaux G. En attente : son avis et son
 devis.
 
 Chère Maître,
@@ -103,7 +103,7 @@ Bien à vous,
 
 ## La convention d'honoraires reçue (datée du 27/11/2026)
 
-TG Avocats (Maître Margaux Groine), Aix-les-Bains. Le PDF reste dans les
+TG Avocats (Maître Margaux G.), Aix-les-Bains. Le PDF reste dans les
 téléchargements de Roland, et pas dans le dépôt, à cause de sa clause de
 confidentialité.
 

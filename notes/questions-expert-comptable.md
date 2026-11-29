@@ -1,7 +1,7 @@
 # Montage de TimOps : les deux schémas et les questions à l'expert-comptable
 
 Préparé le 26/11/2026 pour le rendez-vous de Roland avec **Emmanuel
-Ningre**, l'expert-comptable d'Option & Solution, avant de choisir entre
+N.**, l'expert-comptable d'Option & Solution, avant de choisir entre
 lui et Dougs pour TimOps. Le détail des raisons est dans
 `juridique-creation-timops.md`.
 
@@ -266,7 +266,7 @@ Dutreil) sont plus bas.
     Dougs.
 30. A-t-il déjà accompagné un associé étranger, une holding européenne ?
 
-**À peser :** chez Emmanuel Ningre, Option & Solution, la holding et
+**À peser :** chez Emmanuel N., Option & Solution, la holding et
 TimOps seraient suivies par le même cabinet, ce qui simplifie les flux
 entre sociétés et la preuve de l'animation pour le pacte Dutreil. Chez
 Dougs, TimOps serait suivie à part, dans un cabinet en ligne choisi le
@@ -274,10 +274,10 @@ Dougs, TimOps serait suivie à part, dans un cabinet en ligne choisi le
 
 ### La SCI Les Trois Sakura (mis à jour le 28/11/2026)
 
-Sources : statuts reçus par Maître Tenoux le 27/11/2026 (Drive, dossier
+Sources : statuts reçus par Maître T. le 27/11/2026 (Drive, dossier
 « SCI Les 3 SAKURA ») et décompte du notaire du 17/11/2026, envoyé par mail
 le 25/11/2026 (« Démembrement de propriété Immoplus »). Le montage Immoplus
-a été préparé par Emmanuel Ningre et Maître Tenoux.
+a été préparé par Emmanuel N. et Maître T.
 
 **Au départ (statuts du 27/11/2026)** : capital de 2 001 €. Option &
 Solution détient 1 999 parts, Roland et son épouse une part chacun.

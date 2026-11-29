@@ -58,7 +58,7 @@ réunit la famille, sans répéter le nom. En wolof, le parent se dit
 
 - Faire relire le préambule par quelqu'un qui parle wolof (conseillé, pas
   indispensable pour le nom).
-- Vérifier qu'aucune marque ne gêne : à demander à Maître Groine ou à
+- Vérifier qu'aucune marque ne gêne : à demander à Maître G. ou à
   l'expert-comptable.
 - Donner le nom au moment de rédiger les statuts de la holding.
 

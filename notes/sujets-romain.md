@@ -107,4 +107,4 @@ les coûts réels des SMS et de WhatsApp Business au moment de choisir.
   client ; on pourra monter à 3 000 € (2 100 / 900) sans rien changer au
   reste.
 
-À valider avec Romain, puis avec Emmanuel Ningre et Dougs.
+À valider avec Romain, puis avec Emmanuel N. et Dougs.

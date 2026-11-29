@@ -183,7 +183,7 @@ automatiquement. On n'a pas besoin de franchir la ligne.
   dont chacun se rémunère doivent être claires et écrites.
 - **Les experts-comptables ont des règles propres** sur la rémunération
   d'apporteurs d'affaires et les activités commerciales : à vérifier avec
-  Emmanuel Ningre avant de bâtir le montage avec Dougs.
+  Emmanuel N. avant de bâtir le montage avec Dougs.
 
 ## Ce qui existe déjà avec Costructor
 
@@ -195,7 +195,7 @@ pas mélanger les deux sociétés.
 
 ## Les rendez-vous que Roland peut prendre
 
-1. **Emmanuel Ningre**, son ami expert-comptable : jusqu'où un secrétariat
+1. **Emmanuel N.**, son ami expert-comptable : jusqu'où un secrétariat
    peut aller sans faire de comptabilité ? Quelles pièces, sous quelle
    forme, l'expert-comptable veut-il recevoir ? Peut-il y avoir des
    commissions entre un cabinet et nous ?

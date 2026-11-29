@@ -6,7 +6,7 @@ Veille du 29/11/2026, faite à partir des pages publiques des deux sociétés et
 
 ### Qui ils sont
 
-Standardiste est édité par Mistral JS, une SARL au capital de 1 000 €, siège au 7 allée Cervantès, 13009 Marseille (SIREN 942 586 793, directeur de la publication : Safi Nettah). Aucune homonymie avec Mistral AI.
+Standardiste est édité par Mistral JS, une SARL au capital de 1 000 €, siège au 7 allée Cervantès, 13009 Marseille (SIREN 942 586 793, directeur de la publication : Safi N.). Aucune homonymie avec Mistral AI.
 
 La date de création n'est pas affichée, mais un SIREN en 942 correspond à une immatriculation récente, vraisemblablement 2025 (à confirmer sur Pappers). Aucune levée de fonds trouvée, et aucun article de presse sur la société : c'est une très petite structure.
 
@@ -76,7 +76,7 @@ Faible sur le cœur de l'offre (devis, relances, facturation), mais réelle sur 
 
 ### Qui ils sont
 
-Limova (limova.ai) est une start-up niçoise créée en 2024, éditée par la société KAINOTOM.IA (directeur de la publication : Réouven Bokobza, cofondateur ; autre cofondateur cité dans la presse : Yoan Drahy). Les mentions légales n'affichent ni SIREN ni forme juridique.
+Limova (limova.ai) est une start-up niçoise créée en 2024, éditée par la société KAINOTOM.IA (directeur de la publication : Réouven B., cofondateur ; autre cofondateur cité dans la presse : Yoan D.). Les mentions légales n'affichent ni SIREN ni forme juridique.
 
 Selon Presse-citron, près de 5 millions d'euros levés, un chiffre d'affaires passé de 150 000 € à 3 millions d'euros, de 4 à 45 salariés, plus de 5 000 clients dans 35 pays (France, Belgique, Canada, Suisse), avec pour prochaines cibles les États-Unis, l'Espagne, l'Allemagne et le Royaume-Uni. Le site affiche de son côté « +30 000 professionnels », et les logos de Bpifrance, AXA et Le Village.
 

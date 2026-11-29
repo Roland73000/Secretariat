@@ -90,7 +90,7 @@
 - La banque : mise de côté le 22/11/2026, à revoir.
 - Bibliothèque : on construit la nôtre (générée puis vérifiée), ou on
   négocie une licence de redistribution ?
-- Rendez-vous à prendre par Roland : Emmanuel Ningre, l'Ordre des
+- Rendez-vous à prendre par Roland : Emmanuel N., l'Ordre des
   experts-comptables de Savoie, Dougs, Costructor.
 
 ## Prix et économie
@@ -157,7 +157,7 @@ Tous les sujets ouverts du dossier TimOps, regroupés en quatre pôles
    Réglés le 26/11 (voir decisions.md) : immatriculation en France, Dougs
    pour l'expert-comptable et les statuts, Revolut Business, timops.fr
    acheté, dépôt de la marque avant de commercialiser. Le 27/11, mail
-   envoyé à Maître Groine (avis sur les classes, le nom et le déposant,
+   envoyé à Maître G. (avis sur les classes, le nom et le déposant,
    et devis) : en attente de sa réponse, voir `notes/depot-marque.md`.
 2. **Le juridique** : statut de Gaëlle et Flavien pour TimOps, statut des
    conjointes prestataires, relances et recouvrement amiable, frontière

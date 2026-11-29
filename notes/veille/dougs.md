@@ -6,7 +6,7 @@ aucune demande de rendez-vous, aucun contact.
 
 Légende : **[lu]** = vu sur une page citée ; **[supposé]** = déduit, indirect
 ou source tierce non vérifiée. Les points juridiques sont à faire confirmer
-par un avocat et par un expert-comptable (Emmanuel Ningre).
+par un avocat et par un expert-comptable (Emmanuel N.).
 
 ## En bref
 
@@ -205,7 +205,7 @@ Source : https://www.dougs.fr/tarifs/ [lu]
   critère du lien contractuel direct avec le client (crim. 4 octobre 2022).
   [lu indirect] https://www.dalloz-actualite.fr/flash/exercice-illegal-de-profession-d-expert-comptable-dans-cadre-d-un-contrat-de-sous-traitance ;
   https://www.dalloz-actualite.fr/document/crim-4-oct-2022-f-b-n-21-85594
-- **Côté sûr** [supposé, à valider avec Emmanuel Ningre et l'Ordre] :
+- **Côté sûr** [supposé, à valider avec Emmanuel N. et l'Ordre] :
   - émettre les devis et factures de l'artisan, relancer, suivre les
     encaissements ;
   - collecter, nommer, classer et **déposer** les justificatifs dans Dougs ;
@@ -394,7 +394,7 @@ Dougs.
 11. Quel pack recommandez-vous pour un artisan en EI au réel, une EURL, une
     SARL avec 2 salariés ? Les micro-entrepreneurs sont-ils acceptés ?
 12. Avez-vous le droit, en tant que cabinet, de rémunérer un apporteur
-    d'affaires, et sous quelle forme ? (à recouper avec Emmanuel Ningre)
+    d'affaires, et sous quelle forme ? (à recouper avec Emmanuel N.)
 13. Peut-on vous facturer, ou vous nous facturer, pour que l'artisan n'ait
     qu'une seule facture (montage revendeur) ? Est-ce compatible avec vos
     règles déontologiques ?

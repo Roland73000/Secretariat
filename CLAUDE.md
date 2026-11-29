@@ -59,3 +59,11 @@ majuscules (jamais « Timops »).
   push en partant.
 - Committer est libre ; **pousser se fait avec l'accord de Roland**.
 - Aucun secret dans le dépôt.
+- **Aucun nom de famille de personne extérieure dans le dépôt** (membres,
+  conseils, partenaires, intervenants, contacts, dirigeants des
+  concurrents) : le prénom et l'initiale seulement (« Clément F. »,
+  « Maître G. »). Les noms complets vivent dans le Drive, l'agenda et les
+  Google Docs. Seule exception : l'équipe du projet (Roland, Romain Gache,
+  Gaëlle, Teddy, Theo, Flavien). Raison : le dépôt part sur GitHub, et le
+  contrôle de sécurité de Claude Code bloque les push qui contiennent des
+  données personnelles.

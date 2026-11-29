@@ -74,7 +74,7 @@ Roland, **JOM FHM**. Tous les fichiers sont dans `logos/`.
   la planche retenue. C'est un petit travail, de l'ordre de quelques
   centaines d'euros, avec une **cession écrite des droits** à TimOps.
 - **Droits et IA** : le dessin a été construit avec l'aide de l'IA, à
-  partir de l'idée de Romain. À demander à Maître Groine : comment
+  partir de l'idée de Romain. À demander à Maître G. : comment
   sécuriser les droits avant le dépôt ? La cession par le graphiste qui
   refait les fichiers en est une partie.
 - **Dépôt de la marque** (`notes/depot-marque.md`) :
@@ -82,7 +82,7 @@ Roland, **JOM FHM**. Tous les fichiers sont dans `logos/`.
   - le **logo** en marque semi-figurative, maintenant que le logo est
     arrêté.
 
-  On attend l'avis et le devis de Maître Groine. Le tout se fait au plus
+  On attend l'avis et le devis de Maître G. Le tout se fait au plus
   tard avant de commercialiser l'offre (décision du 26/11).
 
 ## 2. JOM FHM : la holding de Roland (retenu le 28/11/2026)

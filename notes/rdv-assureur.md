@@ -1,4 +1,4 @@
-# Repas avec Clément Franchino
+# Repas avec Clément F.
 
 Les sujets TimOps à cocher · mercredi 2 décembre 2026, 12 h 30
 
@@ -23,7 +23,7 @@ Les sujets TimOps à cocher · mercredi 2 décembre 2026, 12 h 30
 
 ## Les assurances de l'artisan à auditer
 
-D'après l'intervention de Stéphane Bergamo au séminaire de Lyon (2/10/2026).
+D'après l'intervention de Stéphane B. au séminaire de Lyon (2/10/2026).
 
 ### Les chantiers
 

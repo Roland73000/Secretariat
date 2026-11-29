@@ -1,4 +1,4 @@
-# Mail à Manu (Emmanuel Ningre) : demande de rendez-vous
+# Mail à Manu (Emmanuel N.) : demande de rendez-vous
 
 Préparé le 28/11/2026. Pièce jointe : `TimOps-JOM-FHM-montage.pdf`.
 
