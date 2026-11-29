@@ -295,3 +295,34 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
 - **28/11/2026** : **on écrit toujours « TimOps »**, avec un T et un O
   majuscules, dans tous les textes. Raison : c'est l'écriture du logo, et
   elle fait lire « team ops ». Décision de Roland.
+- **29/11/2026** : **onze services nés des visios des membres entrent dans
+  l'offre de TimOps** (registre `notes/evolutions-timops.md`) : le contrôle
+  des factures fournisseurs (E2), le dossier de contentieux prêt pour
+  l'huissier après l'échec de la relance amiable (E13), le SAV et le tri
+  des urgences (E15), les documents réglementaires (E18 : document unique,
+  plan de prévention, DT-DICT…), le suivi des sous-traitants (E19), la
+  reprise de tous les contrats de l'artisan (E20), les dossiers bancaires
+  avec l'expert-comptable (E21), le financement des formations (E22),
+  l'étude de la situation du dirigeant (E23) et la formation d'une
+  secrétaire déjà en poste pour en faire un bras droit (E24, déjà prévu).
+  Le relais pendant l'absence du dirigeant (E14) est accepté sous réserve
+  de son cadre légal, à étudier d'abord. Raison : ce sont des besoins
+  exprimés par les membres dans leurs visios, et chacun prolonge ce que
+  fait déjà le bras droit. Décision de Roland.
+- **29/11/2026** : **la reprise des contrats de l'artisan (E20)** couvre
+  l'optimisation des charges fixes (énergie, téléphonie, banque mises en
+  concurrence), les contrats de site internet, où il y a « d'énormes
+  failles », et l'analyse des contrats d'assurance avec l'assureur
+  partenaire pour en trouver les trous et les incohérences. Raison :
+  mettre plusieurs prestataires en concurrence fait gagner de l'argent à
+  l'artisan sans effort de sa part. Décision de Roland.
+- **29/11/2026** : **TimOps signale, l'artisan décide.** Sur les sujets où
+  TimOps n'a ni les assurances ni les qualifications (juridique, statut du
+  dirigeant, forme de l'entreprise…), le système repère automatiquement
+  les points à revoir et interpelle l'artisan ; celui-ci se rapproche de
+  ses conseils actuels ou délègue les démarches à TimOps. On le fait par
+  des processus automatisés avec l'IA, et on évite de multiplier les
+  partenaires. Raison : rester autonome au maximum, sans exercer un métier
+  réglementé. Décision de Roland.
+- **29/11/2026** : **on étudie tous les concurrents**, à commencer par
+  Limova et Standardiste.ai. Décision de Roland.

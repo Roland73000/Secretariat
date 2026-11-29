@@ -5,7 +5,7 @@ Le registre des propositions nées des visios des membres de BTP Performance
 **oui** (on travaille le sujet), **non**, ou **plus tard**. Une proposition
 acceptée part ensuite dans `decisions.md` et dans la note du thème concerné.
 
-Statuts : à valider · oui · non · plus tard · déjà prévu.
+Statuts : à valider · oui · non · plus tard · déjà prévu. Les nouvelles propositions des scans du jour s'ajoutent en E26, E27…
 
 **Tri du 29/11/2026, demandé par Roland** : ne garder que les idées neuves.
 Chaque proposition a été confrontée à `decisions.md`, `vision.md`,
@@ -13,23 +13,24 @@ Chaque proposition a été confrontée à `decisions.md`, `vision.md`,
 et `questions.md`. Ce qui y figurait déjà passe en « déjà prévu » : les
 visios le confirment, mais ce n'est pas une idée nouvelle.
 
-## Les idées neuves, à valider
+## Les idées neuves : réponses de Roland du 29/11/2026
 
 | N° | Proposition | Né de (exemples, date) | Visios | Statut | Réponse de Roland |
 | --- | --- | --- | --- | --- | --- |
-| E2 | **Contrôler les factures fournisseurs** : rapprocher commandes, bons de livraison et factures, contester les erreurs, tenir l'échéancier. (Les notes prévoient les commandes de matériaux ; la réception des factures fournisseurs est « à trancher » ; le contrôle n'y est pas.) | Louis D., Jérémy G., Gonzague, Jean-Charles B. (26/11/2026) | ~16 | à valider | |
-| E13 | **Préparer le dossier de contentieux** pour l'huissier ou l'avocat quand la relance amiable échoue (mise en demeure type, preuves rassemblées), sans faire le recouvrement, qui est réglementé | collectif 15/06/2026, Julien S., Samuel G., collectif 09/11/2026 | ~7 | à valider | |
-| E14 | **Prendre le relais pendant une absence du dirigeant** (arrêt maladie, accident). Les notes prévoient le relais de la conjointe, pas celui du dirigeant. | Julien S. (20/07/2026), collectif 14/09/2026 | ~3 | à valider | |
-| E15 | **Le SAV et le tri des urgences** : réclamations après chantier, garanties, dépannages urgents. (La question des appels hors des heures est déjà ouverte ; le SAV ne l'est pas.) | Dorian C., Ludovic O., Alexandre P. (25/11/2026) | ~4 | à valider | |
-| E17 | **Étudier Limova** (assistant IA, facturation par vocal WhatsApp), concurrent absent de notre veille | Nico F. (26/06/2026) | 1 | à valider | |
-| E18 | **Les documents réglementaires** : document unique, plan de prévention, DT-DICT, déclarations d'urbanisme et de voirie, registre des déchets | collectifs 05/01, 11/05, 18/05, 28/09 et 09/11/2026 | ~7 | à valider | |
-| E19 | **Le suivi des sous-traitants** : attestations de vigilance tous les six mois, contrats de sous-traitance (en plus de la relance prévue avant leur intervention) | Samuel G., collectif 06/07, Thomas D., collectif 21/09/2026 | ~5 | à valider | |
-| E20 | **Les contrats de l'entreprise hors assurance** : mise en concurrence de la banque, de l'énergie et de la téléphonie, et déclaration des sinistres | collectif 23/03/2026, Cédric et Lydia B., Alexis R., les C. (10/11/2026) | ~25 (surtout l'assurance) | à valider | |
-| E21 | **Les dossiers bancaires** : demande de prêt ou de crédit-bail, prévisionnel préparé avec les chiffres de l'artisan | Adrien G., Nicolas F., Flavian C. (02/11/2026) | ~6 | à valider | |
-| E22 | **Le financement des formations des salariés** (OPCO, FAFCEA) : montage et suivi des demandes | Mickaël P., Ludovic B., Maxime C. (12/11/2026) | ~4 | à valider | |
-| E23 | **Les formalités de l'artisan** : changement de statut, statut du conjoint, modifications au registre | Yoann C., Guilhem C., Damien C. (29/10/2026) | ~9 | à valider | |
-| E24 | **Auditer et encadrer une secrétaire déjà en poste** chez l'artisan : TimOps forme et supervise la personne en place, sans la remplacer | Ibrahim K. (22/09/2026) | 1 | à valider | |
-
+| E2 | **Contrôler les factures fournisseurs** : rapprocher commandes, bons de livraison et factures, contester les erreurs, tenir l'échéancier | Louis D., Jérémy G., Gonzague, Jean-Charles B. (26/11/2026) | ~16 | oui | OK. |
+| E13 | **Préparer le dossier de contentieux** pour l'huissier ou l'avocat quand la relance amiable échoue, sans faire le recouvrement, qui est réglementé | collectif 15/06/2026, Julien S., Samuel G., collectif 09/11/2026 | ~7 | oui | D'accord. |
+| E14 | **Prendre le relais pendant une absence du dirigeant** (arrêt maladie, accident) | Julien S. (20/07/2026), collectif 14/09/2026 | ~3 | oui, sous réserve | Oui, mais voir comment, jusqu'où et ce que la loi autorise : le cadre légal et juridique est à étudier d'abord. |
+| E15 | **Le SAV et le tri des urgences** : réclamations après chantier, garanties, dépannages urgents | Dorian C., Ludovic O., Alexandre P. (25/11/2026) | ~4 | oui | Oui. |
+| E17 | **Étudier Limova**, concurrent absent de notre veille | Nico F. (26/06/2026) | 1 | oui | Très bien : scanner tous les concurrents. Étude lancée le 29/11 avec Standardiste.ai (`veille/concurrents-ia-standard.md`). |
+| E18 | **Les documents réglementaires** : document unique, plan de prévention, DT-DICT, urbanisme, voirie, déchets | collectifs 05/01, 11/05, 18/05, 28/09 et 09/11/2026 | ~7 | oui | Oui, carrément. À relier à la piste des appels d'offres (documents techniques des dossiers de candidature). |
+| E19 | **Le suivi des sous-traitants** : attestations de vigilance, contrats de sous-traitance | Samuel G., collectif 06/07, Thomas D., collectif 21/09/2026 | ~5 | oui | Carrément. |
+| E20 | **Reprendre tous les contrats de l'artisan** : optimisation des charges fixes (mise en concurrence de l'énergie, de la téléphonie, de la banque), contrats de site internet (« d'énormes failles »), et analyse des contrats d'assurance avec notre assureur partenaire pour trouver les trous et les incohérences | collectif 23/03/2026, Cédric et Lydia B., Alexis R., les C. (10/11/2026) | ~25 | oui, élargi | Intéressant : on met plusieurs prestataires en concurrence. Élargi par Roland à tous les contrats. Thèmes à aborder au repas avec l'assureur (`rdv-assureur.md`). |
+| E21 | **Les dossiers bancaires** : demande de prêt, prévisionnel | Adrien G., Nicolas F., Flavian C. (02/11/2026) | ~6 | oui, avec l'expert-comptable | En partenariat avec l'expert-comptable. |
+| E22 | **Le financement des formations des salariés** (OPCO, FAFCEA) | Mickaël P., Ludovic B., Maxime C. (12/11/2026) | ~4 | oui | Oui. |
+| E23 | **Étudier la situation du dirigeant** : son statut, la forme juridique de son entreprise, le statut du conjoint | Yoann C., Guilhem C., Damien C. (29/10/2026) | ~9 | oui, sous forme d'alerte | Oui. Sans assurance ni qualification pour le conseil juridique, TimOps repère et signale ; l'artisan voit son conseil ou nous délègue les démarches. Pas de partenariat avec un avocat de préférence : rester autonome au maximum. |
+| E24 | **Former la secrétaire déjà en poste** sur nos outils, sans la remplacer, et en faire un bras droit | Ibrahim K. (22/09/2026) | 1 | oui (déjà prévu) | Oui, c'était prévu : la formule « bras droit » vaut aussi pour une collaboratrice en place. |
+| E25 | **Étudier Standardiste.ai**, assistant IA de standard téléphonique | Roland, 29/11/2026 | 0 | oui | Lien donné par Roland. Étude lancée le 29/11 (`veille/concurrents-ia-standard.md`). |
+| E26 | **Recevoir les demandes de l'artisan par message vocal WhatsApp** : dictée de devis, comptes rendus de visite, « facture à faire », sans ouvrir d'appli (la dictée est décidée depuis le 21/11, le canal WhatsApp ne l'est pas) | veille Limova et Standardiste.ai (29/11/2026) | 0 | à valider | |
 ## Déjà prévu dans nos notes (confirmé par les visios)
 
 | N° | Proposition | Déjà prévu où | Visios |
