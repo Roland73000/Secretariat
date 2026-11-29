@@ -1,6 +1,6 @@
-# Repas avec Clément Franchino : sujets TimOps
+# Repas avec Clément Franchino
 
-Mercredi 2 décembre 2026, 12 h 30. À cocher pendant le repas.
+Les sujets TimOps à cocher · mercredi 2 décembre 2026, 12 h 30
 
 ## Présenter TimOps
 
