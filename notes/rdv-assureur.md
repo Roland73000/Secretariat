@@ -1,9 +1,8 @@
 # Repas avec l'assureur : les thèmes de TimOps
 
-Préparé le 29/11/2026 pour le repas de Roland avec son assureur, la semaine
-du 30/11. Ce repas porte aussi sur un partenariat avec BTP Performance : ce
-document ne traite que de TimOps, et on garde les deux sujets séparés (deux
-sociétés, deux offres).
+Préparé le 29/11/2026 pour le repas de Roland avec son assureur, Clément
+Franquino, le mercredi 2 décembre 2026. Ce document ne traite que de
+TimOps.
 
 Sources : `decisions.md` (29/11 : reprise des contrats, « TimOps signale,
 l'artisan décide »), `environnement-tout-en-un.md` (l'ORIAS),
