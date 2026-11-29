@@ -16,10 +16,45 @@ Mercredi 2 décembre 2026, 12 h 30. À cocher pendant le repas.
 ## L'audit des contrats de nos clients
 
 - Les incohérences les plus fréquentes chez les artisans
-- Les contrats à regarder à chaque fois
 - Une grille de lecture pour notre IA
+- Un point tous les deux ans : CA, salariés, activités déclarées
 - Où s'arrête le repérage, où commence son conseil ?
 - Analyser les contrats d'artisans qui ne sont pas ses clients : délai, conditions
+
+## Les assurances de l'artisan à auditer
+
+D'après l'intervention de Stéphane Bergamo au séminaire de Lyon (2/10/2026).
+
+### Les chantiers
+
+- RC pro : les franchises
+- Décennale : activités garanties, sous-traitance, plafonds
+- Parfait achèvement et biennale : PV de réception
+- Dommage-ouvrage et TRC du client : qui lui en parle ?
+
+### Les locaux
+
+- Multirisque pro : surface, contenu, perte d'exploitation
+- Habitation, si le bureau est à la maison
+
+### Les véhicules et le matériel
+
+- Auto ou flotte : usage déclaré, conducteurs
+- Vol des véhicules et de l'outillage
+- Marchandises transportées
+- Bris de machine, machines louées
+
+### Le dirigeant
+
+- Indemnités journalières : 65 € par jour au plus, 3 jours de carence
+- Contrat frais généraux, homme clé
+- Invalidité et décès
+- RC du dirigeant
+
+### Le juridique et l'épargne
+
+- Protection juridique, à part de la décennale
+- Retraite Madelin, épargne salariale (PEI, PERCOI)
 
 ## Au quotidien
 
