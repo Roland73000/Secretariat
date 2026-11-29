@@ -38,6 +38,7 @@ majuscules (jamais « Timops »).
 | `notes/besoins-visios.md` | la synthèse des besoins captés dans les visios des membres (prénoms et initiales seulement ; le détail nominatif est dans un Google Doc du Drive) |
 | `notes/evolutions-timops.md` | les évolutions de TimOps proposées à partir des visios, à valider par Roland |
 | Miro | la carte visuelle du projet (tableau « Projet Secrétariat BTP : vision », https://miro.com/app/board/uXjVELM5zVs=/) |
+| Drive « SAS TIMOPS » | les documents Google générés pour TimOps : à la racine du drive partagé par défaut ; quand le bon sous-dossier est évident (par exemple « Partenaires > Assurances »), proposer à Roland de les y ranger directement |
 
 ## Le CRM de BTP Performance : lecture seule
 
