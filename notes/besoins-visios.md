@@ -154,5 +154,7 @@ premiers clients possibles, sous réserve du point RGPD.
 
 *(Les nouvelles visios viendront ici, la plus récente en haut.)*
 
+- **30/11/2026** : aucune nouvelle visio. Depuis le 29/11, seulement des
+  fiches « Suivi » et une « Préparation » (non lues par principe).
 - **29/11/2026** : aucune nouvelle visio. Depuis le 28/11, seulement des
   fiches « Suivi » et « Préparation » (non lues par principe).
