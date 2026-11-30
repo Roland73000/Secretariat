@@ -152,3 +152,47 @@ déplacements). La TVA s'ajoute aux honoraires.
 5. **Nos questions du 27/11** (classes, TeamOps, déposant) recevront une
    réponse orale, lors de l'entretien qui suit la recherche. Demander un
    court compte rendu écrit de cet entretien.
+
+## La réponse de Maître G. (30/11/2026)
+
+Réponse à notre mail du 28/11 (Romain et Gaëlle en copie) :
+
+- **Les classes** : elle les fixe en rédigeant le libellé, au moment du
+  dépôt. Ses dépôts portent généralement sur **2 ou 3 classes**. Elle ne
+  dit rien de précis sur nos 35, 42, 9 et 41.
+- **Le logo** : elle conseille d'abord la **marque verbale**, car le logo
+  est déjà protégé par le droit d'auteur. Déposer le logo sert à en faire
+  un actif de la société. On peut le faire tout de suite ou plus tard.
+- **Le prix du logo** : s'il est déposé **en même temps** que le nom, ses
+  honoraires sont de **100 € HT** au lieu de 500 €, car le libellé est
+  commun.
+- **Ce qui manque** : le coût global demandé, et le prix de la recherche
+  d'antériorités pour plusieurs classes (202 € HT pour une seule).
+
+### Le coût global, calculé par nous
+
+Taxe INPI : 190 € pour la première classe, puis 40 € par classe ; elle se
+paie pour chaque dépôt, le nom et le logo séparément. Recherche comptée à
+752 € HT, comme pour une classe.
+
+| Classes | Nom seul (TTC) | Nom et logo ensemble (TTC) | Logo plus tard (TTC) |
+| --- | --- | --- | --- |
+| 2 | 1 732,40 € | 2 082,40 € | 2 562,40 € |
+| **3** | **1 772,40 €** | **2 162,40 €** | **2 642,40 €** |
+| 4 | 1 812,40 € | 2 242,40 € | 2 722,40 € |
+
+**Déposer le logo en même temps ne coûte que 390 € de plus** (pour trois
+classes). Le déposer plus tard en coûte 870 €, soit 480 € de plus.
+
+### Notre avis
+
+- **Déposer le logo avec le nom**, pour 390 €. Le droit d'auteur ne
+  protège bien qu'une œuvre dessinée par une personne. Ici, le logo vient
+  de l'idée de Romain, mais il a été dessiné avec l'IA, et cette
+  protection est donc incertaine. Le dépôt, lui, ne dépend pas de cela.
+- **Condition** : le logo doit être sûr. Gaëlle a demandé, le 30/11, si
+  le rond bleu ne fait pas penser à une scie circulaire. Il faut trancher
+  ce point avant le dépôt, car un logo déposé ne se retouche pas.
+- **Les classes** : 35 (le service) et 42 (le logiciel) au minimum. La 9
+  (l'application) et la 41 (la formation) coûtent 40 € chacune : à
+  défendre en entretien.
