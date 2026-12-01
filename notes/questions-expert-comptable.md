@@ -257,6 +257,24 @@ Dutreil) sont plus bas.
 27. Le seuil de « participation substantielle » de la convention
     France-Bulgarie : 25 % ou plus, ou plus de 25 % ? (Romain hésite entre
     24 et 30 % ; réglé le 01/12/2026 : ce sera 30 %, donc au-dessus du seuil.)
+27 bis. **Romain ne peut prendre aucune rémunération, seulement des
+    dividendes** (information reçue par Roland le 01/12/2026). La SAS
+    pose-t-elle un problème ? Notre lecture, à faire valider :
+    - la SAS n'oblige personne à être payé, et ses dividendes ne
+      supportent pas de cotisations sociales. C'est plutôt la forme qui
+      convient le mieux (en SARL, ce sont les dividendes d'un gérant
+      majoritaire qui sont chargés, ce que Romain ne serait pas) ;
+    - le vrai sujet est **le travail de Romain sur l'appli sans
+      contrepartie** : comment le payer autrement qu'en salaire ? Les
+      pistes sont l'apport du code contre ses actions (question 22), des
+      actions d'industrie (possibles en SAS) ou une facture de sa holding.
+      Une facture de sa holding compte-t-elle comme une « rémunération »
+      au sens de sa contrainte ?
+    - le risque d'un travail régulier non payé : une requalification en
+      salariat s'il y a un lien de subordination ;
+    - les dividendes suivent le capital (30 %) et n'arrivent qu'après des
+      bénéfices et l'IS : faut-il des actions de préférence (possibles en
+      SAS) pour mieux rétribuer son apport de développement ?
 
 ### Pour choisir le cabinet
 
