@@ -316,3 +316,49 @@ Solution détient 1 999 parts, Roland et son épouse une part chacun.
   le prêt de 350 000 € ?
 - Le local loué à Option & Solution compte-t-il comme un actif
   professionnel pour le pacte Dutreil de JOM FHM ?
+
+## La remarque de Manu : « environ 340 000 € d'impôts » (30/11/2026)
+
+Manu a répondu au document du 28/11 que l'IA avait oublié environ
+340 000 € d'impôts. L'hypothèse la plus probable est l'impôt sur la
+plus-value d'apport des titres d'Option & Solution : 31,4 % d'une
+plus-value d'environ 1,1 M€. Le document envoyé ne parlait d'aucun impôt,
+la remarque est juste. À confirmer avec lui : la valeur qu'il retient.
+
+**Avec JOM FHM à l'IS, cet impôt est-il dû un jour ?** (recherche du
+01/12/2026, règles de la loi de finances 2026, article 11 de la loi
+n° 2026-103 ; sources : BOFiP RPPM, CMS, cabinets de gestion de patrimoine)
+
+- **À l'apport** : rien n'est payé. La plus-value est calculée et mise en
+  report (article 150-0 B ter), à condition que la holding soit **à l'IS**
+  et contrôlée par Roland. **À l'IR, pas de report : l'impôt est dû tout
+  de suite.**
+- **L'impôt tombe** dans trois cas :
+  1. Roland **vend** ses titres de JOM FHM (ou les fait racheter ou
+     annuler) ;
+  2. JOM FHM vend Option & Solution **dans les trois ans** de l'apport
+     sans réinvestir **70 %** du prix (60 % avant 2026) dans les **trois
+     ans** dans une activité économique (holding animatrice, création ou
+     souscription au capital de sociétés opérationnelles ; immobilier et
+     finance exclus) ;
+  3. Roland **quitte la France** (exit tax).
+- **L'impôt ne tombe pas** :
+  - si JOM FHM vend Option & Solution **après trois ans** : le report
+    continue. La holding paie seulement l'IS sur la plus-value faite
+    depuis l'apport, sur 12 % de son montant (environ 3 %) ;
+  - si Roland **donne** ses titres de JOM FHM à ses enfants : le report
+    passe aux enfants, et **s'efface** s'ils gardent les titres **six
+    ans** (cinq avant 2026) ;
+  - au **décès** de Roland : le report est effacé, selon la loi
+    actuelle. **Attention** : le projet de loi de finances 2027, voté en
+    première lecture le 16/10/2026, supprimerait cet effacement. Pas
+    encore définitif.
+
+**En une ligne** : les 340 000 € ne sont dus que si Roland vend lui-même
+sa holding, quitte la France, ou si la holding revend trop tôt sans
+réinvestir. Garder, transmettre par donation, ou faire vendre par la
+holding après trois ans ne les déclenche pas.
+
+**À valider avec Manu** : sa valeur d'Option & Solution, sa lecture des
+cas ci-dessus, la donation (conditions exactes de transmission du report)
+et l'effet du projet de loi de finances 2027.
