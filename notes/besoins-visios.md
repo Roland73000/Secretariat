@@ -154,6 +154,19 @@ premiers clients possibles, sous réserve du point RGPD.
 
 *(Les nouvelles visios viendront ici, la plus récente en haut.)*
 
+- **01/12/2026** : 18 comptes rendus absents de `visios-lues.tsv` (visios
+  du 20/11 au 30/11), mais 14 sont des copies, sous un autre id Drive, de
+  visios déjà lues au lot 10. Quatre visios neuves, toutes avec un besoin :
+  **Fabien D.** (26/11 avec Teddy, 30/11 avec Theo ; signal fort) cumule
+  toutes les casquettes à 75 h par semaine, oublie des commandes, enchaîne
+  les SAV, attend ses soldes clients deux mois et vit sur la facilité de
+  caisse ; **Ludovic B.** (27/11) a 17 k€ d'impayés après la faillite d'un
+  client professionnel, des chantiers MaPrimeRénov' lancés sans trésorerie
+  et une opération qui va l'immobiliser ; **Valentin M.** (27/11) est
+  débordé et ne sait pas « dire non aux clients ». Relues ensemble, onze
+  des copies sont des mises en route de Citadelle où l'artisan repart avec
+  des devoirs qui traînent. Deux propositions nouvelles (E27, E28) et deux
+  témoignages ajoutés (E14, E15) dans `evolutions-timops.md`.
 - **30/11/2026** : aucune nouvelle visio. Depuis le 29/11, seulement des
   fiches « Suivi » et une « Préparation » (non lues par principe).
 - **29/11/2026** : aucune nouvelle visio. Depuis le 28/11, seulement des
