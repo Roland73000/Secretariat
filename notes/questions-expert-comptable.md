@@ -362,3 +362,41 @@ holding après trois ans ne les déclenche pas.
 **À valider avec Manu** : sa valeur d'Option & Solution, sa lecture des
 cas ci-dessus, la donation (conditions exactes de transmission du report)
 et l'effet du projet de loi de finances 2027.
+
+## Chemin D : sans apport, donc sans impôt en report (proposé le 01/12/2026)
+
+Demande de Roland : un montage qui ne laisse aucun impôt en report, le plus
+intelligent tout de suite. La réponse : **ne pas apporter Option & Solution,
+mais en faire la holding.**
+
+1. **Maintenant** : Option & Solution (EURL à l'IS) souscrit les 70 à 75 %
+   de TimOps à la création et en devient présidente. On ajoute à son objet
+   social la prise de participations. Pas d'apport, pas d'évaluation, pas de
+   commissaire aux apports, pas de plus-value : rien n'est imposé ni mis en
+   report. Les dividendes de TimOps remontent presque sans impôt (régime
+   mère-fille), et une vente de TimOps par Option & Solution coûte environ
+   3 %.
+2. **Plus tard, si utile** (avant de vendre BTP Performance seule, par
+   exemple) : Option & Solution apporte son activité de coaching à une
+   filiale nouvelle (apport partiel d'actif sous régime de faveur, articles
+   210 A et 210 B du CGI). L'opération se fait au niveau des sociétés : rien
+   n'est imposé chez Roland. Contrainte : garder les titres de la filiale
+   trois ans.
+3. **Option & Solution prend alors le nom de JOM FHM** : on arrive au même
+   point d'arrivée que le montage du 28/11 (une holding qui détient
+   BTP Performance, TimOps, 20 % de Com'2 et l'usufruit de la SCI), sans
+   jamais avoir fait d'apport personnel.
+
+Ce que ça règle : le défaut qui avait fait écarter Option & Solution comme
+holding (« une société d'exploitation qui détient une autre activité se
+vend mal ») disparaît avec la filialisation de l'étape 2.
+
+Ce qui ne change pas : si Roland vend un jour lui-même ses titres de la
+holding, il paie l'impôt sur toute sa plus-value, comme aujourd'hui. Ce
+n'est pas une dette créée par le montage.
+
+**À faire valider par Manu** : la souscription de TimOps par Option &
+Solution (objet social, statut de Roland), le coût et les conditions de
+l'apport partiel d'actif le moment venu (branche complète d'activité,
+transfert du bail des bureaux et des contrats), l'effet sur le pacte de
+Com'2 (Roland garde le contrôle) et sur le pacte Dutreil.
