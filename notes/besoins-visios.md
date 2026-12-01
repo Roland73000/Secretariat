@@ -154,6 +154,22 @@ premiers clients possibles, sous réserve du point RGPD.
 
 *(Les nouvelles visios viendront ici, la plus récente en haut.)*
 
+- **01/12/2026, rescan complet (dossiers déplacés)** : relecture des deux
+  dossiers sans filtre de date, puisqu'un déplacement ne change pas la date
+  de modification. Les deux dossiers sont toujours à leur place. 45
+  comptes rendus au collectif, 484 en individuel : trois jamais vus, aucune
+  copie, les trois visios du 30/11 après-midi et soir. **Gautier B.**
+  (signal fort) a un mois de retard de facturation et 17 k€ de factures
+  dehors : il vient de signer avec une assistante indépendante, 2 heures par
+  semaine pour 320 € HT par mois, avec un accès à son logiciel de factures.
+  C'est notre service, acheté ailleurs, et un repère de prix. **Thomas D.**
+  voit s'empiler les obligations de sa première salariée (document unique,
+  médecine du travail, mutuelle). Au **collectif du 30/11**, Jérôme F. a des
+  impayés de clients professionnels malgré 40 % d'acompte, et le groupe
+  conseille des factures de situation à jour fixe ; J. M. ne peut pas
+  partir en congés sans être dérangé. Deux propositions nouvelles (E29,
+  E30) et des témoignages ajoutés (E6, E7, E15, E18, E23) dans
+  `evolutions-timops.md`.
 - **01/12/2026** : 18 comptes rendus absents de `visios-lues.tsv` (visios
   du 20/11 au 30/11), mais 14 sont des copies, sous un autre id Drive, de
   visios déjà lues au lot 10. Quatre visios neuves, toutes avec un besoin :
