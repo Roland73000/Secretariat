@@ -326,3 +326,12 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   réglementé. Décision de Roland.
 - **29/11/2026** : **on étudie tous les concurrents**, à commencer par
   Limova et Standardiste.ai. Décision de Roland.
+- **01/12/2026** : **les parts de TimOps sont fixées : 70 % pour Roland,
+  30 % pour Romain.** Roland détient les siennes par Option & Solution
+  (future JOM FHM, chemin D), Romain par sa holding bulgare. Le capital de
+  départ de 1 000 € se répartit donc 700 € et 300 €. Conséquence connue : à
+  30 %, Romain dépasse le seuil de 25 % de la convention France-Bulgarie,
+  donc une éventuelle revente de ses parts pourrait être taxée en France
+  (avec restitution possible pour une société de l'Union européenne). Ni
+  les dividendes ni la gestion ne changent. Décision commune de Roland et
+  Romain.

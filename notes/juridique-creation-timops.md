@@ -7,9 +7,9 @@ juridique de Dougs (rendez-vous de la semaine prochaine) ou par un
 fiscaliste, avant de signer les statuts.
 
 Le schéma discuté :
-- Roland : 70 % (ou 75 %), en direct ou via une holding à créer ;
-- Romain : 24 % à 30 %, via sa holding bulgare ;
-- Roland a proposé 30 % au plus ; Romain parle de 24 % ou moins.
+- Roland : 70 %, via Option & Solution (chemin D) ;
+- Romain : 30 %, via sa holding bulgare ;
+- **Confirmé le 01/12/2026 : 70 % et 30 %.** (Le 26/11, Romain parlait encore de 24 % ou moins.)
 
 ---
 
@@ -403,8 +403,8 @@ toutes ses sociétés.
    règle des 183 jours pour Bali ?
 5. Sa holding bulgare a-t-elle une substance (adresse, comptes, décisions
    prises en Bulgarie, autres participations) ?
-6. Préfère-t-il 24 % (plus-value taxée en Bulgarie) ou 30 % (procédure
-   française à la revente) ?
+6. ~~Préfère-t-il 24 % (plus-value taxée en Bulgarie) ou 30 % (procédure
+   française à la revente) ?~~ Réglé le 01/12/2026 : 30 %.
 
 **Pour les deux**
 7. Quel capital de départ, et qui avance les premiers frais ? En capital

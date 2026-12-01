@@ -256,7 +256,7 @@ Dutreil) sont plus bas.
     prélevée puis remboursée) ne vise pas la holding de Romain : confirmer.
 27. Le seuil de « participation substantielle » de la convention
     France-Bulgarie : 25 % ou plus, ou plus de 25 % ? (Romain hésite entre
-    24 et 30 %.)
+    24 et 30 % ; réglé le 01/12/2026 : ce sera 30 %, donc au-dessus du seuil.)
 
 ### Pour choisir le cabinet
 
@@ -369,7 +369,7 @@ Demande de Roland : un montage qui ne laisse aucun impôt en report, le plus
 intelligent tout de suite. La réponse : **ne pas apporter Option & Solution,
 mais en faire la holding.**
 
-1. **Maintenant** : Option & Solution (EURL à l'IS) souscrit les 70 à 75 %
+1. **Maintenant** : Option & Solution (EURL à l'IS) souscrit les 70 %
    de TimOps à la création et en devient présidente. On ajoute à son objet
    social la prise de participations. Pas d'apport, pas d'évaluation, pas de
    commissaire aux apports, pas de plus-value : rien n'est imposé ni mis en
