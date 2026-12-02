@@ -113,6 +113,13 @@ et les outils existent), mais trois choses sont à peser :
   d'offres (sous-traitance ou recommandation). Lui le dire clairement dans
   le mail : c'est la façon honnête de faire les deux.
 
+**Tranché par Roland le 02/12/2026** (voir `decisions.md`) : le partage
+est retenu, avec une précision. Tout ce qui touche Romain G. passe par
+**BTP Performance** : le module de formation, les membres qui ne veulent
+que des appels d'offres, et leurs dossiers lourds. **TimOps** fait le
+reste en autonomie et, pour les dossiers lourds qu'il aurait lui-même à
+réaliser, fait appel à Romain G. comme expert.
+
 ## 4. Ce qu'il nous manque pour traiter le sujet seuls
 
 La visio ne le donne pas ; il faut le construire, à partir des sources
@@ -140,8 +147,9 @@ déjà à quelques appels d'offres.
 
 ## 5. Questions à trancher par Roland
 
-1. Appels d'offres dans TimOps : en autonomie complète, avec Romain G., ou
-   les deux comme proposé au point 3 ?
+1. ~~Appels d'offres dans TimOps : en autonomie complète, avec Romain G., ou
+   les deux comme proposé au point 3 ?~~ Tranché le 02/12/2026 : le
+   partage, voir le point 3.
 2. On propose à Romain G. le module de formation dans BTP Performance ? Si
    oui, à quelles conditions (rémunération, droits sur les vidéos) ?
 3. On compte dans le CRM combien de membres répondent déjà aux marchés

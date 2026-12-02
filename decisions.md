@@ -335,3 +335,17 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   (avec restitution possible pour une société de l'Union européenne). Ni
   les dividendes ni la gestion ne changent. Décision commune de Roland et
   Romain.
+- **02/12/2026** : **les appels d'offres, partagés entre TimOps et
+  Romain G.** (spécialiste des marchés publics, visio du 02/12/2026).
+  - **Dans BTP Performance, avec Romain G.** : le module de formation sur
+    les marchés publics ; les membres qui ne veulent que des appels
+    d'offres, et les dossiers lourds des membres, lui sont confiés.
+  - **Dans TimOps, en autonomie** : la veille, les pièces administratives
+    tenues à jour, la candidature pré-remplie, le premier jet du mémoire,
+    le prix avec la bibliothèque d'ouvrages et l'après-marché. Pour les
+    dossiers lourds que TimOps aurait à réaliser, c'est TimOps qui fait
+    appel à Romain G. comme expert.
+  Raison : rester loyal envers Romain G. (Roland lui a dit ne pas vouloir
+  être son concurrent), s'appuyer sur un vrai praticien là où Roland n'a
+  pas l'expérience, et garder dans TimOps tout ce qui découle du
+  secrétariat. Décision de Roland.
