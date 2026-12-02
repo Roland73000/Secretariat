@@ -418,3 +418,29 @@ Solution (objet social, statut de Roland), le coût et les conditions de
 l'apport partiel d'actif le moment venu (branche complète d'activité,
 transfert du bail des bureaux et des contrats), l'effet sur le pacte de
 Com'2 (Roland garde le contrôle) et sur le pacte Dutreil.
+
+## Chemin E : je souscris mes 70 % de TimOps en direct (proposé le 02/12/2026)
+
+Option & Solution est une **EURL** : Roland, gérant majoritaire, s'y paie en
+rémunération, pas en dividendes (au-delà de 10 % du capital, les dividendes
+d'EURL supportent les cotisations de TNS). TimOps sera une **SAS** : ses
+dividendes versés à une personne ne supportent que la flat tax, sans
+cotisations sociales.
+
+D'où le chemin E : Roland souscrit lui-même ses 70 % de TimOps, avec son
+argent personnel, et la préside. Option & Solution ne bouge pas. Romain garde
+ses 30 % par sa holding.
+
+- **Pour E** : dividendes de SAS pour Roland (environ 7 000 € nets pour
+  10 000 €, contre environ 4 500 à 5 500 € en passant par l'EURL) ; aucune
+  formalité ; option IR possible les 5 premières années si TimOps démarre en
+  perte ; on peut apporter les titres à une holding plus tard, à peu de frais
+  tant que TimOps vaut peu.
+- **Pour D** : financement de TimOps par la trésorerie de BTP Performance ;
+  argent laissé à réinvestir presque sans impôt ; revente taxée à environ 3 %.
+- **Le vrai sujet** : Roland veut-il se rémunérer avec les dividendes de
+  TimOps, ou laisser l'argent dans ses sociétés pour réinvestir ?
+
+Document pour Manu : `envois/manu-chemins-d-e.html` et
+`envois/TimOps-chemins-D-E.pdf` (deux schémas, tableau, questions à cocher).
+À trancher avec Manu.
