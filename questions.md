@@ -128,6 +128,8 @@
   en l'automatisant au maximum. Modèle étudié : RT Connecting, voir
   `notes/veille/fiche-rt-connecting.md`. À trancher : inclus, en option ou
   au succès ? Partenaire ou concurrent de RT Connecting ?
+  Visio du 02/12/2026 avec Romain G., spécialiste des marchés publics :
+  enseignements, proposition et questions dans `notes/appels-offres.md`.
 - Idée de Roland (24/11) : **une banque partenaire**. Avec elle, on a tout
   pour accompagner les créateurs d'entreprise ; et pour les artisans
   mécontents de leur banque, un partenaire fort. À trouver : la bonne
