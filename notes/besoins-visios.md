@@ -154,6 +154,21 @@ premiers clients possibles, sous réserve du point RGPD.
 
 *(Les nouvelles visios viendront ici, la plus récente en haut.)*
 
+- **02/12/2026** : six comptes rendus absents de `visios-lues.tsv`. Deux
+  sont des copies renommées de visios du 19/11 déjà lues (Vincent F. et
+  Sylvain J.). Quatre lus : **Jérémie C.** (01/12, lancement avec Roland)
+  fait son administratif et ses devis le samedi matin, attend le paiement
+  d'une mairie sans passer par Chorus Pro, et veut sortir d'un contrat de
+  site internet de plusieurs années ; sa conjointe, ancienne secrétaire
+  comptable, pourrait rejoindre l'entreprise (profil « bras droit »).
+  **Jean-Charles B.** (01/12, Citadelle avec Roland) se perd entre le
+  logiciel du comptable, celui des devis et Citadelle, et repart avec des
+  ressaisies. **Sébastien D.** (17/11 et 20/11 avec Teddy, démarrage en
+  janvier) travaille 60 heures par semaine, a raté six embauches sur neuf
+  (il veut apprendre à recruter lui-même) et tient son planning sur un
+  tableur. Une proposition nouvelle (E31, Chorus Pro) et des témoignages
+  ajoutés (E5, E7, E20, E27) dans `evolutions-timops.md`.
+
 - **01/12/2026, rescan complet (dossiers déplacés)** : relecture des deux
   dossiers sans filtre de date, puisqu'un déplacement ne change pas la date
   de modification. Les deux dossiers sont toujours à leur place. 45
