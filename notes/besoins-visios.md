@@ -154,6 +154,7 @@ premiers clients possibles, sous réserve du point RGPD.
 
 *(Les nouvelles visios viendront ici, la plus récente en haut.)*
 
+- **03/12/2026** : dix-huit comptes rendus absents de `visios-lues.tsv`, mais seize sont des copies, sous un nouvel id Drive, de visios déjà lues (onboardings Citadelle avec Theo du 20/11 au 30/11). Deux visios neuves : **Gonzague H.** (02/12 avec Roland ; signal fort) a des factures en retard, paie déjà une secrétaire auto-entrepreneuse 15 heures par mois à 42 € de l'heure et hésite à embaucher au bureau ; le contrôle des factures et bons de livraison lui prend deux heures et demie. C'est notre service, acheté ailleurs, et un second repère de prix. **Jérémy R.** (01/12 avec Theo) doit requalifier les achats saisis par ses ouvriers (E1). Une proposition nouvelle (E32) dans `evolutions-timops.md`.
 - **02/12/2026** : six comptes rendus absents de `visios-lues.tsv`. Deux
   sont des copies renommées de visios du 19/11 déjà lues (Vincent F. et
   Sylvain J.). Quatre lus : **Jérémie C.** (01/12, lancement avec Roland)
