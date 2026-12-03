@@ -94,14 +94,14 @@ les coûts réels des SMS et de WhatsApp Business au moment de choisir.
 ## Capital de TimOps (proposition de Roland, 28/11/2026)
 
 - **Capital de départ : 1 000 €**, réparti comme les parts : 700 € pour
-  la holding de Roland (Option & Solution, future JOM FHM), 300 € pour la
+  la holding de Roland (Option & Solution), 300 € pour la
   holding de Romain. Les parts 70 % et 30 % sont confirmées le 01/12/2026.
 - Les besoins de lancement (logiciels, premiers salaires, marketing)
   passent en **apports en compte courant**, versés au fur et à mesure et
   remboursables sans impôt quand TimOps gagne de l'argent.
 - Pourquoi : peu de trésorerie bloquée au départ, cohérent avec les
   « moins de 500 € » évoqués par Romain le 26/11 pour sa part, et un petit
-  capital suffit à JOM FHM pour payer ses 700 €.
+  capital suffit à Option & Solution pour payer ses 700 €.
 - Limite : 1 000 € peut paraître modeste face à une banque ou un gros
   client ; on pourra monter à 3 000 € (2 100 / 900) sans rien changer au
   reste.

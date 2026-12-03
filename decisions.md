@@ -328,7 +328,7 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   Limova et Standardiste.ai. Décision de Roland.
 - **01/12/2026** : **les parts de TimOps sont fixées : 70 % pour Roland,
   30 % pour Romain.** Roland détient les siennes par Option & Solution
-  (future JOM FHM, chemin D), Romain par sa holding bulgare. Le capital de
+  (qui devient holding, chemin D), Romain par sa holding bulgare. Le capital de
   départ de 1 000 € se répartit donc 700 € et 300 €. Conséquence connue : à
   30 %, Romain dépasse le seuil de 25 % de la convention France-Bulgarie,
   donc une éventuelle revente de ses parts pourrait être taxée en France
@@ -349,3 +349,16 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   être son concurrent), s'appuyer sur un vrai praticien là où Roland n'a
   pas l'expérience, et garder dans TimOps tout ce qui découle du
   secrétariat. Décision de Roland.
+- **03/12/2026** (rendez-vous avec Manu, l'expert-comptable) : **le
+  montage retenu est le chemin D, et Option & Solution garde son nom.**
+  - **Option & Solution devient la holding de Roland** : elle souscrit les
+    70 % de TimOps et ajoute la prise de participations à son objet social.
+    Aucun apport des titres de Roland, donc aucune plus-value d'apport.
+  - **BTP Performance devient une SAS**, filiale d'Option & Solution (apport
+    de l'activité, calendrier à caler avec Manu).
+  - **Elle n'est pas renommée JOM FHM.** Le nom et le logo de JOM FHM restent
+    en réserve. Le chemin E (les 70 % en direct) n'est pas retenu.
+  Raison : pas d'impôt en report, presque pas de formalités, et la
+  trésorerie de BTP Performance peut financer TimOps. Garder le nom évite de
+  tout changer (contrats, bail de la SCI, pacte de Com'2). Décision de
+  Roland, après son rendez-vous avec Manu.

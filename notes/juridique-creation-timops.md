@@ -7,7 +7,7 @@ juridique de Dougs (rendez-vous de la semaine prochaine) ou par un
 fiscaliste, avant de signer les statuts.
 
 Le schéma discuté :
-- Roland : 70 %, via Option & Solution (chemin D) ;
+- Roland : 70 %, via Option & Solution, qui devient holding (chemin D, retenu le 03/12/2026) ;
 - Romain : 30 %, via sa holding bulgare ;
 - **Confirmé le 01/12/2026 : 70 % et 30 %.** (Le 26/11, Romain parlait encore de 24 % ou moins.)
 

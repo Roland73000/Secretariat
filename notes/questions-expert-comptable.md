@@ -444,3 +444,12 @@ ses 30 % par sa holding.
 Document pour Manu : `envois/manu-chemins-d-e.html` et
 `envois/TimOps-chemins-D-E.pdf` (deux schémas, tableau, questions à cocher).
 À trancher avec Manu.
+
+## Décision du 03/12/2026, après le rendez-vous avec Manu
+
+**Chemin D retenu.** Option & Solution devient la holding et garde son nom
+(pas de JOM FHM) ; elle souscrit les 70 % de TimOps. BTP Performance devient
+une SAS, filiale d'Option & Solution. Le chemin E n'est pas retenu.
+
+Reste à caler avec Manu : le calendrier et le coût de l'apport de l'activité
+BTP Performance à sa SAS, et le changement d'objet social d'Option & Solution.

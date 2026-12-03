@@ -2,6 +2,11 @@
 
 Décidé le 27/11/2026 (voir `decisions.md`).
 
+> **03/12/2026 : mis en réserve.** Après le rendez-vous avec Manu, Option &
+> Solution devient la holding de Roland et **garde son nom** (voir
+> `decisions.md`). Le nom JOM FHM et son logo restent disponibles pour plus
+> tard.
+
 ## Le nom et la signature
 
 - **JOM FHM**, qui se dit « djom, èf-ach-èm ».
