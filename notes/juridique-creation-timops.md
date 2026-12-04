@@ -435,6 +435,42 @@ toutes ses sociétés.
 - les dividendes d'Option & Solution versés à la holding : pas de
   cotisations sociales de gérant.
 
+Mise à jour du 04/12/2026, chemin D et parts confirmées : il n'y a plus
+de holding à créer ni d'apport (les deux derniers points tombent). À
+ajouter : Option & Solution associée à 70 % et présidente ; Romain
+payé seulement en dividendes (question 27 bis de
+`questions-expert-comptable.md`).
+
+### La lettre de mission de Dougs (reçue le 04/12/2026)
+
+Elle ne couvre que la **création** de TimOps, en deux étapes payées
+avant chacune :
+1. **le rendez-vous préalable et le choix du statut : 80 € HT**. Le droit
+   de rétractation s'arrête dès que le rendez-vous commence ;
+2. **les formalités : à partir de 378,33 € HT**, frais de greffe et
+   d'annonce légale compris. Des honoraires de plus sont possibles sur
+   devis pour des « actes complémentaires ». Le droit de rétractation
+   s'arrête dès que le projet de statuts est mis à disposition.
+
+Ce qu'elle ne couvre pas : la tenue de la comptabilité (une autre
+mission, plus tard), probablement le pacte d'associés, et le changement
+d'objet social d'Option & Solution (une formalité d'Option & Solution,
+à faire de son côté).
+
+Points d'attention :
+- **Dougs n'est responsable de rien de ce qu'on saisit mal** dans ses
+  paramètres : capital, répartition 700 € et 300 €, présidence, objet
+  social, adresse du siège sont à saisir avec soin ;
+- **pièces demandées** : identités, Kbis et statuts des sociétés
+  associées. Pour Option & Solution, les statuts à jour avec la prise de
+  participations ; pour la holding de Romain, l'extrait du registre
+  bulgare traduit ;
+- **demander un prix ferme pour l'étape 2** avant de la lancer : deux
+  sociétés associées, dont une étrangère, peuvent être vues comme un cas
+  particulier ;
+- **ne lancer l'étape 2 qu'après l'avis de Manu sur le chemin D**, puisque
+  la rétractation tombe dès que les statuts sont proposés.
+
 ---
 
 ## Sources
