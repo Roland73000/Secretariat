@@ -371,3 +371,14 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   embauche ; une salariée à temps partiel coûte au moins 24 heures par
   semaine, ce que peu d'artisans savent. Les prix de TimOps y restent des
   hypothèses. Décision de Roland.
+- **04/12/2026** : **deux services entrent dans l'offre de TimOps**, nés
+  des visios du 03/12 :
+  - **les dossiers d'aides à l'investissement et les crédits d'impôt
+    (E33)** : TimOps rassemble les pièces, remplit, dépose et suit le
+    versement ; l'artisan ou son expert-comptable signe (cadrage dans
+    `notes/dossiers-aides.md`) ;
+  - **la fiche de poste type de la conjointe au bureau (E34)**, remise au
+    démarrage de la formule « bras droit » (`outils/fiche-de-poste-conjointe.md`).
+  Raison : un membre a payé 11 000 € d'honoraires pour des dossiers
+  d'aides, et une conjointe qui arrive au bureau n'a pas de fiche de poste.
+  Décision de Roland.
