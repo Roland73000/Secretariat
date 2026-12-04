@@ -93,6 +93,13 @@
 - Rendez-vous à prendre par Roland : Emmanuel N., l'Ordre des
   experts-comptables de Savoie, Dougs, Costructor.
 
+## Les dossiers d'aides (E33, voir `notes/dossiers-aides.md`)
+
+- **Plus tard (04/12/2026)** : dresser la liste vérifiée des aides à
+  l'investissement pour la Savoie et Auvergne-Rhône-Alpes, avec les liens
+  officiels. Puis trancher : aides couvertes au départ, prix par dossier,
+  convention avec l'expert-comptable, qui monte les dossiers.
+
 ## Prix et économie
 
 - Quel prix, et sous quelle forme (forfait mensuel, à l'heure, à la tâche) ?
