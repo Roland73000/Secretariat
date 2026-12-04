@@ -382,3 +382,9 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   Raison : un membre a payé 11 000 € d'honoraires pour des dossiers
   d'aides, et une conjointe qui arrive au bureau n'a pas de fiche de poste.
   Décision de Roland.
+- **04/12/2026** : **le schéma de structuration des sociétés est validé**
+  (`envois/schema-societes.png` et `.pdf`) : Option & Solution en holding
+  (orange), BTP Performance en SAS à créer (vert), TimOps à 70 / 30 (bleu),
+  Com'2 à 20 % avec Lilian à 80 % (violet), la SCI avec l'usufruit pour
+  Option & Solution et la nue-propriété pour la famille (rose). Décision de
+  Roland.
