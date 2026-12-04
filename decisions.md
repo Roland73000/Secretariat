@@ -362,3 +362,12 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   trésorerie de BTP Performance peut financer TimOps. Garder le nom évite de
   tout changer (contrats, bail de la SCI, pacte de Com'2). Décision de
   Roland, après son rendez-vous avec Manu.
+- **04/12/2026** : **le comparatif « secrétaire indépendante, salariée de
+  bureau ou TimOps » (E32) est retenu** comme outil de vente. Premier jet :
+  `outils/comparatif-secretariat.html`, un simulateur où l'artisan règle son
+  besoin en heures et voit le coût mensuel des trois options, plus ce que
+  chacune couvre (congés, téléphone, encadrement). Raison : un membre hésite
+  aujourd'hui entre sa secrétaire indépendante à 42 € de l'heure et une
+  embauche ; une salariée à temps partiel coûte au moins 24 heures par
+  semaine, ce que peu d'artisans savent. Les prix de TimOps y restent des
+  hypothèses. Décision de Roland.
