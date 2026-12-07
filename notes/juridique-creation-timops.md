@@ -371,6 +371,34 @@ pour ce qui doit rester confidentiel :
 - la politique de dividendes (bootstrap : réinvestir d'abord) ;
 - les comptes courants et qui avance quoi au démarrage.
 
+Liste complétée le 07/12/2026, avant le rendez-vous de création avec Dougs
+(dix thèmes) :
+1. **Rôles et engagements** : ce que chacun apporte (Romain : le
+   développement et la maintenance de l'appli ; Roland : le commercial, les
+   clients de BTP Performance), le temps consacré.
+2. **Propriété intellectuelle** : cession écrite à TimOps de tout le code
+   développé par Romain ou sa holding, la marque au nom de TimOps.
+3. **Gouvernance** : Option & Solution présidente ; une liste courte de
+   décisions qui demandent l'accord de Romain (emprunt important, vente
+   d'un actif, entrée d'un associé) ; son droit d'information.
+4. **Argent** : politique de dividendes (réinvestir d'abord, puis une règle
+   de distribution, puisque Romain n'est payé qu'en dividendes), comptes
+   courants, besoins de financement futurs.
+5. **Conflits d'intérêts entre sociétés** : les conventions avec Option &
+   Solution, BTP Performance et Citadelle (mise à disposition de Gaëlle et
+   Flavien, licence) à prix de marché, connues des deux associés.
+6. **Transfert des actions** : inaliénabilité de 3 à 5 ans, préemption,
+   agrément, sortie conjointe pour Romain, sortie forcée pour Roland en cas
+   d'offre sur 100 % (seuil de déclenchement à fixer à 70 %).
+7. **Départ d'un associé** : bon ou mauvais départ (good / bad leaver),
+   prix de rachat, méthode de valorisation fixée d'avance.
+8. **Changement de contrôle** : si la holding bulgare de Romain (ou Option &
+   Solution) change de mains, TimOps peut racheter les actions.
+9. **Non-concurrence, non-sollicitation, confidentialité** : durée, secteur
+   (BTP), territoire.
+10. **Imprévus** : décès, incapacité, blocage (médiation, puis clause de
+    rachat), langue (français, traduction pour Romain), loi française.
+
 Le pacte d'associés n'est pas toujours dans l'offre de création de Dougs :
 à demander au rendez-vous. Sinon, l'avocate de Roland qui fait le dépôt de
 marque peut le rédiger.
