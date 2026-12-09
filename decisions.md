@@ -388,3 +388,10 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   Com'2 à 20 % avec Lilian à 80 % (violet), la SCI avec l'usufruit pour
   Option & Solution et la nue-propriété pour la famille (rose). Décision de
   Roland.
+- **09/12/2026** : **la société s'appelle TimOps**, malgré la SARL TIMOPS
+  de La Réunion (informatique, créée en 2025, sans marque déposée) : les
+  statuts et le compte bancaire de la création se font sous ce nom. Côté
+  marque, la classe 42 sera peut-être restreinte au logiciel de gestion
+  des entreprises du bâtiment (à voir avec Maître G.). Raison : activités
+  et territoires différents (secrétariat du BTP en métropole, programmation
+  à La Réunion), donc un risque de confusion faible. Décision de Roland.
