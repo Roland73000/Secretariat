@@ -51,6 +51,28 @@ Soit environ 620 € de taxes pour les deux, plus les honoraires.
   France : le risque est faible chez nous. Il compte si TimOps va aux
   États-Unis, ou si GitLab étend sa marque en Europe.
 - **timops.com** est réservé depuis 2021 par un tiers, sans site.
+- **Une société TIMOPS existe déjà** (signalée par un juriste à Roland,
+  vérifiée le 09/12/2026 dans l'Annuaire des entreprises) : SARL TIMOPS,
+  SIREN 989 260 963, créée le 08/07/2025 à Saint-Paul (La Réunion), code
+  NAF 62.01Z (programmation informatique), gérant Florian G., qui dirige
+  aussi depuis 2016 une SARL TIMO, informatique, au même endroit.
+  **Aucune marque TIMOPS** n'est déposée, ni en France, ni dans l'Union
+  européenne, ni ailleurs (TMview, 09/12/2026 : seule STIMOPS, marque
+  française de 2007, expirée). TEAMOPS : marques américaines (GitLab en
+  classe 41 ; deux autres titulaires, sécurité et logiciel de maintenance)
+  et canadienne (GitLab, classes 35 et 41) ; rien en France ni en Europe.
+  **Notre lecture** :
+  - une dénomination sociale antérieure peut s'opposer à notre marque
+    (opposition à l'INPI dans les deux mois de la publication, ou action
+    en nullité) s'il y a **risque de confusion** et si son usage dépasse
+    le niveau local ;
+  - le recouvrement est faible pour le secrétariat (classes 35 et 41),
+    réel pour le logiciel (classes 42 et 9) ;
+  - le vrai danger est qu'elle **dépose TIMOPS avant nous** ;
+  - **à faire** : demander à Maître G. une recherche d'antériorités qui
+    inclut les dénominations sociales, avec son avis sur cette société,
+    **avant l'étape 2 de Dougs** (les statuts fixent le nom), puis déposer
+    vite. Ne pas contacter la société avant d'avoir déposé.
 - **Le logo** : il faut que TimOps en détienne les droits (cession écrite
   si un graphiste le dessine ; question à poser si l'IA y a contribué).
 - **L'Europe** : après le dépôt français, on a six mois pour étendre à
