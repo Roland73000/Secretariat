@@ -501,6 +501,179 @@ Points d'attention :
 
 ---
 
+## 7. Le projet de statuts de Dougs (reçu le 10/12/2026)
+
+Dougs a envoyé le 10/12 le projet de statuts (31 pages), la liste des
+souscripteurs et l'autorisation de domiciliation. Tâche Dougs : valider
+le projet **avant le 14/12/2026**. Les ajustements des points essentiels
+sont gratuits ; des clauses sur mesure sont facturées en plus.
+
+### Ce qui est bon
+
+- SAS, siège au 395 rue de la Bataillarde (domiciliation chez Option &
+  Solution), premier exercice jusqu'au 30/06/2028, puis du 1er juillet au
+  30 juin.
+- Option & Solution présidente, durée illimitée, révocable à la majorité
+  simple : Roland garde la main.
+- Modifications des statuts aux deux tiers : Roland décide seul à 70 %,
+  comme choisi le 26/11. Unanimité seulement pour toucher aux clauses
+  d'agrément, de préemption et d'inaliénabilité (imposé par la loi).
+- Agrément de tout nouvel associé à la majorité simple ; préemption ; le
+  changement de contrôle d'une société associée vaut cession et doit être
+  agréé, avec rachat forcé en cas de refus. C'est le thème 8 du pacte,
+  déjà dans les statuts.
+- Exclusion d'un associé aux deux tiers (changement de contrôle, violation
+  du pacte, comportement nuisible), prix fixé par un expert. Très
+  protecteur pour Roland ; Romain peut le trouver dur, à lui expliquer.
+- Tentative amiable avant tout procès.
+
+### Ce qu'il faut faire corriger avant le 14/12
+
+1. **ATS Capital LTD « au capital de 0,00 € »** : faux. Mettre le capital
+   réel de la holding bulgare (à demander à Romain ; la Bulgarie est
+   passée à l'euro le 01/01/2026), et la bonne mention du registre : « immatriculée au registre du
+   commerce bulgare sous le numéro 208884364 », pas « RCS ». La ligne
+   actuelle est en plus mal formée (« sous le numéro Numéro
+   d'immatriculation »).
+2. **Le capital : 1 500 € en 150 actions de 10 €** (105 pour Option &
+   Solution, 45 pour ATS). Le 70/30 est juste, mais une action vaut
+   0,67 % : impossible de céder 1 % ou d'attribuer de petites parts à un
+   futur associé ou salarié. Vérifier que 1 500 € est bien le capital voulu
+   (Roland proposait 1 000 € le 28/11), et demander **1 500 actions de
+   1 €** (1 050 et 450) : même capital, découpage fin, aucun coût.
+3. **L'objet social** : retirer « le recouvrement amiable de créances ».
+   C'est une activité réglementée (assurance, compte de cantonnement,
+   déclaration au procureur dès qu'on encaisse pour un client). Écrire
+   plutôt « la relance des factures et le suivi administratif des
+   paiements pour le compte des clients », qui couvre E35 sans encaisser.
+   Préciser aussi « la programmation de logiciels » en « la conception et
+   l'exploitation d'outils de gestion pour les entreprises du bâtiment » :
+   ça éloigne TimOps de la SARL TIMOPS de La Réunion (édition de
+   logiciels) et ça colle à la classe 42 restreinte.
+4. **Le directeur général (ATS Capital LTD)** a, vis-à-vis des tiers, les
+   mêmes pouvoirs que le président : il peut signer seul un contrat, un
+   emprunt, une embauche au nom de TimOps. Ajouter dans les statuts (ou au
+   minimum dans le pacte) une liste de décisions qui demandent l'accord
+   préalable du président : emprunt, embauche, contrat au-delà d'un
+   montant, vente d'un actif, ouverture de compte. Et vérifier avec Dougs
+   qu'un mandat de DG non rémunéré, tenu par une société étrangère, ne
+   crée aucune difficulté fiscale ou sociale pour Romain.
+5. **La clause d'apport en industrie (art. 11)** : clause type, sans
+   objet ici. La retirer, sauf si Romain apporte son travail contre des
+   actions (question 8 de la section 5, toujours ouverte).
+6. **L'inaliénabilité** : absente. L'ajouter maintenant coûte moins cher
+   qu'après, puisqu'elle demande l'unanimité : 3 ans sans cession possible,
+   sauf accord des deux. Les autres absences (sortie conjointe, sortie
+   forcée, propriété du code, non-concurrence, départ d'un associé) vont
+   dans le pacte.
+
+Rien n'est à signer avant que ces points soient revus : le droit de
+rétractation chez Dougs est déjà tombé (statuts mis à disposition), mais
+les corrections des points essentiels restent gratuites.
+
+---
+
+## 8. Le pacte d'associés : partir de celui de Com'2
+
+Le pacte signé pour l'agence Com'2 (Drive, « Pacte d'associés.pdf »,
+16 pages) est un bon squelette. Mais **les rôles sont inversés** : chez
+Com'2, Option & Solution est l'investisseur minoritaire (20 %) face au
+fondateur Lilian ; chez TimOps, Option & Solution est majoritaire et
+présidente, et c'est Romain le minoritaire. Il faut donc relire chaque
+clause en se demandant qui elle protège. Et Com'2 est une SARL : les
+renvois à l'article L.223-14 et au « gérant » deviennent L.227-14 et
+« président » en SAS.
+
+### Ce qu'on reprend presque tel quel
+
+- **Définitions, déclarations, primauté du pacte sur les statuts**
+  (articles 1 à 4).
+- **La notification de tout projet de cession** avec l'identité de
+  l'acheteur, son bénéficiaire final et le prix (article 7).
+- **La préemption** à 30 jours, sur la totalité des titres, prix fixé par
+  un expert (article 1843-4) en cas d'opération complexe (article 8).
+- **La sortie conjointe** (article 9) : si des associés détenant plus de
+  50 % vendent, l'autre peut vendre au même prix. Chez TimOps, c'est la
+  protection de Romain : à garder, elle rassure le minoritaire.
+- **La sortie forcée** (article 10) : sur une offre pour 100 % acceptée
+  par 50 %, tout le monde vend. Chez TimOps, mettre le seuil à 70 % (Roland
+  peut vendre toute la société seul) et ajouter un prix plancher, sinon
+  Romain refusera.
+- **Le changement de contrôle** (article 12) : si la holding d'un associé
+  change de mains, l'autre peut racheter ses titres à dire d'expert. À
+  écrire dans les deux sens (ATS Capital et Option & Solution).
+- **La coordination avec l'agrément**, l'engagement de vote et le mandat
+  donné au président pour signer l'agrément (article 13).
+- **L'anti-dilution** (article 16), la durée de 10 ans renouvelable par
+  5 ans (article 17), la société « gestionnaire du pacte » (article 18),
+  la confidentialité (article 19), l'adhésion des nouveaux associés
+  (article 20), les notifications par recommandé ou courriel confirmé
+  (article 21), la loi française (article 22), la renonciation à
+  l'imprévision (article 23).
+
+### Ce qu'on retourne
+
+- **Le droit d'information renforcé** (article 6) : chez Com'2, c'est
+  Roland qui le reçoit. Chez TimOps, c'est Romain : un point trimestriel
+  (chiffre d'affaires, trésorerie, clients, décisions), ce qui évite toute
+  suspicion à 9 000 km.
+- **L'option d'achat et de vente à tout moment** (article 11) : chez
+  Com'2, le fondateur peut racheter l'investisseur quand il veut, et
+  l'investisseur peut lui revendre quand il veut. Chez TimOps, une option
+  ouverte « à tout moment » serait trop brutale pour Romain. La remplacer
+  par la clause de départ (ci-dessous), avec des cas précis.
+
+### Ce qui manque au pacte de Com'2 et qu'il faut ajouter
+
+1. **Rôles et engagements** : Romain sur le développement et la
+   maintenance de l'appli, Roland sur le commercial, l'image et les
+   clients de BTP Performance ; le temps consacré.
+2. **Propriété intellectuelle** : cession écrite à TimOps de tout le code
+   écrit par Romain ou ATS Capital pour TimOps (droits d'auteur), la
+   marque au nom de TimOps. C'est la clause la plus importante : sans
+   elle, la valeur de TimOps appartient à Romain.
+3. **Limites de pouvoirs du DG** (si Dougs ne les met pas dans les
+   statuts).
+4. **Politique de dividendes** : réinvestir d'abord, puis une règle
+   écrite (par exemple distribuer au moins 30 % du résultat dès que la
+   trésorerie couvre trois mois de charges), puisque Romain n'est payé
+   qu'en dividendes. Comptes courants : qui avance quoi, rémunérés ou non.
+5. **Conventions entre sociétés** (Option & Solution, BTP Performance,
+   Citadelle, ATS Capital) : à prix de marché, écrites, connues des deux.
+6. **Départ d'un associé** (bon ou mauvais départ) : départ volontaire
+   avant 3 ans, faute grave, arrêt du travail sur l'appli ; prix à la
+   valeur nominale ou décotée pour un mauvais départ, à dire d'expert
+   pour un bon départ. Formule de valorisation fixée d'avance (par exemple
+   un multiple du chiffre d'affaires récurrent).
+7. **Inaliénabilité** de 3 ans (si elle n'entre pas dans les statuts).
+8. **Non-concurrence et non-sollicitation** : pas d'activité concurrente
+   de secrétariat ou de logiciel de gestion pour le BTP, pendant la
+   présence au capital et 2 ans après, en France ; pas de débauchage des
+   secrétaires ni des clients.
+9. **Blocage** : médiation, puis clause de rachat.
+10. **Décès et incapacité** du dirigeant d'une holding.
+11. **Langue** : version française qui fait foi, traduction anglaise pour
+    Romain.
+
+### Comment le faire rédiger
+
+Trois options :
+- **Dougs** : clauses sur mesure facturées en plus ; leur demander un
+  devis en joignant le pacte de Com'2 et la liste ci-dessus.
+- **Maître G.**, qui s'occupe déjà de la marque : un seul interlocuteur
+  pour la propriété intellectuelle et le pacte.
+- **Adapter nous-mêmes le pacte de Com'2** avec la liste ci-dessus, puis
+  faire relire par un avocat : le moins cher, mais la relecture reste
+  indispensable (clauses de départ et de non-concurrence souvent
+  annulées si mal écrites).
+
+Ma recommandation : **faire relire par Maître G. une version adaptée par
+nos soins**, signée en même temps que les statuts ou juste après
+l'immatriculation, et en tout cas avant que Romain écrive du code pour
+TimOps.
+
+---
+
 ## Sources
 
 - BOFiP, taux réduit d'IS des PME et sociétés interposées (§ 120, 160, 190,
