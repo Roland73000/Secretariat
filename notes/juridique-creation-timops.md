@@ -748,6 +748,21 @@ mots discret comme Duoro vieillit mieux qu'un nom de famille en clair.
 Écartés : Durandal (l'épée de Roland, 201 sociétés), Roncevaux, Paladin,
 Olifant, Mortaise, Faîtière, La Gâche (tous pris).
 
+**Premier contrôle côté marques (data.inpi.fr, 11/12)**, qui couvre les
+marques françaises, européennes et internationales :
+- **Truelle & Plume** : aucune marque, aucune société. Le nom le plus sûr
+  à ce stade ;
+- **Olyfant** : aucune marque identique ; la plus proche est « OLYFIT »
+  (fitness, enregistrée notamment en classe 35), et une cinquantaine de
+  marques « Olifant » existent dans d'autres classes (jouets, véhicules…).
+  Risque de ressemblance à faire juger par Maître G. ;
+- les autres noms n'ont pas pu être vérifiés : le site de l'INPI bloque
+  les recherches répétées.
+
+Ce contrôle ne remplace pas la recherche de similarité de Maître G. :
+il ne repère que les noms proches à l'écrit, pas les ressemblances de son
+ou de sens.
+
 Aucune vérification n'est encore faite côté marques (INPI) : Maître G.
 doit vérifier le nom retenu dans les classes 35 et 42, car un nom de
 société peut aussi entrer en conflit avec une marque déjà déposée.
