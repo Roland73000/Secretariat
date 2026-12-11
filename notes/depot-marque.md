@@ -218,3 +218,45 @@ classes). Le déposer plus tard en coûte 870 €, soit 480 € de plus.
 - **Les classes** : 35 (le service) et 42 (le logiciel) au minimum. La 9
   (l'application) et la 41 (la formation) coûtent 40 € chacune : à
   défendre en entretien.
+
+## Le rendez-vous du 11/12/2026 avec Maître G.
+
+Compte rendu Gemini dans le Drive (« Maître Margaux … 2026/12/11 13:31 »).
+
+**Ce qu'elle lance** : la recherche d'antériorité sur TimOps, avec un
+rapport sous 72 heures, puis son avis sur la faisabilité du nom. La note
+d'honoraires vient une fois la prestation faite.
+
+**Ce qu'elle a expliqué**
+- **D'abord l'antériorité, ensuite le dépôt** : la recherche peut sortir
+  des choses qu'on n'a pas vues (comme la SARL de La Réunion).
+- **La marque verbale d'abord** ; le logo est un plus, jamais à la place.
+  Un logo déposé ne se modifie pas : s'il change, on redépose. Elle dit
+  que le logo est déjà protégé par le droit d'auteur. **À lui signaler** :
+  le nôtre a été dessiné avec l'IA, donc ce droit d'auteur est incertain
+  (voir « Notre avis » plus haut). C'est un argument pour déposer le logo
+  le même jour, au tarif réduit qu'elle propose dans ce cas.
+- **Le dépôt peut se faire au nom de la société en formation** ; on envoie
+  ensuite le Kbis et elle fait corriger le titulaire à l'INPI. Le dépôt
+  n'attend donc pas l'immatriculation.
+- **Six mois de priorité** après le dépôt français pour étendre la marque
+  à l'étranger.
+- **Pas de marque de l'Union européenne au départ** : c'est un titre
+  unique qui tombe en entier s'il existe une antériorité dans un seul
+  pays, et après cinq ans il faut prouver l'usage dans un nombre important
+  de pays. On commence par la France, on étend plus tard s'il y a un
+  marché (Italie, Europe).
+- **Usage obligatoire** : passé cinq ans, il faut prouver l'exploitation
+  dans chaque classe déposée, sinon elle peut tomber. Argument de plus
+  pour ne déposer que les classes vraiment utilisées.
+- **Séparer le nom de la société et la marque** : voir `decisions.md`
+  (11/12) et `juridique-creation-timops.md`, section 9.
+
+**Partenariat avec BTP Performance** : le cabinet entre comme partenaire
+(sans apport d'affaires, interdit aux avocats) ; une visio collective un
+lundi de 18 h à 19 h 30 sur la protection des marques et les impayés ;
+réunion de travail au cabinet le **mardi 12/01/2027 à 10 h 30**, où Roland
+apporte la partie juridique de sa formation sur les devis. Pour TimOps :
+le cabinet gère les impayés à distance, de la mise en demeure à
+l'injonction de payer. C'est le relais naturel quand la relance de TimOps
+ne suffit plus (E35), sans que TimOps fasse du recouvrement.

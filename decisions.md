@@ -395,3 +395,14 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   des entreprises du bâtiment (à voir avec Maître G.). Raison : activités
   et territoires différents (secrétariat du BTP en métropole, programmation
   à La Réunion), donc un risque de confusion faible. Décision de Roland.
+- **11/12/2026** : **la société ne s'appellera pas TimOps ; TimOps devient
+  la marque**, déposée par Maître G. Remplace la décision du 09/12. La
+  dénomination sociale sera un autre nom, neutre, à choisir avec Romain ;
+  TimOps reste le nom de l'offre, du site et de l'appli. Les statuts de
+  Dougs ne sont pas validés tant que le nom n'est pas choisi. Raison
+  (Maître G., visio du 11/12) : si la société porte le nom de la marque,
+  on ne peut plus lui facturer une licence de marque, ni sortir la marque
+  plus tard vers une holding sans que ça se voie ; une marque protège
+  mieux qu'un nom de société (il suffit de prouver la ressemblance, pas
+  un préjudice). Décision de Roland pendant la visio (« il faut qu'on
+  change vite le nom »).

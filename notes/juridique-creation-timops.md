@@ -503,6 +503,9 @@ Points d'attention :
 
 ## 7. Le projet de statuts de Dougs (reçu le 10/12/2026)
 
+**Mise à jour du 11/12 : ne pas valider ce projet.** La société change de
+nom (section 9) ; les corrections ci-dessous partent avec le nouveau nom.
+
 Dougs a envoyé le 10/12 le projet de statuts (31 pages), la liste des
 souscripteurs et l'autorisation de domiciliation. Tâche Dougs : valider
 le projet **avant le 14/12/2026**. Les ajustements des points essentiels
@@ -671,6 +674,110 @@ Ma recommandation : **faire relire par Maître G. une version adaptée par
 nos soins**, signée en même temps que les statuts ou juste après
 l'immatriculation, et en tout cas avant que Romain écrive du code pour
 TimOps.
+
+---
+
+## 9. Ce que change le rendez-vous avec Maître G. (11/12/2026)
+
+### Le nom de la société n'est plus TimOps
+
+Décision du 11/12 (`decisions.md`). **TimOps devient la marque, et la
+société prend un autre nom.** Raisons données par Maître G. :
+- si la société s'appelle TimOps, elle a le droit de porter ce nom : on ne
+  peut plus lui faire payer une licence de marque, ni retirer la marque
+  pour la loger ailleurs sans que ça se voie en cas de contrôle ;
+- une marque se défend mieux qu'un nom de société : il suffit de prouver
+  la ressemblance, alors qu'un nom de société oblige à agir en concurrence
+  déloyale, avec un préjudice à prouver.
+
+Au départ, **c'est la société qui dépose et détient la marque.** Plus
+tard, on pourra la faire remonter vers une structure au-dessus.
+
+**Ce que ça change chez Dougs** :
+- **Ne pas valider le projet de statuts le 14/12.** Écrire à Dougs que le
+  nom change et demander un nouveau projet. Le reste des corrections
+  (section 7) part dans le même mail.
+- La création reste visée pour début janvier.
+
+**Choisir le nom** (Roland et Romain) :
+- un nom neutre, sans « TimOps » dedans ;
+- libre dans l'annuaire des entreprises et à l'INPI ;
+- facile à écrire pour la banque et les documents.
+
+Peu importe s'il plaît : les clients ne verront que TimOps.
+
+**Une question à poser à Maître G.** : peut-on déclarer TimOps comme nom
+commercial au registre ? Ce nom commercial créerait-il le même droit
+gênant que la dénomination ? Pendant la visio, elle a dit oui, mais vite.
+
+### La remontée de la marque et du code vers les holdings
+
+Maître G. propose, plus tard, de loger la marque et le code au-dessus de
+la société d'exploitation. Celle-ci paie alors une redevance de licence,
+qui remonte aux holdings. Elle voit deux montages :
+- **une holding de propriété intellectuelle commune** aux deux associés.
+  C'est sa préférence ;
+- **une copropriété entre Option & Solution et ATS Capital.** Sans
+  contrat, ce serait 50/50 et non 70/30. Il faudrait l'accord des deux
+  pour toute cession. C'est un vrai risque en cas de désaccord.
+
+**Mon avis** :
+- c'est utile le jour où il y aura plusieurs sociétés d'exploitation
+  (franchise, réseau, autres pays, autres métiers) ;
+- au démarrage, garder la marque et le code dans la société suffit ;
+- la seule chose à faire dès maintenant, c'est **le nom distinct**, qui
+  garde cette porte ouverte.
+
+Avant tout montage, **Manu** doit valider trois points :
+1. une redevance entre sociétés liées doit être au prix de marché. Sinon,
+   c'est un acte anormal de gestion ou une rémunération déguisée ;
+2. une redevance versée vers la Bulgarie pose la question de la retenue à
+   la source ;
+3. il faut vérifier l'effet de la redevance sur le taux réduit d'IS.
+
+### La propriété du code de Romain : la clause la plus importante
+
+Ce qu'a dit Maître G. :
+- **le code appartient à celui qui l'écrit** (droit d'auteur, personne
+  physique), même s'il est associé. Il n'appartient pas automatiquement à
+  la société ;
+- si Romain part, il part avec « le cœur de l'innovation ». Or la société
+  « n'aura de valeur que par ça ».
+
+Ce qu'il faut mettre en place, **à rédiger quand tout va bien** :
+1. **Dans les statuts et dans le pacte**, poser le principe : tout ce que
+   Romain (ou ATS Capital) développe pour la société lui est cédé. Romain
+   s'engage à **réitérer la cession à première demande**.
+2. **Une cession écrite à la sortie du logiciel** (version 1) : la liste
+   des droits cédés, le territoire, la durée, le prix. Les évolutions
+   suivantes sont couvertes par le pacte.
+3. **Une nouvelle cession à son départ**, s'il part, pour solder ce qui
+   a été développé depuis.
+
+Trois points à ajouter, que Maître G. n'a pas cités :
+- **le code déjà écrit** avant la création (prototype, maquettes, logo
+  imaginé par Romain) doit être cédé lui aussi. La société n'existe pas
+  encore, donc la cession se fait à l'immatriculation ;
+- **la chaîne des droits** : si Romain fait coder une partie par un
+  freelance ou par ATS Capital, il faut une cession écrite à chaque
+  maillon. Même chose pour le logo, s'il a été retouché par quelqu'un ;
+- **le prix de la cession** : un euro symbolique, ou une valeur dans
+  l'apport ? C'est la question 8 de la section 5 (Romain apporte-t-il le
+  développement contre ses actions ?), qui devient urgente.
+
+### Les autres points du rendez-vous
+
+- **L'antériorité** : Maître G. lance la recherche, avec un rapport sous
+  72 heures. Si TimOps passe, le dépôt peut se faire au nom de la société
+  en formation.
+- **Le partenariat avec le cabinet** :
+  - le cabinet gère les impayés jusqu'à l'injonction de payer ;
+  - c'est le relais quand la relance de TimOps ne suffit plus ;
+  - ça conforte le retrait du « recouvrement » de l'objet social.
+- **La réunion de travail au cabinet** a lieu le mardi 12/01/2027 à
+  10 h 30.
+
+Le détail est dans `depot-marque.md`.
 
 ---
 
