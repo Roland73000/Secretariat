@@ -733,6 +733,21 @@ déjà R.O. Carré Bâtiment), Gaffet (pris, et il évoque la gaffe), Bugache
 personnes reste attaché à elles si l'un des deux sort un jour ; un jeu de
 mots discret comme Duoro vieillit mieux qu'un nom de famille en clair.
 
+**Pistes plus originales**, libres au registre le 11/12 :
+- **Olyfant** : l'olifant est le cor de Roland, dans la Chanson de Roland,
+  celui qu'il sonne pour appeler à l'aide ; TimOps, c'est l'aide qui
+  répond quand l'artisan appelle. L'orthographe « Olifant » est déjà prise
+  (80 sociétés) : Maître G. devra juger si la proximité gêne ;
+- **Truelle & Plume** : la truelle du bâtiment et la plume du secrétariat ;
+- **Gâche & Buffet** : les deux noms des associés sont des mots du métier
+  (la gâche de la serrure, gâcher le plâtre ; le buffet du menuisier) ;
+- **Opsidienne** : « Ops » (TimOps) dans l'obsidienne, une pierre
+  volcanique dure. Deux sociétés « Opsidian » existent : à vérifier ;
+- **Ropsa** : les deux « Ro » et « Ops », neutre.
+
+Écartés : Durandal (l'épée de Roland, 201 sociétés), Roncevaux, Paladin,
+Olifant, Mortaise, Faîtière, La Gâche (tous pris).
+
 Aucune vérification n'est encore faite côté marques (INPI) : Maître G.
 doit vérifier le nom retenu dans les classes 35 et 42, car un nom de
 société peut aussi entrer en conflit avec une marque déjà déposée.
