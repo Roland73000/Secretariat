@@ -717,6 +717,22 @@ Peu importe s'il plaît : les clients ne verront que TimOps.
 Les noms courants sont déjà pris (Nivolet, Margeriaz, Socle Services,
 Duo Bâti, Kalyo, Orvia…).
 
+**Pistes à partir des prénoms et noms des associés** (Roland Buffet et
+Romain Gache), libres au registre le 11/12 :
+- **Duoro**, le duo des deux « Ro » (Roland et Romain), qui rappelle aussi
+  le Douro, le fleuve du Portugal : la piste préférée ;
+- **Rogabu**, Ro, Ga(che) et Bu(ffet) ;
+- **Rolmain**, Roland et Romain fondus en un mot ;
+- **Gabufé**, Gache et Buffet, plus fantaisie ;
+- **Ro2GB**, les initiales, mais il ressemble à un code.
+
+Écartés : RGB (238 sociétés, dont une entreprise du bâtiment, R.G.B),
+2RGB et Ergebe (déjà pris), Ro Carré (une entreprise du bâtiment s'appelle
+déjà R.O. Carré Bâtiment), Gaffet (pris, et il évoque la gaffe), Bugache
+(il évoque le bug et le gâchis). Point de vigilance : un nom tiré des
+personnes reste attaché à elles si l'un des deux sort un jour ; un jeu de
+mots discret comme Duoro vieillit mieux qu'un nom de famille en clair.
+
 Aucune vérification n'est encore faite côté marques (INPI) : Maître G.
 doit vérifier le nom retenu dans les classes 35 et 42, car un nom de
 société peut aussi entrer en conflit avec une marque déjà déposée.
