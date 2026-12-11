@@ -706,6 +706,21 @@ tard, on pourra la faire remonter vers une structure au-dessus.
 
 Peu importe s'il plaît : les clients ne verront que TimOps.
 
+**Pistes du 11/12**, toutes sans aucune société du même nom au registre
+(vérifié le 11/12 sur recherche-entreprises.api.gouv.fr) :
+- **Ossatura**, l'ossature qui porte le bâtiment ;
+- **Coulissia**, les coulisses, le back-office ;
+- **Assidea**, assistance et idée ;
+- **Ordomur**, l'ordre et les murs ;
+- **Plumebat**, la plume du bâtiment.
+
+Les noms courants sont déjà pris (Nivolet, Margeriaz, Socle Services,
+Duo Bâti, Kalyo, Orvia…).
+
+Aucune vérification n'est encore faite côté marques (INPI) : Maître G.
+doit vérifier le nom retenu dans les classes 35 et 42, car un nom de
+société peut aussi entrer en conflit avec une marque déjà déposée.
+
 **Une question à poser à Maître G.** : peut-on déclarer TimOps comme nom
 commercial au registre ? Ce nom commercial créerait-il le même droit
 gênant que la dénomination ? Pendant la visio, elle a dit oui, mais vite.
