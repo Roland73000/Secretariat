@@ -4,6 +4,11 @@ Dictée de Roland du 22/11/2026, rangée par Claude, avec ses remarques.
 
 ## L'idée
 
+> **Financement (12/12/2026)** : aucune aide ne paie le secrétariat, mais le
+> coaching de BTP Performance peut être financé (FAFCEA, Constructys, PCRH) ;
+> l'offre pour artisans en difficulté tient en trois étages. Voir
+> `aides-financements.md` et le rapport complet dans `reports/`.
+
 **Piloter le parcours complet de l'artisan, en contrôlant tout son
 environnement**, pour pouvoir afficher un résultat en marketing. Personne ne
 le fait en France (voir `synthese-nuit-21-11.md`) : c'est la direction.
