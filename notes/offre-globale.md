@@ -8,6 +8,10 @@ Dictée de Roland du 22/11/2026, rangée par Claude, avec ses remarques.
 > coaching de BTP Performance peut être financé (FAFCEA, Constructys, PCRH) ;
 > l'offre pour artisans en difficulté tient en trois étages. Voir
 > `aides-financements.md` et le rapport complet dans `reports/`.
+>
+> **Face à Limova (14/12/2026)** : ne jamais se vendre comme un accueil
+> téléphonique ; TimOps vend du travail fait et de l'argent rentré. Voir
+> `veille/concurrents-ia-standard.md`, mise à jour du 14/12.
 
 **Piloter le parcours complet de l'artisan, en contrôlant tout son
 environnement**, pour pouvoir afficher un résultat en marketing. Personne ne

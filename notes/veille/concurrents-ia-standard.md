@@ -153,3 +153,63 @@ Le vrai danger est sur le prix de la porte d'entrée : l'accueil téléphonique 
 Trois idées à mettre sur la liste des évolutions TimOps, à valider par Roland : l'entrée par message vocal WhatsApp (dictée de devis, comptes rendus, factures à faire) ; le compte rendu structuré après chaque appel avec transfert des urgences selon les consignes de l'artisan ; et peut-être un débordement IA la nuit et le week-end, repris par un humain le matin, pour couvrir le 24 h sur 24 sans en payer le coût.
 
 Question qui fâche : un artisan qui utilise déjà Limova ou un standard IA est-il prêt à payer plusieurs centaines d'euros par mois pour des humains ? À tester dans les prochaines visios, en demandant ce qui manque à son outil actuel.
+
+## Mise à jour du 14/12/2026 : Limova face à l'offre actuelle de TimOps
+
+Demande de Roland du 14/12/2026 : reprendre l'analyse de Limova à la lumière de ce que l'offre est devenue depuis le 29/11 (offre globale avec BTP Performance, CRM propre, dossiers d'aides, offre en trois étages pour les artisans en difficulté, prix de départ de 450 € HT dans le simulateur).
+
+### Ce qui a changé chez Limova
+
+Limova revendique désormais environ 35 000 utilisateurs, une quarantaine de salariés à Nice et un nouveau tour de table de 5 M€ pour réunir marketing, prospection, support et automatisation sur une seule plateforme. Surtout, ses fondateurs disent en podcast compter **beaucoup d'artisans et d'entreprises du BTP parmi leurs clients, sans l'avoir prévu**. Des partenaires revendeurs (Sparkana, partenaire officiel depuis juin 2026) mettent déjà en avant des cas d'usage « entrepreneur BTP » : coordination de chantiers et devis, suivi du planning et des fournisseurs. La menace « ils lancent une page artisans demain » devient probable.
+
+Prix constatés en ligne, toujours divergents selon les sources : Essentiel 59,90 à 79,90 € HT par mois ; Pro 109,80 à 139,90 € HT par mois (1 649,90 € HT à l'année), plus 0,20 € HT la minute d'appel pour Tom ; une formule « Charly+ » à 146,90 par mois affichée en « soldes d'hiver » sur la page anglaise. Retenir un ordre de grandeur : **150 à 250 € par mois tout compris** pour un artisan qui reçoit beaucoup d'appels.
+
+Un autre acteur apparaît sur le seul accueil téléphonique : **Fonio**, assistant téléphonique IA présenté comme destiné aux artisans du bâtiment. À ajouter à la veille.
+
+### La comparaison qui compte : ce que l'artisan achète
+
+| | Limova (Pro) | TimOps « tout compris » | TimOps « bras droit » |
+| --- | --- | --- | --- |
+| Prix par mois | 110 à 250 € HT selon les minutes | 450 € HT (prix de départ du simulateur, hypothèse) | plus bas, après l'entrée dans BTP Performance |
+| Qui fait le travail | l'artisan, qui paramètre et contrôle ses agents | une personne de TimOps, avec l'IA | sa conjointe ou un proche, formé et suivi |
+| Téléphone | IA vocale, 24 h sur 24 | humain aux heures de bureau | humain (le bras droit) |
+| Devis et factures | via un logiciel tiers branché | dans le CRM de TimOps, de la dictée à l'encaissement | idem, tenu par le bras droit |
+| Relances d'impayés | messages automatiques | appels humains, puis recommandé si besoin | idem |
+| Dossiers d'aides, étalement des dettes | non | oui (E33 ; E39 reporté) | avec l'appui de TimOps |
+| Formation, coaching, communauté | non | via l'offre globale | oui, obligatoire |
+| Résultat garanti ou mesuré | non | argent rentré, montré chaque mois | idem |
+
+### La réponse à « Limova coûte 120 €, pourquoi vous payer 450 € ? »
+
+On ne compare pas deux standards. Limova vend un outil : il faut le paramétrer, le surveiller, et le travail reste à faire. TimOps vend du travail fait. La bonne comparaison n'est pas Limova, c'est la secrétaire indépendante à 42 € de l'heure ou la salariée à temps partiel (le simulateur E32). Et le prix se justifie par l'argent rentré : une seule relance réussie, comme les 4 000 € que Nicolas F. doit récupérer, paie plusieurs mois de TimOps. Phrase possible : « Limova vous donne des outils. Nous, on vous rend votre soirée, et on fait rentrer votre argent. »
+
+Corollaire : **TimOps ne doit jamais se présenter d'abord comme un accueil téléphonique**. L'accueil est un morceau du service, pas l'entrée de gamme.
+
+### Pour les artisans en difficulté, Limova n'a rien
+
+L'offre en trois étages (diagnostic gratuit, coaching BTP Performance financé par le FAFCEA, Constructys ou le PCRH, puis TimOps payé par l'artisan) n'a pas d'équivalent chez Limova. Un artisan en difficulté n'a ni le temps ni la tête à paramétrer des agents IA ; il lui faut quelqu'un qui reprend la facturation en retard (E29), relance l'encours, monte les dossiers d'aides et, plus tard, d'étalement des dettes. C'est là que la différence humaine se vend le mieux, et c'est un terrain où Limova ne viendra pas.
+
+### Le vrai risque : Limova comme brique, pas comme rival
+
+Nicolas F. utilise déjà Limova et se porte volontaire comme bêta-testeur de TimOps. Deux attitudes possibles :
+1. **Remplacer** : TimOps reprend tout, Limova devient inutile pour lui.
+2. **Cohabiter** : l'IA de Limova répond la nuit et le week-end, TimOps reprend le matin (l'idée du débordement IA notée le 29/11). On pourrait même faire de cette IA de nuit une fonction de TimOps plutôt que de laisser l'artisan payer deux abonnements.
+
+Proposition de Claude : tester la question avec Nicolas F. pendant sa bêta. Qu'est-ce que Limova fait bien pour lui, qu'est-ce qui lui manque, et la garderait-il à côté de TimOps ? Ses réponses diront si le débordement IA mérite d'entrer dans l'offre.
+
+### Ce qu'on garde de Limova pour TimOps (mise à jour)
+
+- **La dictée par vocal WhatsApp** (E26, toujours à valider) : c'est leur usage le plus fort chez les artisans ; si nous ne l'avons pas, l'artisan gardera Limova à côté.
+- **L'essai court** : chez nous, ce peut être le diagnostic gratuit du premier étage, ou un mois de rattrapage de facturation au forfait (E29).
+- **Le tableau de l'argent rentré**, montré chaque mois.
+- **Les revendeurs** : Limova grandit par des partenaires qui l'installent chez les TPE. Pour TimOps, l'équivalent naturel est BTP Performance et, demain, les experts-comptables.
+
+### Sources de la mise à jour
+
+- https://business-times.fr/actualites/agents-ia-pme-limova-5-millions/ (tour de 5 M€, effectif)
+- https://www.sparkana.fr/partenaire-limova-ai (partenaire revendeur, cas d'usage BTP)
+- https://podcasts.apple.com/fr/podcast/lentrepreneuriat-cest-du-sport/id1548344925 (35 000 utilisateurs, clients du BTP non prévus)
+- https://promptfacile.fr/outils/limova (prix Essentiel et Pro)
+- https://www.leptidigital.fr/logiciels/pro/limova-ai/ (prix divergents)
+- https://limova.ai/en/pricing (formule Charly+ en soldes d'hiver)
+- https://appels-manques.fr/alternatives/limova (Fonio, assistant téléphonique pour artisans)
