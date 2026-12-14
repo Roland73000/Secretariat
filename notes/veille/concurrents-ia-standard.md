@@ -195,7 +195,7 @@ Nicolas F. utilise déjà Limova et se porte volontaire comme bêta-testeur de T
 1. **Remplacer** : TimOps reprend tout, Limova devient inutile pour lui.
 2. **Cohabiter** : l'IA de Limova répond la nuit et le week-end, TimOps reprend le matin (l'idée du débordement IA notée le 29/11). On pourrait même faire de cette IA de nuit une fonction de TimOps plutôt que de laisser l'artisan payer deux abonnements.
 
-Proposition de Claude : tester la question avec Nicolas F. pendant sa bêta. Qu'est-ce que Limova fait bien pour lui, qu'est-ce qui lui manque, et la garderait-il à côté de TimOps ? Ses réponses diront si le débordement IA mérite d'entrer dans l'offre.
+Décidé le 14/12/2026 : on pose la question à Nicolas F. pendant sa bêta (questions dans `../beta-testeurs.md`). Qu'est-ce que Limova fait bien pour lui, qu'est-ce qui lui manque, et la garderait-il à côté de TimOps ? Ses réponses diront si le débordement IA mérite d'entrer dans l'offre.
 
 ### Ce qu'on garde de Limova pour TimOps (mise à jour)
 

@@ -406,3 +406,10 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   mieux qu'un nom de société (il suffit de prouver la ressemblance, pas
   un préjudice). Décision de Roland pendant la visio (« il faut qu'on
   change vite le nom »).
+- **14/12/2026** : **les questions sur Limova seront posées à Nicolas F.
+  pendant sa bêta de TimOps** (`notes/beta-testeurs.md`) : ce que Limova
+  fait bien, ce qui lui manque, s'il le garderait à côté de TimOps, et si
+  une IA de nuit reprise le matin par un humain lui suffirait. Raison : il
+  est abonné à Limova et volontaire comme bêta-testeur ; ses réponses
+  diront si le débordement IA et la dictée par vocal WhatsApp (E26)
+  doivent entrer dans l'offre. Décision de Roland.
