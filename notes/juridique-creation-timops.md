@@ -544,6 +544,8 @@ sont gratuits ; des clauses sur mesure sont facturées en plus.
    futur associé ou salarié. Vérifier que 1 500 € est bien le capital voulu
    (Roland proposait 1 000 € le 28/11), et demander **1 500 actions de
    1 €** (1 050 et 450) : même capital, découpage fin, aucun coût.
+   **Écarté le 15/12/2026 par Roland** : le capital reste en 150 actions de
+   10 €, comme voulu dès le départ.
 3. **L'objet social** : retirer « le recouvrement amiable de créances ».
    C'est une activité réglementée (assurance, compte de cantonnement,
    déclaration au procureur dès qu'on encaisse pour un client). Écrire
@@ -882,7 +884,7 @@ registre qu'après le dépôt de la marque, si Maître G. le confirme par écrit
 | N° | Correction | Dans le projet du 14/12 |
 | --- | --- | --- |
 | 1 | Capital et registre d'ATS Capital | **Corrigé** : 100 € de capital, registre bulgare n° 208884364. Faire confirmer les 100 € par Romain |
-| 2 | 1 500 actions de 1 € au lieu de 150 de 10 € | **Pas fait** : toujours 150 actions de 10 € (articles 6 et 7). À redemander |
+| 2 | Découpage du capital | **Rien à changer** : 150 actions de 10 €, 105 pour Option & Solution et 45 pour ATS Capital, c'est ce que Roland et Romain veulent (Roland, 15/12/2026). La proposition de 1 500 actions de 1 € était une idée de Claude, jamais retenue |
 | 3 | Retirer le recouvrement de l'objet social | **Corrigé** : le recouvrement a disparu. Les relances pour les clients entrent dans « l'assistance administrative, commerciale et de gestion pour le compte des entreprises », comme Dougs le confirme |
 | 4 | Limiter les pouvoirs du directeur général | **Pas fait** : Dougs attend notre liste (ci-dessous) |
 | 5 | Retirer l'apport en industrie | **Pas fait** : les paragraphes restent aux articles 11 et 16. À retirer, sauf si Romain apporte son travail contre des actions (question 8, toujours ouverte) |

@@ -419,3 +419,7 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   libre au registre et sans marque identique à l'INPI (contrôle du 11/12) ;
   la recherche de similarité de Maître G. reste à faire. Contrôle des
   statuts : `notes/juridique-creation-timops.md`, section 10.
+- **15/12/2026** : **le capital de Ropsiago reste à 1 500 € en 150 actions
+  de 10 €** (105 pour Option & Solution, 45 pour ATS Capital). La
+  proposition de 1 500 actions de 1 € n'est pas retenue. Raison : c'est le
+  découpage voulu dès le départ par Roland et Romain. Décision de Roland.
