@@ -413,3 +413,9 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   est abonné à Limova et volontaire comme bêta-testeur ; ses réponses
   diront si le débordement IA et la dictée par vocal WhatsApp (E26)
   doivent entrer dans l'offre. Décision de Roland.
+- **14/12/2026** : **la société s'appelle Ropsiago**, et TimOps reste la
+  marque (confirmé à Dougs par Roland et Romain, nouveau projet de statuts
+  reçu le 14/12). Raison : le nom, tiré des deux « Ro » et de « Ops », est
+  libre au registre et sans marque identique à l'INPI (contrôle du 11/12) ;
+  la recherche de similarité de Maître G. reste à faire. Contrôle des
+  statuts : `notes/juridique-creation-timops.md`, section 10.

@@ -842,6 +842,132 @@ Le détail est dans `depot-marque.md`.
 
 ---
 
+## 10. Le projet de statuts de Ropsiago (reçu le 14/12/2026)
+
+Dougs (Florian) a renvoyé le 14/12 un projet de 32 pages au nom de
+**Ropsiago**, avec **TimOps comme nom commercial**, et un article 30 sur la
+propriété intellectuelle. Il demande des précisions sur les pouvoirs du
+directeur général. Contrôle fait le 15/12 par Claude, à faire confirmer par
+Maître G. pour la partie marque.
+
+### Le point qui touche la marque : « TimOps » en nom commercial (article 3)
+
+L'article 3 écrit : « La société a pour nom commercial : TimOps ». Or un
+nom commercial est, comme la dénomination, un **droit antérieur propre à la
+société** (article L. 711-3 du code de la propriété intellectuelle). C'est,
+en plus faible, le problème que Maître G. voulait éviter en changeant le nom
+de la société : le jour où la marque remonte vers une holding, Ropsiago
+garderait son propre droit sur « TimOps ».
+
+Trois raisons de le **retirer des statuts** :
+1. **Rien ne l'impose.** Le nom commercial n'a pas à figurer dans les
+   statuts ; il se déclare au registre, et peut être ajouté ou retiré par une
+   simple formalité. Dans les statuts, l'enlever plus tard demanderait une
+   décision aux deux tiers.
+2. **L'ordre des opérations.** Les statuts et l'annonce légale rendent
+   « TimOps » public. La marque doit être **déposée avant**, sinon n'importe
+   qui peut la déposer en voyant l'annonce.
+3. **La SARL TIMOPS de La Réunion** (logiciel, créée en 2025) a une
+   dénomination antérieure. Afficher « TimOps » en nom commercial d'une
+   société dont l'objet commence par l'édition de logiciels rapproche les
+   deux. À faire juger par Maître G. avec son rapport d'antériorité.
+
+Ce qu'on demande : **supprimer la ligne du nom commercial**, utiliser TimOps
+comme marque déposée par la société, et ne déclarer le nom commercial au
+registre qu'après le dépôt de la marque, si Maître G. le confirme par écrit
+(la question posée le 11/12 a reçu un « oui » rapide en visio).
+
+### Nos six corrections du 10/12 : où on en est
+
+| N° | Correction | Dans le projet du 14/12 |
+| --- | --- | --- |
+| 1 | Capital et registre d'ATS Capital | **Corrigé** : 100 € de capital, registre bulgare n° 208884364. Faire confirmer les 100 € par Romain |
+| 2 | 1 500 actions de 1 € au lieu de 150 de 10 € | **Pas fait** : toujours 150 actions de 10 € (articles 6 et 7). À redemander |
+| 3 | Retirer le recouvrement de l'objet social | **Corrigé** : le recouvrement a disparu. Les relances pour les clients entrent dans « l'assistance administrative, commerciale et de gestion pour le compte des entreprises », comme Dougs le confirme |
+| 4 | Limiter les pouvoirs du directeur général | **Pas fait** : Dougs attend notre liste (ci-dessous) |
+| 5 | Retirer l'apport en industrie | **Pas fait** : les paragraphes restent aux articles 11 et 16. À retirer, sauf si Romain apporte son travail contre des actions (question 8, toujours ouverte) |
+| 6 | Ajouter l'inaliénabilité | **Pas fait.** L'article 27 rappelle qu'elle demande l'unanimité : c'est maintenant ou jamais facilement. 3 ans |
+
+### L'article 30 sur la propriété intellectuelle : bon, mais incomplet
+
+C'est la clause demandée par Maître G. : tout ce que les associés et
+dirigeants créent pour la société (code, bases, designs, **marques, noms de
+domaine**) lui appartient, avec l'engagement de signer les cessions à
+première demande, même après un départ, et une garantie sur les licences
+libres. Quatre trous :
+1. **Romain n'est pas engagé personnellement.** Les associés sont des
+   sociétés (Option & Solution, ATS Capital) ; Romain ne signe qu'en
+   représentant d'ATS. Or c'est lui, personne physique, qui écrit le code et
+   détient le droit d'auteur. Il faut qu'il **intervienne aux statuts à titre
+   personnel** pour souscrire l'article 30 (et Roland aussi, par symétrie).
+2. **Les créations d'avant la société** : le prototype, les maquettes, le
+   logo, le nom de domaine timops déjà réservé. L'article ne vise que ce qui
+   est fait « dans le cadre de l'activité de la Société ». Ajouter une phrase
+   qui les vise expressément, avec leur cession à l'immatriculation.
+3. **La loi annule la cession globale des œuvres futures** (article L. 131-1
+   du code de la propriété intellectuelle). L'article 30 reste donc une
+   promesse : il faut toujours les cessions écrites prévues avec Maître G.
+   (à la version 1, puis au départ), chacune avec la liste des droits, le
+   territoire, la durée et le prix.
+4. **Le prix** : l'article ne dit pas si la cession est gratuite ou payée.
+   Le lier à la question 8.
+
+### Les noms de domaine et la marque à faire reprendre (article 42)
+
+L'article 42 ne fait reprendre par la société que l'ouverture du compte et
+les frais de création. Y ajouter :
+- **le dépôt de la marque TimOps au nom de la société en formation** et les
+  honoraires de Maître G. ;
+- **la réservation des noms de domaine** (timops, ropsiago), à transférer au
+  nom de la société s'ils sont au nom de Roland ou de Romain.
+
+### La réponse à Dougs sur les pouvoirs du directeur général
+
+Proposition : ATS Capital, directrice générale, représente la société comme
+la présidente vis-à-vis des tiers, mais doit obtenir **l'accord écrit
+préalable de la présidente** pour :
+- tout emprunt, découvert, caution ou garantie ;
+- toute embauche, rupture de contrat de travail ou fixation de salaire ;
+- tout engagement ou dépense de plus de 2 000 € HT (montant à choisir) ;
+- toute cession, licence ou nantissement d'un actif, et **en particulier de
+  la marque, du logiciel, du code et des noms de domaine** ;
+- l'ouverture ou la fermeture d'un compte bancaire, et les moyens de paiement ;
+- toute convention avec un associé, un dirigeant ou une société liée ;
+- toute action en justice, transaction ou création de filiale.
+
+Le pouvoir technique de Romain sur l'appli (hébergement, abonnements
+techniques sous le seuil) reste libre. Ces limites ne sont opposables aux
+tiers que si elles sont connues : les écrire dans les statuts (article 19),
+pas seulement dans une décision interne.
+
+### Les questions nouvelles
+
+- **L'objet social s'est élargi** à la formation professionnelle et aux
+  contenus éditoriaux. La formation des dirigeants et des conjointes reste à
+  BTP Performance (entrée obligatoire de la formule « bras droit »). La
+  garder dans l'objet de Ropsiago est sans danger, mais toute formation
+  vendue par Ropsiago partagerait la marge avec Romain : à traiter dans le
+  pacte (conventions entre sociétés).
+- **Le premier exercice** va jusqu'au 30/06/2028, soit environ 18 mois pour
+  une immatriculation en janvier 2027 : voulu, à confirmer avec Manu.
+
+### Les erreurs de plume à signaler
+
+- Les renvois à « l'article 39 » pour les Notifications et la signature
+  électronique (articles 1, 24, 26, 28) visent en réalité l'article 40.
+- Article 3 : « La société à pour nom commercial » (si la ligne reste).
+- Signatures : « mandat dePrésidente », « mandat deDirectrice Générale ».
+- Article 6 : date du certificat de la banque en blanc (normal à ce stade).
+
+### Ce qui va dans le pacte, pas dans les statuts
+
+La sortie conjointe, la sortie forcée, le départ d'un associé, la
+non-concurrence, le droit d'information de Romain, la politique de
+dividendes et les conventions entre sociétés (section 8). On s'en occupe
+après la validation des statuts.
+
+---
+
 ## Sources
 
 - BOFiP, taux réduit d'IS des PME et sociétés interposées (§ 120, 160, 190,
