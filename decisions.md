@@ -443,3 +443,10 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   et le compte de la société ; on demande à Florian la procédure. Raison :
   un seul interlocuteur pour les statuts, le pacte et la banque. Décision
   de Roland.
+- **16/12/2026** : **le capital de Ropsiago est déposé sur le Compte Pro
+  Dougs (powered by Qonto)**, qui devient aussi le compte de la société, et
+  non chez Revolut comme le prévoyait le projet de statuts (article 6, à
+  corriger). Raison : partenaire bancaire de Dougs, attestation de dépôt
+  transmise automatiquement, un seul interlocuteur. Penser à régler les
+  accès de la DG (plafonds, double validation) à l'ouverture. Décision de
+  Roland.
