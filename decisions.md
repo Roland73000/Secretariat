@@ -423,3 +423,10 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   de 10 €** (105 pour Option & Solution, 45 pour ATS Capital). La
   proposition de 1 500 actions de 1 € n'est pas retenue. Raison : c'est le
   découpage voulu dès le départ par Roland et Romain. Décision de Roland.
+- **16/12/2026** : **on garde l'idée d'un micro de chantier fourni avec
+  l'abonnement TimOps** (E43) : l'artisan enregistre la visite, avec
+  l'accord du client, et TimOps en tire le devis, le compte rendu ou la
+  facture. Raison : la sollicitation de Roger (micro au col qui prépare
+  devis et factures sur WhatsApp) montre que le besoin existe, et du
+  matériel remis à la souscription attache l'artisan au service. À
+  cadrer : RGPD, coût du matériel, fournisseur. Décision de Roland.
