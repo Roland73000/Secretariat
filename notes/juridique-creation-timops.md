@@ -890,7 +890,7 @@ registre qu'après le dépôt de la marque, si Maître G. le confirme par écrit
 
 | N° | Correction | Dans le projet du 14/12 |
 | --- | --- | --- |
-| 1 | Capital et registre d'ATS Capital | **Corrigé** : 100 € de capital, registre bulgare n° 208884364. Faire confirmer les 100 € par Romain |
+| 1 | Capital et registre d'ATS Capital | **Corrigé** : 100 € de capital, registre bulgare n° 208884364. **Vérifié le 16/12/2026 au registre du commerce bulgare** : EOOD immatriculée le 14/07/2026, capital de 100 € entièrement libéré, Romain gérant et associé unique, siège 25 bd Vitosha, 2e étage, appartement 3, Sofia |
 | 2 | Découpage du capital | **Rien à changer** : 150 actions de 10 €, 105 pour Option & Solution et 45 pour ATS Capital, c'est ce que Roland et Romain veulent (Roland, 15/12/2026). La proposition de 1 500 actions de 1 € était une idée de Claude, jamais retenue |
 | 3 | Retirer le recouvrement de l'objet social | **Corrigé** : le recouvrement a disparu. Les relances pour les clients entrent dans « l'assistance administrative, commerciale et de gestion pour le compte des entreprises », comme Dougs le confirme |
 | 4 | Limiter les pouvoirs du directeur général | **Pas fait** : Dougs attend notre liste (ci-dessous) |
