@@ -430,3 +430,10 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   devis et factures sur WhatsApp) montre que le besoin existe, et du
   matériel remis à la souscription attache l'artisan au service. À
   cadrer : RGPD, coût du matériel, fournisseur. Décision de Roland.
+- **16/12/2026** : **pas de clause d'inaliénabilité dans les statuts de
+  Ropsiago** ; la protection contre un départ de Romain passe par le pacte
+  d'associés (mauvais départ avant 3 ans, rachat à prix réduit). Raison :
+  avec 105 actions sur 150, l'agrément, la préemption, le changement de
+  contrôle et l'exclusion empêchent déjà Romain de céder sans Roland, alors
+  que l'inaliénabilité lierait aussi Roland pendant 3 ans (ni vente ni
+  entrée d'un investisseur sans l'accord de Romain). Retirée du mail à Dougs.

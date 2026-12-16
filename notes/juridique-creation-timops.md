@@ -568,7 +568,7 @@ sont gratuits ; des clauses sur mesure sont facturées en plus.
    actions (question 8 de la section 5, toujours ouverte).
 6. **L'inaliénabilité** : absente. L'ajouter maintenant coûte moins cher
    qu'après, puisqu'elle demande l'unanimité : 3 ans sans cession possible,
-   sauf accord des deux. Les autres absences (sortie conjointe, sortie
+   sauf accord des deux. *Écartée le 16/12/2026 par Roland : renvoyée au pacte, voir section 10.* Les autres absences (sortie conjointe, sortie
    forcée, propriété du code, non-concurrence, départ d'un associé) vont
    dans le pacte.
 
@@ -650,7 +650,7 @@ renvois à l'article L.223-14 et au « gérant » deviennent L.227-14 et
    valeur nominale ou décotée pour un mauvais départ, à dire d'expert
    pour un bon départ. Formule de valorisation fixée d'avance (par exemple
    un multiple du chiffre d'affaires récurrent).
-7. **Inaliénabilité** de 3 ans (si elle n'entre pas dans les statuts).
+7. **Inaliénabilité** : écartée le 16/12/2026 (voir section 10, point 6). La protection contre un départ de Romain passe par le mauvais départ (point 6 ci-dessus).
 8. **Non-concurrence et non-sollicitation** : pas d'activité concurrente
    de secrétariat ou de logiciel de gestion pour le BTP, pendant la
    présence au capital et 2 ans après, en France ; pas de débauchage des
@@ -888,7 +888,7 @@ registre qu'après le dépôt de la marque, si Maître G. le confirme par écrit
 | 3 | Retirer le recouvrement de l'objet social | **Corrigé** : le recouvrement a disparu. Les relances pour les clients entrent dans « l'assistance administrative, commerciale et de gestion pour le compte des entreprises », comme Dougs le confirme |
 | 4 | Limiter les pouvoirs du directeur général | **Pas fait** : Dougs attend notre liste (ci-dessous) |
 | 5 | Retirer l'apport en industrie | **Pas fait** : les paragraphes restent aux articles 11 et 16. À retirer, sauf si Romain apporte son travail contre des actions (question 8, toujours ouverte) |
-| 6 | Ajouter l'inaliénabilité | **Pas fait.** L'article 27 rappelle qu'elle demande l'unanimité : c'est maintenant ou jamais facilement. 3 ans |
+| 6 | Ajouter l'inaliénabilité | **Abandonné dans les statuts, renvoyé au pacte** (Roland, 16/12/2026). Avec 105 actions sur 150, l'agrément à la majorité simple (art. 12), la préemption (art. 13), la clause de changement de contrôle et l'exclusion aux deux tiers suffisent déjà à empêcher Romain de céder sans Roland. L'inaliénabilité lierait aussi Roland pendant 3 ans (pas de vente de Ropsiago ni d'entrée d'un investisseur sans l'accord de Romain). Le vrai risque, un départ de Romain avant la fin de l'appli, se traite dans le pacte par le mauvais départ |
 
 ### L'article 30 sur la propriété intellectuelle : bon, mais incomplet
 
