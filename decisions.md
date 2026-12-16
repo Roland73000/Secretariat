@@ -437,3 +437,9 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   contrôle et l'exclusion empêchent déjà Romain de céder sans Roland, alors
   que l'inaliénabilité lierait aussi Roland pendant 3 ans (ni vente ni
   entrée d'un investisseur sans l'accord de Romain). Retirée du mail à Dougs.
+- **16/12/2026** : **on demande à Dougs de travailler avec nous sur le
+  pacte d'associés de Ropsiago**, en s'inspirant du pacte de Com'2, et
+  **on passe par le partenaire bancaire de Dougs** pour le dépôt du capital
+  et le compte de la société ; on demande à Florian la procédure. Raison :
+  un seul interlocuteur pour les statuts, le pacte et la banque. Décision
+  de Roland.
