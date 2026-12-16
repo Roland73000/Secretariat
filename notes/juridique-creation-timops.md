@@ -677,11 +677,10 @@ nos soins**, signée en même temps que les statuts ou juste après
 l'immatriculation, et en tout cas avant que Romain écrive du code pour
 TimOps.
 
-**Décidé le 16/12/2026 (Roland)** : on demande à Dougs de travailler
-avec nous sur le pacte, en partant de celui de Com'2 et de la liste
-ci-dessus. Attention : le pacte de Com'2 a une clause de confidentialité
-(article 19). Ne pas transmettre le document lui-même à Dougs, mais la
-liste des clauses à reprendre, ou une version sans noms ni chiffres.
+**Décidé le 16/12/2026 (Roland)** : on demande d'abord à Dougs s'il peut
+s'occuper du pacte. Le pacte de Com'2 ne lui est pas transmis (il a une
+clause de confidentialité, article 19) : il nous sert seulement à dresser
+la liste des clauses ci-dessus.
 Garder la relecture de la clause de propriété intellectuelle par
 Maître G.
 
