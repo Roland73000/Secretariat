@@ -945,9 +945,14 @@ préalable de la présidente** pour :
 - toute action en justice, transaction ou création de filiale.
 
 Le pouvoir technique de Romain sur l'appli (hébergement, abonnements
-techniques sous le seuil) reste libre. Ces limites ne sont opposables aux
-tiers que si elles sont connues : les écrire dans les statuts (article 19),
-pas seulement dans une décision interne.
+techniques sous le seuil) reste libre. Attention (corrigé le 16/12/2026) : même écrites dans les statuts, ces
+limites ne sont jamais opposables aux tiers (article L. 227-6 du Code de
+commerce) ; une banque peut se prévaloir d'un emprunt signé par la DG.
+Elles engagent la DG envers la société : le dépassement est une faute
+(révocation, responsabilité, exclusion pour violation des statuts). Les
+écrire dans l'article 19 les rend stables et visibles. La protection
+pratique vis-à-vis des tiers passe par les droits d'accès bancaires de la
+DG (plafonds, double validation).
 
 ### Les questions nouvelles
 
