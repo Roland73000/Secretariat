@@ -700,6 +700,15 @@ création. Le vrai risque est la qualité des clauses sensibles (départ,
 non-concurrence, sortie forcée, propriété intellectuelle) et leur
 cohérence avec les statuts, d'où une relecture par un professionnel.
 
+**Décidé le 18/12/2026 (Roland)** : on prépare le pacte nous-mêmes en
+partant du pacte de Com'2, croisé avec les recommandations de Dougs, les
+nôtres et une recherche juridique. Résultat : le tableau de concordance, les
+incohérences avec les statuts et les décisions à prendre avec Romain sont
+dans `reports/Pacte entre associés SAS Ropsiago.md` (notes sources dans
+`research_notes/Pacte entre associés SAS Ropsiago/`). Constat vérifié dans
+les statuts du 14/12 : l'article 27 fixe la majorité des 2/3 pour modifier
+les statuts, qu'Option & Solution atteint seule avec 70 %.
+
 ---
 
 ## 9. Ce que change le rendez-vous avec Maître G. (11/12/2026)
