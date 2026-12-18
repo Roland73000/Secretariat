@@ -458,7 +458,7 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   consiste en décisions à prendre entre associés. Décision de Roland.
 - **18/12/2026** : **les articles 27 (majorité des 2/3 pour modifier les
   statuts) et 14 (exclusion aux 2/3) restent tels quels**, même
-  qu'Option & Solution atteint seule cette majorité avec 70 %. Raison :
+  si Option & Solution atteint seule cette majorité avec 70 %. Raison :
   Roland est majoritaire et pilote l'entreprise. Décision de Roland.
 - **18/12/2026** : **on se couvre du risque de propriété intellectuelle**
   (article 30 : le code écrit par Romain doit appartenir à Ropsiago).
