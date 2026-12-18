@@ -684,6 +684,22 @@ la liste des clauses ci-dessus.
 Garder la relecture de la clause de propriété intellectuelle par
 Maître G.
 
+**Réponse de Dougs (Florian, 17/12/2026)** et article d'aide « Pacte
+d'associés : que faut-il savoir ? » (aide.dougs.fr) :
+- pacte sur mesure **à partir de 540 € HT**, après un rendez-vous avec un
+  juriste, confirmé seulement une fois le devis de création accepté ;
+- premier projet sous 1 à 2 semaines, puis allers-retours ;
+- avenant au pacte : 80 € HT de l'heure ;
+- si le pacte vient après l'immatriculation et oblige à retoucher les
+  statuts : 150 € HT + 34 € de débours ;
+- mise en garde appuyée contre les pactes rédigés avec une IA ou un modèle
+  (clauses nulles, contradictions avec les statuts).
+Rien n'oblige à passer par Dougs : le pacte est un contrat privé entre
+associés, sans formalité ni dépôt, indépendant de la prestation de
+création. Le vrai risque est la qualité des clauses sensibles (départ,
+non-concurrence, sortie forcée, propriété intellectuelle) et leur
+cohérence avec les statuts, d'où une relecture par un professionnel.
+
 ---
 
 ## 9. Ce que change le rendez-vous avec Maître G. (11/12/2026)
