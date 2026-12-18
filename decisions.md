@@ -464,3 +464,12 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   (article 30 : le code écrit par Romain doit appartenir à Ropsiago).
   Décision de Roland ; la façon de le faire est à arrêter (renfort de
   l'article 30 et contrat de cession signé par Romain et ATS Capital).
+- **18/12/2026** : **article 12 des statuts : tout nouvel associé, y
+  compris une société contrôlée par un associé actuel, doit adhérer au
+  pacte**, et **l'article 30 est renforcé** (porte-fort des associés pour
+  leurs dirigeants et leurs développeurs, refus de signer une cession =
+  motif d'exclusion, destination des droits précisée). À demander à Dougs
+  avant la version définitive des statuts. **La cession du code se fait
+  dans le pacte**, signé aussi par Romain et Roland à titre personnel, et
+  non dans un contrat séparé. Raison : n'avoir que deux documents, les
+  statuts et le pacte. Décision de Roland.
