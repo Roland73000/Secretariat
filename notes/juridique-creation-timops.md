@@ -709,6 +709,35 @@ dans `reports/Pacte entre associés SAS Ropsiago.md` (notes sources dans
 les statuts du 14/12 : l'article 27 fixe la majorité des 2/3 pour modifier
 les statuts, qu'Option & Solution atteint seule avec 70 %.
 
+**Projet de statuts du 21/12/2026 (Florian), relu le 21/12** : 34 pages,
+avec la liste des souscripteurs et l'autorisation de domiciliation. Intégré :
+dénomination seule (plus de nom commercial TimOps), dépôt chez Qonto, limites
+de pouvoirs de la DG (accord écrit de la Présidente au-delà de 2 000 € HT,
+emprunts, embauches, PI, comptes bancaires, conventions, actions en justice),
+article 12 (adhésion au pacte), article 30 renforcé. Florian est allé plus
+loin sur l'article 30 : Roland et Romain interviennent à titre personnel et
+**cèdent** à la Société, à l'immatriculation, les Créations antérieures
+(prototype, code, maquettes, logo, noms de domaine), avec les mentions de
+l'article L.131-3. La cession du code n'a donc plus besoin d'être dans le
+pacte. Reste à corriger :
+- signatures : Roland et Romain doivent signer à titre personnel comme
+  Intervenants, en plus des deux sociétés ;
+- article 30 : préciser que la cession est consentie à titre gratuit ;
+  deux paragraphes « porte-fort » et deux définitions des « Créations » font
+  doublon ;
+- article 12 : « les cessions aujourd'hui libres » (tournure reprise de notre
+  mail) à remplacer par « les cessions libres visées ci-dessous », et fixer
+  le prix de la rétrocession (à dire d'expert, article 1843-4 du Code civil) ;
+- article 42 : il renvoie à une Annexe 1 qui n'est pas jointe ; Roland ne
+  veut pas de tableau de reprise (reprise par décision des associés après
+  l'immatriculation), donc retirer cette ligne ; coquille « aux nom ».
+Dépôt du capital (réponse de Florian) : valider le projet sur l'espace Dougs,
+puis bouton « Déposer mon capital » ; chaque associé vire sa part depuis le
+compte de sa société ; fonds déposés sous 12 à 24 h ; attestation à renvoyer.
+Autorisation de domiciliation à faire signer par le propriétaire du 395 rue
+de la Bataillarde. Florian est absent la semaine du 28/12 ; le service
+juridique de Dougs assure le suivi.
+
 ---
 
 ## 9. Ce que change le rendez-vous avec Maître G. (11/12/2026)
