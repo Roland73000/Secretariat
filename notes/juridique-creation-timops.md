@@ -722,7 +722,9 @@ l'article L.131-3. La cession du code n'a donc plus besoin d'être dans le
 pacte. Reste à corriger :
 - signatures : Roland et Romain doivent signer à titre personnel comme
   Intervenants, en plus des deux sociétés ;
-- article 30 : préciser que la cession est consentie à titre gratuit ;
+- article 30 : préciser les conditions financières de la cession (sans
+  rémunération distincte, en contrepartie de l'intérêt des cédants au projet ;
+  éviter « à titre gratuit », moins sûr si une société cède) ;
   deux paragraphes « porte-fort » et deux définitions des « Créations » font
   doublon ;
 - article 12 : « les cessions aujourd'hui libres » (tournure reprise de notre
