@@ -718,8 +718,10 @@ article 12 (adhésion au pacte), article 30 renforcé. Florian est allé plus
 loin sur l'article 30 : Roland et Romain interviennent à titre personnel et
 **cèdent** à la Société, à l'immatriculation, les Créations antérieures
 (prototype, code, maquettes, logo, noms de domaine), avec les mentions de
-l'article L.131-3. La cession du code n'a donc plus besoin d'être dans le
-pacte. Reste à corriger :
+l'article L.131-3. La cession du code antérieur est donc réglée par
+les statuts. Pour le code futur, la cession globale d'œuvres futures est nulle
+(article L.131-1) : le pacte doit garder la page de confirmation signée à
+chaque version majeure. Reste à corriger :
 - signatures : Roland et Romain doivent signer à titre personnel comme
   Intervenants, en plus des deux sociétés ;
 - article 30 : préciser les conditions financières de la cession (sans
