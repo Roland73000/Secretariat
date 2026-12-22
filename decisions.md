@@ -473,3 +473,18 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   dans le pacte**, signé aussi par Romain et Roland à titre personnel, et
   non dans un contrat séparé. Raison : n'avoir que deux documents, les
   statuts et le pacte. Décision de Roland.
+- **22/12/2026** : **les statuts de Ropsiago du 21/12 sont acceptés sans
+  nouvelle demande à Florian.** Les points relevés à la relecture
+  (signatures personnelles de Roland et Romain, prix de la rétrocession,
+  prix de la cession, confirmation de cession du code futur) passent dans
+  le pacte ; si Dougs réclame l'Annexe 1 des dépenses, on répond « néant »
+  et la reprise se fait après l'immatriculation. Condition : signer le pacte
+  en même temps que les statuts, ou juste après. Raison : aucun de ces
+  points n'empêche de valider. Décision de Roland. Premier projet de
+  pacte : `pacte/projet-pacte-ropsiago.md`.
+- **22/12/2026** : **TimOps prend en charge le document unique (E18) et le
+  calendrier des obligations de l'entreprise (E45)** : visites médicales,
+  CACES, contrôle technique et autres échéances. Raison : la sollicitation
+  d'Honnora montre que le besoin existe, et cela prolonge le travail du bras
+  droit. Reste à choisir : développer l'outil, ou tester celui d'Honnora
+  d'abord. Décision de Roland.
