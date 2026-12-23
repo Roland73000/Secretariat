@@ -184,3 +184,13 @@ Tous les sujets ouverts du dossier TimOps, regroupés en quatre pôles
   15 mois) ? À réfléchir.
 - **La création de TimOps** (parts, holdings, SAS ou SARL) : analyse et
   11 questions dans `notes/juridique-creation-timops.md` (26/11/2026).
+
+## Ouvert le 23/12/2026 : les demandes entrantes
+
+- **Propulse, l'appli de Lilian (Com'2)** : l'intégrer en amont de TimOps, ou
+  prendre le lead ? Proposition de Claude : TimOps tient la porte d'entrée des
+  demandes et Propulse s'y branche comme première source ; Com'2 garde la
+  publicité et le site. À trancher par Roland, puis à voir avec Romain
+  (`notes/demandes-entrantes.md`).
+- **Citadelle** : l'ouvrir aux demandes venues de Propulse ? À voir avec
+  Romain et Louis, selon le nombre de clients communs.

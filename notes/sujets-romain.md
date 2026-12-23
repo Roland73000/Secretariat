@@ -107,3 +107,14 @@ les coûts réels des SMS et de WhatsApp Business au moment de choisir.
   reste.
 
 À valider avec Romain, puis avec Emmanuel N. et Dougs.
+
+## Recevoir les demandes venues d'une autre appli (23/12/2026)
+
+**Le besoin** : Lilian (Com'2) veut envoyer les demandes de devis de son appli
+Propulse dans Citadelle, et TimOps devra recevoir des demandes de partout.
+**Solution proposée** : une seule porte d'entrée et un seul format de demande
+(nom, téléphone, adresse, besoin, source, identifiant), pensés pour Citadelle
+et pour TimOps, avec un retour du résultat vers la source.
+**À demander à Romain** : Citadelle sait-elle déjà recevoir une demande de
+l'extérieur ? Combien de travail pour Louis ? Détail dans
+`demandes-entrantes.md`.

@@ -38,6 +38,7 @@ majuscules (jamais « Timops »).
 | `notes/besoins-visios.md` | la synthèse des besoins captés dans les visios des membres (prénoms et initiales seulement ; le détail nominatif est dans un Google Doc du Drive) |
 | `notes/evolutions-timops.md` | les évolutions de TimOps proposées à partir des visios, à valider par Roland |
 | `notes/beta-testeurs.md` | les bêta-testeurs de TimOps et les questions à leur poser |
+| `notes/demandes-entrantes.md` | les demandes de devis entrantes : Propulse (Com'2), Citadelle et la porte d'entrée de TimOps |
 | `notes/aides-financements.md` | les aides, subventions et financements pour TimOps, BTP Performance et leurs clients (synthèse du 12/12/2026) ; le détail est dans `reports/` et `research_notes/` |
 | `reports/`, `research_notes/` | les rapports de recherche approfondie et leurs notes sources |
 | Miro | la carte visuelle du projet (tableau « Projet Secrétariat BTP : vision », https://miro.com/app/board/uXjVELM5zVs=/) |
