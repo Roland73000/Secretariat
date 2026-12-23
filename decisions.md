@@ -488,3 +488,9 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   d'Honnora montre que le besoin existe, et cela prolonge le travail du bras
   droit. Reste à choisir : développer l'outil, ou tester celui d'Honnora
   d'abord. Décision de Roland.
+- **23/12/2026** : **TimOps prépare les changements d'expert-comptable
+  (E40)** : réclamer les justificatifs manquants, classer les pièces et
+  remettre un dossier complet au nouveau cabinet. Raison : deux membres
+  dans ce cas en dix jours (Cynthia M. et Tony M.). Décision de Roland.
+  Proposition de Claude pour le cadre : TimOps ne donne aucun conseil
+  comptable, qui reste au cabinet.
