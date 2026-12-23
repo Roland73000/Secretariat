@@ -187,10 +187,10 @@ Tous les sujets ouverts du dossier TimOps, regroupés en quatre pôles
 
 ## Ouvert le 23/12/2026 : les demandes entrantes
 
-- **Propulse, l'appli de Lilian (Com'2)** : l'intégrer en amont de TimOps, ou
-  prendre le lead ? Proposition de Claude : TimOps tient la porte d'entrée des
-  demandes et Propulse s'y branche comme première source ; Com'2 garde la
-  publicité et le site. À trancher par Roland, puis à voir avec Romain
+- **Propulse, l'appli de Lilian (Com'2)** : tranché le 23/12, TimOps tient la
+  porte d'entrée et Propulse s'y branche (`decisions.md`). Restent à régler :
+  la faisabilité et le calendrier avec Romain, l'accord écrit avec Com'2, le
+  numéro de téléphone fourni par TimOps, la validation du RGPD
   (`notes/demandes-entrantes.md`).
 - **Citadelle** : l'ouvrir aux demandes venues de Propulse ? À voir avec
   Romain et Louis, selon le nombre de clients communs.

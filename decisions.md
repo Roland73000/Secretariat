@@ -494,3 +494,13 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi.
   dans ce cas en dix jours (Cynthia M. et Tony M.). Décision de Roland.
   Proposition de Claude pour le cadre : TimOps ne donne aucun conseil
   comptable, qui reste au cabinet.
+- **23/12/2026** : **TimOps tient la porte d'entrée des demandes de
+  l'artisan, quelle que soit leur source** (appel, mail, formulaire,
+  publicité). Propulse, l'appli de Lilian (Com'2), s'y branche comme première
+  source, sans être une condition pour être client. Com'2 garde le site, la
+  publicité et la mesure du retour ; TimOps s'occupe de la demande dès
+  qu'elle arrive et renvoie le résultat à Propulse, avec l'accord écrit de
+  l'artisan. Raison : servir tous les artisans, ne dépendre d'aucun outil
+  extérieur et ne pas concurrencer Com'2. Décision de Roland, sur proposition
+  de Claude ; faisabilité et calendrier à voir avec Romain. Détail dans
+  `notes/demandes-entrantes.md`.

@@ -2,7 +2,10 @@
 
 Ouvert le 23/12/2026, à partir d'un message de Lilian (Com'2) du 22/12 et de
 la réflexion de Roland : « intégrer le travail de Lilian en amont de TimOps,
-ou voir si on prend le lead dessus ». **Rien n'est décidé.**
+ou voir si on prend le lead dessus ». **Décidé par
+Roland le 23/12/2026** : TimOps tient la porte d'entrée, Propulse s'y branche
+(voir `decisions.md`). Restent ouverts : la faisabilité avec Romain, l'accord
+avec Com'2 et le branchement avec Citadelle.
 
 ## Ce que Lilian dit et demande
 
@@ -33,7 +36,7 @@ ou voir si on prend le lead dessus ». **Rien n'est décidé.**
   fonctionnalités, étape 2).
 - TimOps développe son propre CRM, indépendant de tout éditeur (26/11).
 
-## La proposition de Claude : le lead sur la demande, pas sur la publicité
+## La solution retenue : le lead sur la demande, pas sur la publicité
 
 | | Propulse en amont, porte unique | TimOps refait tout, publicité comprise | **Proposé : une porte TimOps, Propulse branché dessus** |
 | --- | --- | --- | --- |
