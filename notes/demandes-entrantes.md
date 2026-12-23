@@ -75,3 +75,37 @@ source branchée, jamais une condition pour être client de TimOps.
 2. Ce que Propulse envoie exactement, et s'il peut recevoir un résultat en
    retour.
 3. Ce qu'il prévoit ensuite pour Propulse (relances, devis, appels ?).
+
+## Vérification technique et RGPD (recherche web du 23/12/2026)
+
+Rien n'a été testé : ce sont les documentations publiques.
+
+- **Interfast** : [API](https://developers.inter-fast.fr) réservée au plan
+  Business (prix non trouvé) ; elle permet de créer une demande et un client.
+- **Costructor** : API dans la formule Premium
+  ([60 € HT par mois](https://www.costructor.co/tarifs)) ou en option à 10 €
+  par mois (l'aide en ligne semble dire sans frais : à vérifier) ; elle
+  permet de créer un contact et une opportunité
+  ([documentation](https://costructor.readme.io/reference/introduction)).
+- **Formulaires Google Ads** : Google envoie chaque prospect directement à
+  l'adresse de notre choix
+  ([webhook](https://support.google.com/google-ads/answer/16729613?hl=fr)).
+- **Google Local Services** : disponible en France, selon le métier et la
+  zone ; un relevé de septembre 2026 n'y trouve ni serruriers ni peintres.
+  Prospects lisibles par l'API Google Ads, sans envoi automatique vu, avec
+  l'accès au compte de l'artisan.
+- **Appels venus de la publicité** : le numéro de l'appelant ne serait pas
+  fourni par l'API (source : un forum, mai 2025). Déduction : prévoir un
+  numéro de téléphone à nous pour capter les appels.
+- **RGPD** (principes [CNIL](https://www.cnil.fr/fr/rgpd-comment-bien-identifier-son-role) ;
+  application à notre cas déduite, à faire valider par un juriste) :
+  l'artisan est responsable du traitement, Com'2 et TimOps sont chacun son
+  sous-traitant, avec chacun un contrat (article 28) et une instruction écrite
+  de l'artisan pour la transmission. Réutiliser les demandes pour son propre
+  compte exige son autorisation écrite ; cela vaut aussi pour le montant signé
+  renvoyé à Propulse.
+
+**Conséquences** : TimOps peut capter les demandes sans Propulse, ce qui
+conforte la proposition. **Un seul outil écrit dans le logiciel de
+l'artisan** : si TimOps y crée les demandes, le branchement direct de Propulse
+est coupé pour ce client, sinon tout arrive en double.
